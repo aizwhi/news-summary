@@ -1,7 +1,227 @@
 {
- "generated_at": "2026-12-05T00:06:01+09:00",
- "count": 20,
+ "generated_at": "2026-12-05T00:55:42+09:00",
+ "count": 52,
+ "sources": [
+  {
+   "name": "Publickey",
+   "category": "国内IT"
+  },
+  {
+   "name": "ITmedia エンタープライズ",
+   "category": "国内IT"
+  },
+  {
+   "name": "@IT",
+   "category": "国内IT"
+  },
+  {
+   "name": "AWS What's New",
+   "category": "クラウド"
+  },
+  {
+   "name": "Azure Updates",
+   "category": "クラウド"
+  },
+  {
+   "name": "JPCERT/CC",
+   "category": "セキュリティ"
+  },
+  {
+   "name": "Security NEXT",
+   "category": "セキュリティ"
+  },
+  {
+   "name": "The Hacker News",
+   "category": "セキュリティ"
+  },
+  {
+   "name": "BleepingComputer",
+   "category": "セキュリティ"
+  }
+ ],
  "items": [
+  {
+   "source": "BleepingComputer",
+   "category": "セキュリティ",
+   "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+   "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+   "published": "2026-12-05T00:00:10+09:00",
+   "title_ja": "AIによる「バイブハッキング」の脅威",
+   "summary": [
+    "AIが攻撃の技術的障壁を低下",
+    "デバイス改ざんや攻撃が容易に",
+    "AIエージェントの監視と制御が重要"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Security NEXT",
+   "category": "セキュリティ",
+   "title": "フォーム入力された顧客の個人情報が流出 - 共立美容外科",
+   "url": "https://www.security-next.com/193449",
+   "published": "2026-12-04T23:54:53+09:00",
+   "title_ja": "共立美容外科のサイト侵害による個人情報流出",
+   "summary": [
+    "ウェブサイトのサーバが第三者に侵害",
+    "顧客の個人情報が流出する被害",
+    "サーバのセキュリティ対策を見直し"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "セキュリティ",
+   "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+   "published": "2026-12-04T23:15:23+09:00",
+   "title_ja": "YouTube動画を悪用したマルウェア拡散",
+   "summary": [
+    "Roblox関連動画で悪意ある拡張機能を配布",
+    "820本以上の動画がキャンペーンに利用",
+    "情報窃取型マルウェアの感染を確認"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Security NEXT",
+   "category": "セキュリティ",
+   "title": "JR東日本グループのビューカード会員サイトで個人情報流出",
+   "url": "https://www.security-next.com/193707",
+   "published": "2026-12-04T22:32:22+09:00",
+   "title_ja": "ビューカード会員サイトで個人情報流出",
+   "summary": [
+    "JR東日本グループの会員サイトが侵害",
+    "一部会員の個人情報が流出",
+    "詳細は現在調査中"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Security NEXT",
+   "category": "セキュリティ",
+   "title": "工場見学予約システムで予約者情報流出の可能性 - 三菱自動車",
+   "url": "https://www.security-next.com/193636",
+   "published": "2026-12-04T22:20:54+09:00",
+   "title_ja": "三菱自動車の予約システムから情報流出の可能性",
+   "summary": [
+    "工場見学予約システムが侵害される",
+    "予約者情報の流出の可能性を確認",
+    "詳細な被害状況の調査を実施中"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "セキュリティ",
+   "title": "OpenEMR healthcare software bugs exploited for credential theft",
+   "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+   "published": "2026-12-04T22:05:24+09:00",
+   "title_ja": "OpenEMRの脆弱性が即座に悪用",
+   "summary": [
+    "医療用ソフトの脆弱性が公開直後に悪用",
+    "認証情報の窃取を目的とした攻撃",
+    "迅速なパッチ適用が求められる"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Security NEXT",
+   "category": "セキュリティ",
+   "title": "顧客データ基盤「Apache Unomi」に複数の脆弱性",
+   "url": "https://www.security-next.com/193782",
+   "published": "2026-12-04T21:05:17+09:00",
+   "title_ja": "顧客データ基盤「Apache Unomi」に脆弱性",
+   "summary": [
+    "Apache Unomiに複数の脆弱性を確認",
+    "顧客データ保護のため更新を推奨",
+    "修正版へのアップデートを実施"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "セキュリティ",
+   "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+   "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+   "published": "2026-12-04T21:02:04+09:00",
+   "title_ja": "GitHub経由のサイバー諜報活動が発覚",
+   "summary": [
+    "GitHubをC2サーバーとして悪用",
+    "アジア・アフリカの政府機関を標的",
+    "2年以上にわたる諜報活動を確認"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "セキュリティ",
+   "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+   "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+   "published": "2026-12-04T20:36:14+09:00",
+   "title_ja": "Alibaba CloudのAIツールに脆弱性",
+   "summary": [
+    "コマンドラインツールが機密情報を要求",
+    "AIエージェントにローカルデータを送信",
+    "セキュリティ対策として機能を停止へ"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "セキュリティ",
+   "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+   "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+   "published": "2026-12-04T20:01:47+09:00",
+   "title_ja": "ペネトレーションツールARTEXが拡散",
+   "summary": [
+    "開発元が公開停止するも利用が拡大",
+    "国家関与の攻撃で悪用が確認される",
+    "公開されたコンソール数が急増"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "セキュリティ",
+   "title": "Hackers now exploiting critical Veeam flaws patched in August",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+   "published": "2026-12-04T19:50:25+09:00",
+   "title_ja": "Veeamの修正済み脆弱性が悪用対象に",
+   "summary": [
+    "8月に修正された脆弱性が攻撃に利用",
+    "カナダ当局が活発な悪用を警告",
+    "未適用の環境は早急な更新が必要"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "セキュリティ",
+   "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+   "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+   "published": "2026-12-04T18:56:39+09:00",
+   "title_ja": "ChromeがP-256証明書の信頼を停止へ",
+   "summary": [
+    "2027年3月よりP-256鍵を非推奨化",
+    "該当サイトは警告画面が表示される",
+    "証明書チェーンの鍵が対象"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "セキュリティ",
+   "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+   "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+   "published": "2026-12-04T18:44:22+09:00",
+   "title_ja": "MetaにEUが巨額制裁金の可能性",
+   "summary": [
+    "詐欺広告の放置でEUが警告",
+    "年間売上高の最大6%の制裁金リスク",
+    "ユーザー保護の不備が問題視"
+   ],
+   "summarized": true
+  },
   {
    "source": "@IT",
    "category": "国内IT",
@@ -13,6 +233,20 @@
     "ソニー生命が中高生の将来意識調査を公開",
     "なりたい職業の上位10位が明らかに",
     "IT関連職種への関心動向を把握"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "セキュリティ",
+   "title": "Woolworths discloses data breach affecting up to 14 million Australians",
+   "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+   "published": "2026-12-04T17:38:40+09:00",
+   "title_ja": "豪Woolworthsで1400万人規模の流出",
+   "summary": [
+    "顧客データベースへの不正アクセス",
+    "最大1400万人の個人情報が流出",
+    "豪州最大のスーパーチェーンで発生"
    ],
    "summarized": true
   },
@@ -45,6 +279,48 @@
    "summarized": true
   },
   {
+   "source": "BleepingComputer",
+   "category": "セキュリティ",
+   "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+   "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+   "published": "2026-12-04T16:37:14+09:00",
+   "title_ja": "Acronisのバックアップ拡張機能に脆弱性、悪用を確認",
+   "summary": [
+    "AcronisのcPanel/WHM/Plesk用拡張機能に脆弱性。",
+    "既に悪用が確認されており、緊急修正パッチが公開。",
+    "該当製品の利用者は直ちに修正版への適用が必要。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "セキュリティ",
+   "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+   "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+   "published": "2026-12-04T16:26:58+09:00",
+   "title_ja": "Zimbraにパスワード変更後も続く脆弱性",
+   "summary": [
+    "メールボックスへのアクセスが継続可能",
+    "パスワード変更でも無効化できない",
+    "修正パッチ未提供の脆弱性を含む"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "セキュリティ",
+   "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+   "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+   "published": "2026-12-04T16:08:57+09:00",
+   "title_ja": "英政府、公共機関の身代金支払いを禁止",
+   "summary": [
+    "病院や学校等の身代金支払いを禁止へ",
+    "サイバー犯罪の資金源を断つ狙い",
+    "国家行動計画の一環として導入"
+   ],
+   "summarized": true
+  },
+  {
    "source": "ITmedia エンタープライズ",
    "category": "国内IT",
    "title": "2027年は「AI訴訟でCEO退任」も Forresterが警告する3つのリスク",
@@ -59,6 +335,20 @@
    "summarized": true
   },
   {
+   "source": "Security NEXT",
+   "category": "セキュリティ",
+   "title": "フィッシング対策を口実に「不正アプリ」を導入させる攻撃",
+   "url": "https://www.security-next.com/193776",
+   "published": "2026-12-04T14:58:22+09:00",
+   "title_ja": "フィッシング対策を装う不正アプリ導入攻撃",
+   "summary": [
+    "フィッシング対策協議会をかたる攻撃",
+    "不正アプリのインストールを誘導",
+    "不審なリンクやアプリに注意"
+   ],
+   "summarized": true
+  },
+  {
    "source": "ITmedia エンタープライズ",
    "category": "国内IT",
    "title": "経験豊富なアーキテクトほど危ない 設計判断をゆがめる4つの認知バイアス",
@@ -69,6 +359,20 @@
     "経験豊富なアーキテクトほど陥りやすい罠",
     "設計判断を歪める認知バイアスの種類と対策",
     "生成AI活用がバイアスを強めるリスクを解説"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "セキュリティ",
+   "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+   "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+   "published": "2026-12-04T13:19:14+09:00",
+   "title_ja": "Acronisバックアッププラグインに悪用",
+   "summary": [
+    "cPanel/WHM用プラグインに脆弱性",
+    "CISAがKEVカタログに追加",
+    "既に悪用が確認されており注意が必要"
    ],
    "summarized": true
   },
@@ -129,6 +433,34 @@
    "summarized": true
   },
   {
+   "source": "Security NEXT",
+   "category": "セキュリティ",
+   "title": "IBM「AIX」「PowerVM VIOS」に脆弱性 - 「クリティカル」2件",
+   "url": "https://www.security-next.com/193754",
+   "published": "2026-12-04T10:30:42+09:00",
+   "title_ja": "IBM AIXおよびPowerVM VIOSに深刻な脆弱性",
+   "summary": [
+    "AIXとPowerVM VIOSに脆弱性",
+    "クリティカルな脆弱性が2件含まれる",
+    "修正プログラムの適用を推奨"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "セキュリティ",
+   "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+   "published": "2026-12-04T10:08:48+09:00",
+   "title_ja": "DoorDashがAIを活用したサイバー攻撃による情報漏洩を公表",
+   "summary": [
+    "DoorDashがAIツールを用いたサイバー攻撃による情報漏洩を公表。",
+    "攻撃者は自動化されたAIツールを悪用してシステムに侵入。",
+    "顧客情報が流出した可能性があり、現在調査と通知を実施中。"
+   ],
+   "summarized": true
+  },
+  {
    "source": "@IT",
    "category": "国内IT",
    "title": "日立の生成AIで、障害発生時の「熟練者頼み」から脱却 日本取引所グループは“判断精度97％”をどう実現？",
@@ -143,6 +475,20 @@
    "summarized": true
   },
   {
+   "source": "Security NEXT",
+   "category": "セキュリティ",
+   "title": "AIの進化が既存暗号技術の安全性に影響 - 米政府が共同声明",
+   "url": "https://www.security-next.com/193751",
+   "published": "2026-12-04T09:20:34+09:00",
+   "title_ja": "AIの進化が既存暗号技術に与える影響",
+   "summary": [
+    "AI進化による暗号技術への影響を懸念",
+    "現時点で差し迫った脅威ではない",
+    "将来を見据えた対策の検討を推奨"
+   ],
+   "summarized": true
+  },
+  {
    "source": "@IT",
    "category": "国内IT",
    "title": "AIエージェントが増えるのに「人間向けAPIのまま」では何が問題か 約9000人調査で見えた実態",
@@ -153,6 +499,20 @@
     "4社に1社がAIエージェントを本番運用",
     "人間向けAPIのままでは管理に限界",
     "ID管理やセキュリティ対策の遅れが課題"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Security NEXT",
+   "category": "セキュリティ",
+   "title": "Acronisのバックアップ製品に脆弱性 - 標的型攻撃で悪用も",
+   "url": "https://www.security-next.com/193746",
+   "published": "2026-12-04T08:33:56+09:00",
+   "title_ja": "Acronisバックアップ製品に脆弱性、標的型攻撃も",
+   "summary": [
+    "Acronisのバックアップ製品に脆弱性",
+    "既に標的型攻撃での悪用を確認済み",
+    "早急な修正プログラムの適用を推奨"
    ],
    "summarized": true
   },
@@ -241,6 +601,20 @@
    "summarized": true
   },
   {
+   "source": "The Hacker News",
+   "category": "セキュリティ",
+   "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+   "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+   "published": "2026-12-04T03:23:43+09:00",
+   "title_ja": "LinuxカーネルのIPv6脆弱性",
+   "summary": [
+    "Netfilterの21年前の欠陥が判明",
+    "細工したパケットでFW回避が可能",
+    "認証不要でリモート攻撃が成立"
+   ],
+   "summarized": true
+  },
+  {
    "source": "Azure Updates",
    "category": "クラウド",
    "title": "[In preview] Public Preview: Managed At-Scale OpenTelemetry Data Collection using Azure Monitor pipeline",
@@ -279,6 +653,118 @@
     "顧客データセンターにAI基盤を構築する新サービス",
     "AnthropicのClaudeやOpenAIのモデルに対応",
     "オンプレミス環境でのAI活用を支援"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "JPCERT/CC",
+   "category": "セキュリティ",
+   "title": "Weekly Report: GeoServerに複数の脆弱性",
+   "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#1",
+   "published": "2026-12-02T09:07:00+09:00",
+   "title_ja": "GeoServerに複数の脆弱性",
+   "summary": [
+    "GeoServerにおいて複数の脆弱性を確認",
+    "詳細な影響範囲の特定と対策を推奨",
+    "最新版へのアップデートを検討"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "JPCERT/CC",
+   "category": "セキュリティ",
+   "title": "Weekly Report: Drupal coreに例外的状況に対する確認が不適切である脆弱性",
+   "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#2",
+   "published": "2026-12-02T09:07:00+09:00",
+   "title_ja": "Drupal coreに不適切な例外処理の脆弱性",
+   "summary": [
+    "Drupal coreに例外処理不備の脆弱性",
+    "システムへの影響を精査する必要あり",
+    "修正パッチの適用を推奨"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "JPCERT/CC",
+   "category": "セキュリティ",
+   "title": "Weekly Report: 複数のJenkinsプラグインに脆弱性",
+   "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#3",
+   "published": "2026-12-02T09:07:00+09:00",
+   "title_ja": "複数のJenkinsプラグインに脆弱性",
+   "summary": [
+    "Jenkinsの複数プラグインに脆弱性",
+    "利用中のプラグインの更新状況を確認",
+    "最新バージョンへのアップデートを推奨"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "JPCERT/CC",
+   "category": "セキュリティ",
+   "title": "Weekly Report: 複数のMozilla製品に脆弱性",
+   "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#4",
+   "published": "2026-12-02T09:07:00+09:00",
+   "title_ja": "複数のMozilla製品に脆弱性",
+   "summary": [
+    "Mozilla製品群に複数の脆弱性を確認",
+    "ブラウザ等のセキュリティ更新を推奨",
+    "最新版へのアップデートを実施"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "JPCERT/CC",
+   "category": "セキュリティ",
+   "title": "Weekly Report: Apache Tomcatに複数の脆弱性",
+   "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#5",
+   "published": "2026-12-02T09:07:00+09:00",
+   "title_ja": "Apache Tomcatに複数の脆弱性",
+   "summary": [
+    "Apache Tomcatに複数の脆弱性",
+    "影響を受けるバージョンの確認を推奨",
+    "修正版への速やかな移行が必要"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "JPCERT/CC",
+   "category": "セキュリティ",
+   "title": "Weekly Report: OpenSSLに複数の脆弱性",
+   "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#6",
+   "published": "2026-12-02T09:07:00+09:00",
+   "title_ja": "OpenSSLに複数の脆弱性",
+   "summary": [
+    "OpenSSLにおいて複数の脆弱性を確認",
+    "暗号通信の安全性維持のため更新を推奨",
+    "最新のパッチ適用を検討"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "JPCERT/CC",
+   "category": "セキュリティ",
+   "title": "Weekly Report: 複数のVMware製品に脆弱性",
+   "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#7",
+   "published": "2026-12-02T09:07:00+09:00",
+   "title_ja": "複数のVMware製品に脆弱性",
+   "summary": [
+    "VMware製品群に複数の脆弱性を確認",
+    "仮想基盤のセキュリティ確保を推奨",
+    "ベンダー提供の修正版適用が必要"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "JPCERT/CC",
+   "category": "セキュリティ",
+   "title": "注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起 (公開)",
+   "url": "https://www.jpcert.or.jp/at/2026/at260036.html",
+   "published": "2026-12-01T13:20:00+09:00",
+   "title_ja": "Movable TypeにOSコマンドインジェクションの脆弱性",
+   "summary": [
+    "Movable Typeに脆弱性（CVE-2026-125615）を確認",
+    "OSコマンドインジェクションの恐れあり",
+    "管理者による早急な確認と対応が必要"
    ],
    "summarized": true
   }
