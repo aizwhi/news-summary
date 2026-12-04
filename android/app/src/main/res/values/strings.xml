@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ニュース要約</string>
+    <string name="widget_desc">最新の技術ニュースを3行要約で表示</string>
+</resources>

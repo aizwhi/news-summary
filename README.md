@@ -3,6 +3,14 @@
 技術ニュースのRSSを毎朝集めて、Gemini API(無料枠)で3行に要約するリポジトリです。
 Androidアプリはここで作られる JSON を読んで表示します。
 
+## アプリのインストール
+
+スマホで [Releases の最新版](https://github.com/aizwhi/news-summary/releases/latest) を開き、`.apk` をタップしてインストールします。
+`android/` を変更して push すると、GitHub Actions が自動で APK を作ってリリースします。
+
+- 一覧画面：カテゴリ（国内IT・クラウド）で絞り込み、タップで元記事を開く。開いた記事は薄く表示
+- ウィジェット：最新記事の見出しと要約1行目。高さに合わせて件数が変わる。右上のボタンで更新
+
 ## 仕組み
 
 1. GitHub Actions が毎日 5:23(日本時間)に `scripts/summarize.py` を実行

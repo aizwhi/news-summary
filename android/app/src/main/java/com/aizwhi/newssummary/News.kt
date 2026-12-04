@@ -1,0 +1,98 @@
+package com.aizwhi.newssummary
+
+import android.content.Context
+import org.json.JSONObject
+import java.io.File
+import java.net.HttpURLConnection
+import java.net.URL
+import java.time.OffsetDateTime
+import java.time.format.DateTimeFormatter
+
+/** 1件の記事（要約済み） */
+data class Article(
+    val source: String,
+    val category: String,
+    val title: String,
+    val url: String,
+    val published: String,
+    val summary: List<String>,
+) {
+    /** 「12/4 10:00」の形の日時 */
+    val timeLabel: String
+        get() = runCatching { OffsetDateTime.parse(published).format(DateTimeFormatter.ofPattern("M/d HH:mm")) }
+            .getOrDefault("")
+}
+
+data class Feed(val generatedAt: String, val items: List<Article>)
+
+/** GitHub にある news.json の取得と、端末内への保存 */
+object News {
+    private const val URL_JSON = "https://raw.githubusercontent.com/aizwhi/news-summary/main/data/news.json"
+    private const val CACHE = "news.json"
+
+    private fun prefs(ctx: Context) = ctx.getSharedPreferences("news", Context.MODE_PRIVATE)
+
+    fun parse(text: String): Feed {
+        val o = JSONObject(text)
+        val a = o.getJSONArray("items")
+        val items = (0 until a.length()).map { i ->
+            val x = a.getJSONObject(i)
+            val s = x.optJSONArray("summary")
+            Article(
+                source = x.optString("source"),
+                category = x.optString("category"),
+                title = x.optString("title_ja").ifBlank { x.optString("title") },
+                url = x.optString("url"),
+                published = x.optString("published"),
+                summary = if (s == null) emptyList() else (0 until s.length()).map { s.getString(it) }.filter { it.isNotBlank() },
+            )
+        }.filter { it.url.isNotBlank() }
+        return Feed(o.optString("generated_at"), items)
+    }
+
+    /** 端末に保存してある最後のデータ */
+    fun load(ctx: Context): Feed? = runCatching {
+        parse(File(ctx.filesDir, CACHE).readText())
+    }.getOrNull()
+
+    /** GitHub から取り直す。成功したら true */
+    fun download(ctx: Context): Boolean {
+        val ok = runCatching {
+            val c = URL(URL_JSON).openConnection() as HttpURLConnection
+            c.connectTimeout = 15000
+            c.readTimeout = 20000
+            c.useCaches = false
+            c.setRequestProperty("Cache-Control", "no-cache")
+            try {
+                if (c.responseCode != 200) return@runCatching false
+                val text = c.inputStream.bufferedReader(Charsets.UTF_8).readText()
+                parse(text) // 壊れたデータは保存しない
+                File(ctx.filesDir, CACHE).writeText(text)
+                true
+            } finally {
+                c.disconnect()
+            }
+        }.getOrDefault(false)
+        val e = prefs(ctx).edit()
+        e.putBoolean("failed", !ok)
+        e.putBoolean("refreshing", false)
+        if (ok) e.putLong("fetched_at", System.currentTimeMillis())
+        e.apply()
+        return ok
+    }
+
+    fun fetchedAt(ctx: Context) = prefs(ctx).getLong("fetched_at", 0L)
+    fun failed(ctx: Context) = prefs(ctx).getBoolean("failed", false)
+    fun refreshing(ctx: Context) = prefs(ctx).getBoolean("refreshing", false)
+    fun setRefreshing(ctx: Context, on: Boolean) = prefs(ctx).edit().putBoolean("refreshing", on).apply()
+
+    // 既読の記事（アプリで開いたもの）
+    fun readSet(ctx: Context): Set<String> = prefs(ctx).getStringSet("read", emptySet()) ?: emptySet()
+
+    fun markRead(ctx: Context, url: String, keep: Collection<String>) {
+        // 今のデータに無い古い既読は捨てて、増え続けないようにする
+        val set = readSet(ctx).filter { it in keep }.toMutableSet()
+        set.add(url)
+        prefs(ctx).edit().putStringSet("read", set).apply()
+    }
+}

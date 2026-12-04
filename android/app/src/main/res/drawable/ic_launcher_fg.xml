@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- 新聞の紙面 -->
+    <path android:fillColor="#1C2029" android:strokeColor="#FFFFFF" android:strokeWidth="3"
+        android:strokeLineJoin="round"
+        android:pathData="M34,32 L74,32 L74,76 L34,76 Z"/>
+    <!-- 見出し -->
+    <path android:fillColor="#4DA3FF" android:pathData="M40,38 L68,38 L68,46 L40,46 Z"/>
+    <!-- 3行要約 -->
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="3" android:strokeLineCap="round"
+        android:pathData="M41,55 L67,55 M41,62 L67,62 M41,69 L58,69"/>
+</vector>
