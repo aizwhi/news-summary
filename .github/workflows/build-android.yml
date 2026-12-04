@@ -30,7 +30,13 @@ jobs:
           gradle-version: "8.11.1"
 
       - name: Build debug APK
-        run: gradle :app:assembleDebug --stacktrace
+        # 失敗したらコンパイルエラーを注釈に出して、ログを開かなくても原因が分かるようにする
+        run: |
+          set -o pipefail
+          gradle :app:assembleDebug 2>&1 | tee build.log || {
+            grep -E '^e: |error:|FAILURE|What went wrong' -A2 build.log | head -40 | while IFS= read -r l; do echo "::error::$l"; done
+            exit 1
+          }
 
       - name: Rename APK
         run: |
