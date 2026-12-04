@@ -7,8 +7,8 @@ import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
+import android.os.Build
 import android.os.Bundle
-import android.view.View
 import android.widget.RemoteViews
 import androidx.work.Constraints
 import androidx.work.ExistingPeriodicWorkPolicy
@@ -23,7 +23,10 @@ import java.util.Locale
 import java.util.TimeZone
 import java.util.concurrent.TimeUnit
 
-/** ホーム画面ウィジェット：最新ニュースの見出しと要約1行目。タップで記事を開く */
+/**
+ * ホーム画面ウィジェット：記事をスクロールできる一覧で表示する。
+ * 見出し行のカテゴリをタップで切り替え、記事をタップで元記事を開く（既読になる）。
+ */
 class NewsWidget : AppWidgetProvider() {
 
     override fun onUpdate(ctx: Context, mgr: AppWidgetManager, ids: IntArray) {
@@ -45,15 +48,24 @@ class NewsWidget : AppWidgetProvider() {
     }
 
     override fun onReceive(ctx: Context, intent: Intent) {
-        if (intent.action == ACTION_REFRESH) {
-            refreshNow(ctx)
-            return
+        when (intent.action) {
+            ACTION_REFRESH -> refreshNow(ctx)
+            ACTION_NEXT_CAT -> {
+                val id = intent.getIntExtra(AppWidgetManager.EXTRA_APPWIDGET_ID, AppWidgetManager.INVALID_APPWIDGET_ID)
+                if (id != AppWidgetManager.INVALID_APPWIDGET_ID) {
+                    val cats = News.categories(News.load(ctx))
+                    val now = cats.indexOf(News.widgetCat(ctx, id)).coerceAtLeast(0)
+                    News.setWidgetCat(ctx, id, cats[(now + 1) % cats.size])
+                    render(ctx)
+                }
+            }
+            else -> super.onReceive(ctx, intent)
         }
-        super.onReceive(ctx, intent)
     }
 
     companion object {
         const val ACTION_REFRESH = "com.aizwhi.newssummary.REFRESH"
+        const val ACTION_NEXT_CAT = "com.aizwhi.newssummary.NEXT_CAT"
         private const val PERIODIC = "news-periodic"
         private const val ONCE = "news-once"
 
@@ -75,50 +87,65 @@ class NewsWidget : AppWidgetProvider() {
             WorkManager.getInstance(ctx).enqueueUniqueWork(ONCE, ExistingWorkPolicy.REPLACE, req)
         }
 
+        /** 一覧の中身（既読など）だけ描き直す */
+        fun notifyList(ctx: Context) {
+            val all = ids(ctx)
+            if (all.isNotEmpty()) {
+                @Suppress("DEPRECATION")
+                AppWidgetManager.getInstance(ctx).notifyAppWidgetViewDataChanged(all, R.id.wList)
+            }
+        }
+
         fun render(ctx: Context) {
             val mgr = AppWidgetManager.getInstance(ctx)
             val all = ids(ctx)
             if (all.isEmpty()) return
             val feed = News.load(ctx)
             for (id in all) {
-                runCatching { mgr.updateAppWidget(id, build(ctx, mgr.getAppWidgetOptions(id), feed)) }
+                runCatching { mgr.updateAppWidget(id, build(ctx, id, feed)) }
             }
+            notifyList(ctx)
         }
 
-        private fun build(ctx: Context, opts: Bundle, feed: Feed?): RemoteViews {
-            var h = opts.getInt(AppWidgetManager.OPTION_APPWIDGET_MAX_HEIGHT)
-            if (h <= 0) h = 180
-            // 1行あたり約38dp（見出し＋要約1行）。高さに合わせて件数を決める
-            val rows = ((h - 34) / 38).coerceIn(1, 8)
-
+        @Suppress("DEPRECATION")
+        private fun build(ctx: Context, id: Int, feed: Feed?): RemoteViews {
             val v = RemoteViews(ctx.packageName, R.layout.widget)
-            v.setTextViewText(R.id.wStatus, status(ctx, feed))
-            v.removeAllViews(R.id.wRows)
+            v.setTextViewText(R.id.wStatus, status(ctx))
 
-            val items = feed?.items.orEmpty()
-            if (items.isEmpty()) {
-                val row = RemoteViews(ctx.packageName, R.layout.widget_row)
-                row.setTextViewText(R.id.rTitle, if (News.refreshing(ctx)) "読み込み中…" else "まだデータがありません")
-                row.setTextViewText(R.id.rSub, "右上の更新ボタンで取得します")
-                v.addView(R.id.wRows, row)
-            }
-            items.take(rows).forEachIndexed { i, a ->
-                val row = RemoteViews(ctx.packageName, R.layout.widget_row)
-                row.setTextViewText(R.id.rTitle, a.title)
-                val sub = a.summary.firstOrNull()
-                if (sub == null) {
-                    row.setViewVisibility(R.id.rSub, View.GONE)
-                } else {
-                    row.setTextViewText(R.id.rSub, a.source + "｜" + sub)
-                }
-                val open = PendingIntent.getActivity(
-                    ctx, 100 + i, Intent(Intent.ACTION_VIEW, Uri.parse(a.url)).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK),
-                    PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT
-                )
-                row.setOnClickPendingIntent(R.id.rRoot, open)
-                v.addView(R.id.wRows, row)
-            }
+            // カテゴリ（タップで次へ）。無くなったカテゴリは「すべて」に戻す
+            val cats = News.categories(feed)
+            var cat = News.widgetCat(ctx, id)
+            if (cat !in cats) cat = News.ALL
+            val n = feed?.items.orEmpty().count { cat == News.ALL || it.category == cat }
+            v.setTextViewText(R.id.wCat, "$cat ${n}件 ▸")
+            v.setTextColor(R.id.wCat, if (cat == News.ALL) 0xFFFFFFFF.toInt() else News.catColor(cat))
 
+            // 記事一覧（スクロール可）。ウィジェットごとに別の一覧として扱わせるため data に id を入れる
+            val svc = Intent(ctx, NewsWidgetService::class.java)
+                .putExtra(AppWidgetManager.EXTRA_APPWIDGET_ID, id)
+            svc.data = Uri.parse(svc.toUri(Intent.URI_INTENT_SCHEME))
+            v.setRemoteAdapter(R.id.wList, svc)
+            v.setEmptyView(R.id.wList, R.id.wEmpty)
+            v.setTextViewText(R.id.wEmpty, when {
+                News.refreshing(ctx) -> "読み込み中…"
+                feed == null -> "右上の更新ボタンで取得します"
+                else -> "記事がありません"
+            })
+
+            // 記事タップ：OpenActivity が既読にしてからブラウザで開く
+            val mutable = if (Build.VERSION.SDK_INT >= 31) PendingIntent.FLAG_MUTABLE else 0
+            val template = PendingIntent.getActivity(
+                ctx, 10, Intent(ctx, OpenActivity::class.java),
+                mutable or PendingIntent.FLAG_UPDATE_CURRENT
+            )
+            v.setPendingIntentTemplate(R.id.wList, template)
+
+            val next = PendingIntent.getBroadcast(
+                ctx, 1000 + id,
+                Intent(ctx, NewsWidget::class.java).setAction(ACTION_NEXT_CAT)
+                    .putExtra(AppWidgetManager.EXTRA_APPWIDGET_ID, id),
+                PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT
+            )
             val refresh = PendingIntent.getBroadcast(
                 ctx, 1, Intent(ctx, NewsWidget::class.java).setAction(ACTION_REFRESH),
                 PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT
@@ -127,19 +154,19 @@ class NewsWidget : AppWidgetProvider() {
                 ctx, 2, Intent(ctx, MainActivity::class.java),
                 PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT
             )
+            v.setOnClickPendingIntent(R.id.wCat, next)
             v.setOnClickPendingIntent(R.id.wRefresh, refresh)
-            v.setOnClickPendingIntent(R.id.wHeader, app)
-            v.setOnClickPendingIntent(R.id.wRoot, app)
+            v.setOnClickPendingIntent(R.id.wTitle, app)
+            v.setOnClickPendingIntent(R.id.wEmpty, refresh)
             return v
         }
 
-        private fun status(ctx: Context, feed: Feed?): String {
+        private fun status(ctx: Context): String {
             if (News.refreshing(ctx)) return "更新中…"
-            if (News.failed(ctx) && feed == null) return "取得失敗"
             val t = News.fetchedAt(ctx)
-            if (t == 0L) return ""
-            val fmt = SimpleDateFormat("M/d HH:mm", Locale.JAPAN).apply { timeZone = TimeZone.getTimeZone("Asia/Tokyo") }
-            return fmt.format(Date(t)) + if (News.failed(ctx)) " 取得失敗" else " 確認"
+            if (t == 0L) return if (News.failed(ctx)) "取得失敗" else ""
+            val fmt = SimpleDateFormat("HH:mm", Locale.JAPAN).apply { timeZone = TimeZone.getTimeZone("Asia/Tokyo") }
+            return fmt.format(Date(t)) + if (News.failed(ctx)) " 失敗" else ""
         }
     }
 }

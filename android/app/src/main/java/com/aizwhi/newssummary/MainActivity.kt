@@ -114,8 +114,7 @@ class MainActivity : Activity() {
 
         val items = feed?.items.orEmpty()
         // カテゴリはサイト一覧の並び順で、記事があるものだけ
-        val cats = listOf(ALL) + feed?.sources.orEmpty().map { it.category }
-            .filter { c -> c.isNotBlank() && items.any { it.category == c } }.distinct()
+        val cats = News.categories(feed)
         if (category !in cats) category = ALL
 
         chips.removeAllViews()
@@ -180,10 +179,7 @@ class MainActivity : Activity() {
         return row
     }
 
-    private fun siteColor(sources: List<Source>, name: String): Int {
-        val i = sources.indexOfFirst { it.name == name }
-        return SITE_COLORS[(if (i < 0) name.hashCode() and 0x7fffffff else i) % SITE_COLORS.size]
-    }
+    private fun siteColor(sources: List<Source>, name: String) = News.siteColor(sources, name)
 
     private fun statusText(feed: Feed?): String {
         if (News.refreshing(this)) return "更新中…"
@@ -214,6 +210,7 @@ class MainActivity : Activity() {
             isClickable = true
             setOnClickListener {
                 News.markRead(this@MainActivity, a.url, urls)
+                NewsWidget.notifyList(this@MainActivity)
                 alpha = 0.5f
                 try {
                     startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(a.url)))
@@ -256,12 +253,7 @@ class MainActivity : Activity() {
         setOnClickListener { click() }
     }
 
-    private fun catColor(c: String) = when (c) {
-        "クラウド" -> 0xFF4DA3FF.toInt()
-        "国内IT" -> 0xFF5AD19A.toInt()
-        "セキュリティ" -> 0xFFFF6B6B.toInt()
-        else -> 0xFFE0B354.toInt()
-    }
+    private fun catColor(c: String) = News.catColor(c)
 
     private fun text(s: String, size: Float, color: Int, bold: Boolean = false) = TextView(this).apply {
         text = s
@@ -272,12 +264,8 @@ class MainActivity : Activity() {
     }
 
     companion object {
-        private const val ALL = "すべて"
+        private const val ALL = News.ALL
         private val GRAY = 0xFF9AA0A6.toInt()
-        private val SITE_COLORS = intArrayOf(
-            0xFF5AD19A.toInt(), 0xFF4DA3FF.toInt(), 0xFFE0B354.toInt(), 0xFFFF9F43.toInt(), 0xFF7FD3FF.toInt(),
-            0xFFFF6B6B.toInt(), 0xFFC58CFF.toInt(), 0xFFFF8CC6.toInt(), 0xFFB5E36B.toInt(), 0xFF9AA0FF.toInt(),
-        )
         private var current: MainActivity? = null
 
         /** 裏で更新が終わったら、開いている画面の表示も直す */

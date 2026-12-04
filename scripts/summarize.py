@@ -165,7 +165,13 @@ def main() -> int:
         except (ValueError, KeyError):
             pass
 
-    fresh = [it for f in feeds for it in fetch_feed(f, now)]
+    # 同じ記事が複数のフィードに載ることがある(@IT全体と自分戦略研究所など)。先に書いたサイトを優先
+    fresh, seen = [], set()
+    for f in feeds:
+        for it in fetch_feed(f, now):
+            if it["url"] not in seen:
+                seen.add(it["url"])
+                fresh.append(it)
     todo = [it for it in fresh if not old.get(it["url"], {}).get("summarized")]
     print(f"新規に要約する記事: {len(todo)}件")
 
@@ -185,6 +191,9 @@ def main() -> int:
     merged = dict(old)
     for it in fresh:
         if it["url"] in merged and merged[it["url"]].get("summarized"):
+            # 要約は使い回し、サイト名とカテゴリだけ今の設定に合わせる
+            merged[it["url"]]["source"] = it["source"]
+            merged[it["url"]]["category"] = it["category"]
             continue
         if not it.get("summarized"):  # 要約失敗時は本文の冒頭で代用し、次回また要約を試す
             it["title_ja"] = it["title"]

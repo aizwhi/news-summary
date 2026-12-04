@@ -96,6 +96,38 @@ object News {
     fun refreshing(ctx: Context) = prefs(ctx).getBoolean("refreshing", false)
     fun setRefreshing(ctx: Context, on: Boolean) = prefs(ctx).edit().putBoolean("refreshing", on).apply()
 
+    /** サイトごとの色（サイト一覧の順に割り当てる） */
+    private val SITE_COLORS = intArrayOf(
+        0xFF5AD19A.toInt(), 0xFF4DA3FF.toInt(), 0xFFE0B354.toInt(), 0xFFFF9F43.toInt(), 0xFF7FD3FF.toInt(),
+        0xFFFF6B6B.toInt(), 0xFFC58CFF.toInt(), 0xFFFF8CC6.toInt(), 0xFFB5E36B.toInt(), 0xFF9AA0FF.toInt(),
+        0xFFFFD166.toInt(),
+    )
+
+    fun siteColor(sources: List<Source>, name: String): Int {
+        val i = sources.indexOfFirst { it.name == name }
+        return SITE_COLORS[(if (i < 0) (name.hashCode() and 0x7fffffff) else i) % SITE_COLORS.size]
+    }
+
+    fun catColor(c: String) = when (c) {
+        "クラウド" -> 0xFF4DA3FF.toInt()
+        "国内IT" -> 0xFF5AD19A.toInt()
+        "セキュリティ" -> 0xFFFF6B6B.toInt()
+        "キャリア" -> 0xFFC58CFF.toInt()
+        else -> 0xFFE0B354.toInt()
+    }
+
+    /** ウィジェットごとに選んだカテゴリ */
+    const val ALL = "すべて"
+    fun widgetCat(ctx: Context, id: Int) = prefs(ctx).getString("wcat_$id", ALL) ?: ALL
+    fun setWidgetCat(ctx: Context, id: Int, c: String) = prefs(ctx).edit().putString("wcat_$id", c).apply()
+
+    /** 記事のあるカテゴリ（サイト一覧の順） */
+    fun categories(feed: Feed?): List<String> {
+        val items = feed?.items.orEmpty()
+        return listOf(ALL) + feed?.sources.orEmpty().map { it.category }
+            .filter { c -> c.isNotBlank() && items.any { it.category == c } }.distinct()
+    }
+
     // 表示のしかた（サイト別 / 新着順）と、たたんだサイト
     fun bySite(ctx: Context) = prefs(ctx).getBoolean("by_site", true)
     fun setBySite(ctx: Context, on: Boolean) = prefs(ctx).edit().putBoolean("by_site", on).apply()
