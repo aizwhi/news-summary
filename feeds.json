@@ -1,0 +1,7 @@
+[
+  {"name": "Publickey",          "category": "国内IT",   "url": "https://www.publickey1.jp/atom.xml"},
+  {"name": "ITmedia エンタープライズ", "category": "国内IT",   "url": "https://rss.itmedia.co.jp/rss/2.0/enterprise.xml"},
+  {"name": "@IT",                "category": "国内IT",   "url": "https://rss.itmedia.co.jp/rss/2.0/ait.xml"},
+  {"name": "AWS What's New",     "category": "クラウド", "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/"},
+  {"name": "Azure Updates",      "category": "クラウド", "url": "https://www.microsoft.com/releasecommunications/api/v2/azure/rss"}
+]

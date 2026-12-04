@@ -1,0 +1,53 @@
+# news-summary
+
+技術ニュースのRSSを毎朝集めて、Gemini API(無料枠)で3行に要約するリポジトリです。
+Androidアプリはここで作られる JSON を読んで表示します。
+
+## 仕組み
+
+1. GitHub Actions が毎日 5:23(日本時間)に `scripts/summarize.py` を実行
+2. `feeds.json` のサイトから直近36時間の記事を集める
+3. まだ要約していない記事だけを Gemini API でまとめて要約(無料枠の回数を節約)
+4. 結果を `data/news.json` に保存してコミット(3日分を保持)
+
+アプリから読む URL:
+
+```
+https://raw.githubusercontent.com/aizwhi/news-summary/main/data/news.json
+```
+
+## 設定
+
+| 場所 | 名前 | 内容 |
+|---|---|---|
+| Settings → Secrets → Actions | `GEMINI_API_KEY` | Google AI Studio で作ったキー(必須) |
+| Settings → Variables → Actions | `GEMINI_MODEL` | 使うモデルを変えたいときだけ(任意) |
+
+取得するサイトを変えるときは `feeds.json` を編集します。
+
+## 手動で実行する
+
+Actions タブ → 「ニュース要約」→ 「Run workflow」。
+
+## news.json の形
+
+```json
+{
+ "generated_at": "2026-12-05T05:24:10+09:00",
+ "count": 30,
+ "items": [
+  {
+   "source": "Publickey",
+   "category": "国内IT",
+   "title": "元の見出し",
+   "title_ja": "日本語の見出し",
+   "url": "https://...",
+   "published": "2026-12-04T10:00:00+09:00",
+   "summary": ["1行目", "2行目", "3行目"],
+   "summarized": true
+  }
+ ]
+}
+```
+
+`summarized` が `false` の記事は要約に失敗したもので、本文の冒頭が入っています。次回の実行で再度要約されます。
