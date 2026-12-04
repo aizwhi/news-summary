@@ -3,6 +3,7 @@ name: ニュース要約
 on:
   schedule:
     - cron: "23 20 * * *"   # 毎日 5:23 JST(UTC 20:23)
+    - cron: "23 8 * * *"    # 毎日 17:23 JST(UTC 8:23)
   workflow_dispatch:          # Actions 画面から手動実行もできる
   push:                       # 取得元やスクリプトを変えたらすぐ作り直す
     branches: [main]

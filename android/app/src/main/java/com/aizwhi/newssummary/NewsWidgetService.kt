@@ -22,7 +22,7 @@ class NewsWidgetService : RemoteViewsService() {
         override fun onDestroy() {}
 
         override fun onDataSetChanged() {
-            val feed = News.load(ctx)
+            val feed = News.loadVisible(ctx)
             val cat = News.widgetCat(ctx, id)
             val all = feed?.items.orEmpty()
             items = if (cat == News.ALL || all.none { it.category == cat }) all else all.filter { it.category == cat }

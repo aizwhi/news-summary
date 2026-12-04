@@ -19,6 +19,10 @@
             </intent-filter>
         </activity>
         <activity
+            android:name=".SettingsActivity"
+            android:exported="false"
+            android:label="設定" />
+        <activity
             android:name=".OpenActivity"
             android:excludeFromRecents="true"
             android:exported="false"

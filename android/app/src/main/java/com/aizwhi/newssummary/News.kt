@@ -21,6 +21,11 @@ data class Article(
     val timeLabel: String
         get() = runCatching { OffsetDateTime.parse(published).format(DateTimeFormatter.ofPattern("M/d HH:mm")) }
             .getOrDefault("")
+
+    /** 公開日時（ミリ秒）。読めないときは 0 */
+    val epochMs: Long by lazy {
+        runCatching { OffsetDateTime.parse(published).toInstant().toEpochMilli() }.getOrDefault(0L)
+    }
 }
 
 data class Source(val name: String, val category: String)
@@ -127,6 +132,42 @@ object News {
         return listOf(ALL) + feed?.sources.orEmpty().map { it.category }
             .filter { c -> c.isNotBlank() && items.any { it.category == c } }.distinct()
     }
+
+    // ---- 設定（アプリとウィジェット共通） ----
+
+    /** 表示期間の選択肢（時間）と表示名 */
+    val WINDOWS = listOf(6 to "6時間", 12 to "12時間", 24 to "24時間", 48 to "2日", 72 to "3日", 168 to "7日")
+    fun windowHours(ctx: Context) = prefs(ctx).getInt("window_hours", 48)
+    fun setWindowHours(ctx: Context, h: Int) = prefs(ctx).edit().putInt("window_hours", h).apply()
+    fun windowLabel(ctx: Context) = WINDOWS.firstOrNull { it.first == windowHours(ctx) }?.second ?: "${windowHours(ctx)}時間"
+
+    /** 非表示にしたカテゴリ */
+    fun hiddenCats(ctx: Context): Set<String> = prefs(ctx).getStringSet("hidden_cats", emptySet()) ?: emptySet()
+    fun setCatHidden(ctx: Context, c: String, hidden: Boolean) {
+        val set = hiddenCats(ctx).toMutableSet()
+        if (hidden) set.add(c) else set.remove(c)
+        prefs(ctx).edit().putStringSet("hidden_cats", set).apply()
+    }
+
+    /** 既読の記事を一覧から外すか */
+    fun hideRead(ctx: Context) = prefs(ctx).getBoolean("hide_read", false)
+    fun setHideRead(ctx: Context, on: Boolean) = prefs(ctx).edit().putBoolean("hide_read", on).apply()
+
+    /** 設定（カテゴリ・表示期間・既読）で絞り込んだデータ。画面とウィジェットはこれを使う */
+    fun loadVisible(ctx: Context): Feed? {
+        val feed = load(ctx) ?: return null
+        val hidden = hiddenCats(ctx)
+        val since = System.currentTimeMillis() - windowHours(ctx) * 3600_000L
+        val read = if (hideRead(ctx)) readSet(ctx) else emptySet()
+        val items = feed.items.filter {
+            it.category !in hidden && (it.epochMs == 0L || it.epochMs >= since) && it.url !in read
+        }
+        return feed.copy(items = items)
+    }
+
+    /** 全カテゴリ（設定画面用、サイト一覧の順） */
+    fun allCategories(feed: Feed?): List<String> =
+        feed?.sources.orEmpty().map { it.category }.filter { it.isNotBlank() }.distinct()
 
     // 表示のしかた（サイト別 / 新着順）と、たたんだサイト
     fun bySite(ctx: Context) = prefs(ctx).getBoolean("by_site", true)

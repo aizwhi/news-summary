@@ -22,7 +22,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:maxLines="1"
-            android:text="@string/app_name"
+            android:text="ニュース"
             android:textColor="#FFFFFF"
             android:textSize="13sp"
             android:textStyle="bold" />
@@ -51,6 +51,17 @@
             android:paddingStart="6dp"
             android:textColor="#9AA0A6"
             android:textSize="10sp" />
+
+        <ImageView
+            android:id="@+id/wSettings"
+            android:layout_width="30dp"
+            android:layout_height="28dp"
+            android:contentDescription="設定"
+            android:paddingStart="6dp"
+            android:paddingEnd="4dp"
+            android:paddingTop="5dp"
+            android:paddingBottom="5dp"
+            android:src="@drawable/ic_settings" />
 
         <ImageView
             android:id="@+id/wRefresh"

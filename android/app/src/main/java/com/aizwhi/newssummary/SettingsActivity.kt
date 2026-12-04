@@ -1,0 +1,124 @@
+package com.aizwhi.newssummary
+
+import android.app.Activity
+import android.content.Intent
+import android.content.res.ColorStateList
+import android.graphics.Color
+import android.graphics.Typeface
+import android.os.Bundle
+import android.view.ViewGroup
+import android.widget.Button
+import android.widget.CheckBox
+import android.widget.LinearLayout
+import android.widget.RadioButton
+import android.widget.RadioGroup
+import android.widget.ScrollView
+import android.widget.TextView
+
+/** 設定画面：表示するカテゴリ・表示期間・既読の扱い。変更はアプリとウィジェットにすぐ反映 */
+class SettingsActivity : Activity() {
+
+    private val d by lazy { resources.displayMetrics.density }
+    private fun dp(v: Int) = (v * d).toInt()
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        val root = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            setPadding(dp(20), dp(24), dp(20), dp(24))
+        }
+        root.addView(text("設定", 22f, Color.WHITE, bold = true))
+        root.addView(text("アプリの一覧とホーム画面のウィジェットの両方に反映されます。", 12f, GRAY)
+            .apply { setPadding(0, dp(4), 0, dp(8)) })
+
+        // 表示期間
+        root.addView(section("表示する期間"))
+        root.addView(text("何時間前までのニュースを表示するか", 12f, GRAY))
+        val group = RadioGroup(this).apply { orientation = RadioGroup.VERTICAL }
+        val nowH = News.windowHours(this)
+        News.WINDOWS.forEachIndexed { i, (h, label) ->
+            group.addView(RadioButton(this).apply {
+                id = 100 + i
+                text = "${label}前まで"
+                textSize = 15f
+                setTextColor(Color.WHITE)
+                buttonTintList = ColorStateList.valueOf(ACCENT)
+                isChecked = h == nowH
+            })
+        }
+        group.setOnCheckedChangeListener { _, checkedId ->
+            News.WINDOWS.getOrNull(checkedId - 100)?.let { News.setWindowHours(this, it.first); changed() }
+        }
+        root.addView(group)
+
+        // カテゴリ
+        root.addView(section("表示するカテゴリ"))
+        val all = News.load(this)
+        val cats = News.allCategories(all).ifEmpty { listOf("国内IT", "キャリア", "クラウド", "セキュリティ") }
+        val hidden = News.hiddenCats(this)
+        for (c in cats) {
+            val sites = all?.sources.orEmpty().filter { it.category == c }.joinToString("・") { it.name }
+            root.addView(CheckBox(this).apply {
+                text = c
+                textSize = 15f
+                setTextColor(News.catColor(c))
+                buttonTintList = ColorStateList.valueOf(News.catColor(c))
+                isChecked = c !in hidden
+                setOnCheckedChangeListener { _, on ->
+                    News.setCatHidden(this@SettingsActivity, c, !on)
+                    changed()
+                }
+            })
+            if (sites.isNotBlank()) root.addView(text(sites, 11f, GRAY).apply { setPadding(dp(32), 0, 0, dp(6)) })
+        }
+
+        // 既読
+        root.addView(section("既読の記事"))
+        root.addView(CheckBox(this).apply {
+            text = "開いた記事は一覧に表示しない"
+            textSize = 15f
+            setTextColor(Color.WHITE)
+            buttonTintList = ColorStateList.valueOf(ACCENT)
+            isChecked = News.hideRead(this@SettingsActivity)
+            setOnCheckedChangeListener { _, on ->
+                News.setHideRead(this@SettingsActivity, on)
+                changed()
+            }
+        })
+
+        root.addView(Button(this).apply {
+            text = "記事一覧を開く"
+            setOnClickListener {
+                startActivity(Intent(this@SettingsActivity, MainActivity::class.java)
+                    .addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP or Intent.FLAG_ACTIVITY_SINGLE_TOP))
+                finish()
+            }
+        }, LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT)
+            .apply { topMargin = dp(24) })
+
+        root.addView(text("ニュースは毎日 5時台と17時台に要約され、7日分まで保存されます。", 11f, 0xFF6B7078.toInt())
+            .apply { setPadding(0, dp(16), 0, 0) })
+
+        setContentView(ScrollView(this).apply { addView(root) })
+    }
+
+    /** 設定が変わったらウィジェットと一覧を描き直す */
+    private fun changed() {
+        NewsWidget.render(this)
+        MainActivity.notifyUpdated()
+    }
+
+    private fun section(s: String) = text(s, 16f, Color.WHITE, bold = true).apply { setPadding(0, dp(20), 0, dp(4)) }
+
+    private fun text(s: String, size: Float, color: Int, bold: Boolean = false) = TextView(this).apply {
+        text = s
+        textSize = size
+        setTextColor(color)
+        if (bold) typeface = Typeface.DEFAULT_BOLD
+    }
+
+    companion object {
+        private val GRAY = 0xFF9AA0A6.toInt()
+        private val ACCENT = 0xFF4DA3FF.toInt()
+    }
+}

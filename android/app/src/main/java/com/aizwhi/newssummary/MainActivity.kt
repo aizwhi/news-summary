@@ -64,6 +64,10 @@ class MainActivity : Activity() {
             text = "更新"
             setOnClickListener { refresh() }
         })
+        header.addView(text("⚙", 22f, GRAY).apply {
+            setPadding(dp(12), dp(4), dp(4), dp(4))
+            setOnClickListener { startActivity(Intent(this@MainActivity, SettingsActivity::class.java)) }
+        })
         root.addView(header)
 
         status = text("", 12f, GRAY).apply { setPadding(0, dp(2), 0, dp(10)) }
@@ -109,7 +113,7 @@ class MainActivity : Activity() {
     }
 
     private fun show() {
-        val feed = News.load(this)
+        val feed = News.loadVisible(this)
         status.text = statusText(feed)
 
         val items = feed?.items.orEmpty()
@@ -133,12 +137,13 @@ class MainActivity : Activity() {
         list.removeAllViews()
         val shown = if (category == ALL) items else items.filter { it.category == category }
         if (shown.isEmpty()) {
-            list.addView(text(if (feed == null) "まだデータがありません。「更新」を押してください。" else "記事がありません",
+            list.addView(text(if (feed == null) "まだデータがありません。「更新」を押してください。"
+                else "表示期間（${News.windowLabel(this)}）の記事がありません。⚙ で期間やカテゴリを変えられます",
                 14f, GRAY).apply { setPadding(0, dp(24), 0, 0) })
             return
         }
         val read = News.readSet(this)
-        val urls = items.map { it.url }
+        val urls = News.load(this)?.items.orEmpty().map { it.url } // 既読の整理は全記事で
         val sources = feed?.sources.orEmpty()
         if (!bySite) {
             for (a in shown) list.addView(card(a, a.url in read, urls, siteColor(sources, a.source), showSite = true))
@@ -193,6 +198,7 @@ class MainActivity : Activity() {
             val fmt = SimpleDateFormat("M/d HH:mm", Locale.JAPAN).apply { timeZone = TimeZone.getTimeZone("Asia/Tokyo") }
             parts.add("確認 " + fmt.format(Date(t)))
         }
+        parts.add("表示 " + News.windowLabel(this))
         if (News.failed(this)) parts.add("（直近の取得に失敗）")
         return parts.joinToString("　")
     }

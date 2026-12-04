@@ -53,7 +53,7 @@ class NewsWidget : AppWidgetProvider() {
             ACTION_NEXT_CAT -> {
                 val id = intent.getIntExtra(AppWidgetManager.EXTRA_APPWIDGET_ID, AppWidgetManager.INVALID_APPWIDGET_ID)
                 if (id != AppWidgetManager.INVALID_APPWIDGET_ID) {
-                    val cats = News.categories(News.load(ctx))
+                    val cats = News.categories(News.loadVisible(ctx))
                     val now = cats.indexOf(News.widgetCat(ctx, id)).coerceAtLeast(0)
                     News.setWidgetCat(ctx, id, cats[(now + 1) % cats.size])
                     render(ctx)
@@ -100,7 +100,7 @@ class NewsWidget : AppWidgetProvider() {
             val mgr = AppWidgetManager.getInstance(ctx)
             val all = ids(ctx)
             if (all.isEmpty()) return
-            val feed = News.load(ctx)
+            val feed = News.loadVisible(ctx)
             for (id in all) {
                 runCatching { mgr.updateAppWidget(id, build(ctx, id, feed)) }
             }
@@ -110,7 +110,7 @@ class NewsWidget : AppWidgetProvider() {
         @Suppress("DEPRECATION")
         private fun build(ctx: Context, id: Int, feed: Feed?): RemoteViews {
             val v = RemoteViews(ctx.packageName, R.layout.widget)
-            v.setTextViewText(R.id.wStatus, status(ctx))
+            v.setTextViewText(R.id.wStatus, News.windowLabel(ctx) + "・" + status(ctx))
 
             // カテゴリ（タップで次へ）。無くなったカテゴリは「すべて」に戻す
             val cats = News.categories(feed)
@@ -129,7 +129,7 @@ class NewsWidget : AppWidgetProvider() {
             v.setTextViewText(R.id.wEmpty, when {
                 News.refreshing(ctx) -> "読み込み中…"
                 feed == null -> "右上の更新ボタンで取得します"
-                else -> "記事がありません"
+                else -> "表示期間（${News.windowLabel(ctx)}）の記事がありません\n⚙ で期間やカテゴリを変えられます"
             })
 
             // 記事タップ：OpenActivity が既読にしてからブラウザで開く
@@ -157,6 +157,12 @@ class NewsWidget : AppWidgetProvider() {
             v.setOnClickPendingIntent(R.id.wCat, next)
             v.setOnClickPendingIntent(R.id.wRefresh, refresh)
             v.setOnClickPendingIntent(R.id.wTitle, app)
+            val settings = PendingIntent.getActivity(
+                ctx, 3, Intent(ctx, SettingsActivity::class.java),
+                PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT
+            )
+            v.setOnClickPendingIntent(R.id.wSettings, settings)
+            v.setOnClickPendingIntent(R.id.wStatus, app)
             v.setOnClickPendingIntent(R.id.wEmpty, refresh)
             return v
         }
@@ -164,7 +170,7 @@ class NewsWidget : AppWidgetProvider() {
         private fun status(ctx: Context): String {
             if (News.refreshing(ctx)) return "更新中…"
             val t = News.fetchedAt(ctx)
-            if (t == 0L) return if (News.failed(ctx)) "取得失敗" else ""
+            if (t == 0L) return if (News.failed(ctx)) "取得失敗" else "未取得"
             val fmt = SimpleDateFormat("HH:mm", Locale.JAPAN).apply { timeZone = TimeZone.getTimeZone("Asia/Tokyo") }
             return fmt.format(Date(t)) + if (News.failed(ctx)) " 失敗" else ""
         }

@@ -24,10 +24,10 @@ FEEDS_FILE = ROOT / "feeds.json"
 OUT_FILE = ROOT / "data" / "news.json"
 
 JST = timezone(timedelta(hours=9))
-PER_FEED = 8            # 1サイトあたり最大何件取るか
-LOOKBACK_HOURS = 36     # 何時間前までの記事を対象にするか
-KEEP_DAYS = 3           # news.json に何日分残すか
-BATCH_SIZE = 15         # 1回のAPI呼び出しで要約する件数(無料枠の回数節約)
+PER_FEED = 20           # 1サイト・1回あたり最大何件取るか
+LOOKBACK_HOURS = 48     # 何時間前までの記事を対象にするか
+KEEP_DAYS = 7           # news.json に何日分残すか(アプリ側で表示期間を選ぶ)
+BATCH_SIZE = 20         # 1回のAPI呼び出しで要約する件数(無料枠の回数節約)
 MODELS = ["gemini-3.1-flash-lite", "gemini-2.5-flash-lite", "gemini-2.5-flash"]
 API_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 UA = "news-summary/1.0 (+https://github.com/aizwhi/news-summary)"
