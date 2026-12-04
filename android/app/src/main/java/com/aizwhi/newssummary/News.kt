@@ -23,7 +23,9 @@ data class Article(
             .getOrDefault("")
 }
 
-data class Feed(val generatedAt: String, val items: List<Article>)
+data class Source(val name: String, val category: String)
+
+data class Feed(val generatedAt: String, val items: List<Article>, val sources: List<Source>)
 
 /** GitHub にある news.json の取得と、端末内への保存 */
 object News {
@@ -47,7 +49,15 @@ object News {
                 summary = if (s == null) emptyList() else (0 until s.length()).map { s.getString(it) }.filter { it.isNotBlank() },
             )
         }.filter { it.url.isNotBlank() }
-        return Feed(o.optString("generated_at"), items)
+        // サイトの並び順（無ければ記事に出てくる順）
+        val sa = o.optJSONArray("sources")
+        val listed = if (sa == null) emptyList() else (0 until sa.length()).map {
+            val x = sa.getJSONObject(it)
+            Source(x.optString("name"), x.optString("category"))
+        }
+        val extra = items.map { Source(it.source, it.category) }.distinctBy { it.name }
+            .filter { e -> listed.none { it.name == e.name } }
+        return Feed(o.optString("generated_at"), items, listed + extra)
     }
 
     /** 端末に保存してある最後のデータ */
@@ -85,6 +95,16 @@ object News {
     fun failed(ctx: Context) = prefs(ctx).getBoolean("failed", false)
     fun refreshing(ctx: Context) = prefs(ctx).getBoolean("refreshing", false)
     fun setRefreshing(ctx: Context, on: Boolean) = prefs(ctx).edit().putBoolean("refreshing", on).apply()
+
+    // 表示のしかた（サイト別 / 新着順）と、たたんだサイト
+    fun bySite(ctx: Context) = prefs(ctx).getBoolean("by_site", true)
+    fun setBySite(ctx: Context, on: Boolean) = prefs(ctx).edit().putBoolean("by_site", on).apply()
+    fun collapsed(ctx: Context): Set<String> = prefs(ctx).getStringSet("collapsed", emptySet()) ?: emptySet()
+    fun toggleCollapsed(ctx: Context, name: String) {
+        val set = collapsed(ctx).toMutableSet()
+        if (!set.remove(name)) set.add(name)
+        prefs(ctx).edit().putStringSet("collapsed", set).apply()
+    }
 
     // 既読の記事（アプリで開いたもの）
     fun readSet(ctx: Context): Set<String> = prefs(ctx).getStringSet("read", emptySet()) ?: emptySet()

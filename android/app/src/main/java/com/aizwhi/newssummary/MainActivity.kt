@@ -30,6 +30,7 @@ class MainActivity : Activity() {
     private lateinit var chips: LinearLayout
     private lateinit var list: LinearLayout
     private lateinit var scroll: ScrollView
+    private lateinit var modeBtn: Button
     private var category = ALL
 
     private val d by lazy { resources.displayMetrics.density }
@@ -51,6 +52,14 @@ class MainActivity : Activity() {
         }
         header.addView(text("ニュース要約", 22f, Color.WHITE, bold = true),
             LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
+        modeBtn = Button(this).apply {
+            setOnClickListener {
+                News.setBySite(this@MainActivity, !News.bySite(this@MainActivity))
+                show()
+                scroll.scrollTo(0, 0)
+            }
+        }
+        header.addView(modeBtn)
         header.addView(Button(this).apply {
             text = "更新"
             setOnClickListener { refresh() }
@@ -104,7 +113,9 @@ class MainActivity : Activity() {
         status.text = statusText(feed)
 
         val items = feed?.items.orEmpty()
-        val cats = listOf(ALL) + items.map { it.category }.filter { it.isNotBlank() }.distinct()
+        // カテゴリはサイト一覧の並び順で、記事があるものだけ
+        val cats = listOf(ALL) + feed?.sources.orEmpty().map { it.category }
+            .filter { c -> c.isNotBlank() && items.any { it.category == c } }.distinct()
         if (category !in cats) category = ALL
 
         chips.removeAllViews()
@@ -117,6 +128,9 @@ class MainActivity : Activity() {
             })
         }
 
+        val bySite = News.bySite(this)
+        modeBtn.text = if (bySite) "新着順に" else "サイト別に"
+
         list.removeAllViews()
         val shown = if (category == ALL) items else items.filter { it.category == category }
         if (shown.isEmpty()) {
@@ -126,7 +140,49 @@ class MainActivity : Activity() {
         }
         val read = News.readSet(this)
         val urls = items.map { it.url }
-        for (a in shown) list.addView(card(a, a.url in read, urls))
+        val sources = feed?.sources.orEmpty()
+        if (!bySite) {
+            for (a in shown) list.addView(card(a, a.url in read, urls, siteColor(sources, a.source), showSite = true))
+            return
+        }
+        // サイトごとにまとめる。見出しをタップするとたたむ／開く
+        val collapsed = News.collapsed(this)
+        for (src in sources) {
+            val mine = shown.filter { it.source == src.name }
+            if (mine.isEmpty()) continue
+            val color = siteColor(sources, src.name)
+            val closed = src.name in collapsed
+            val unread = mine.count { it.url !in read }
+            list.addView(siteHeader(src, mine.size, unread, color, closed))
+            if (!closed) for (a in mine) list.addView(card(a, a.url in read, urls, color, showSite = false))
+        }
+    }
+
+    private fun siteHeader(src: Source, n: Int, unread: Int, color: Int, closed: Boolean): LinearLayout {
+        val row = LinearLayout(this).apply {
+            orientation = LinearLayout.HORIZONTAL
+            gravity = Gravity.CENTER_VERTICAL
+            setPadding(0, dp(10), 0, dp(8))
+            isClickable = true
+            setOnClickListener {
+                News.toggleCollapsed(this@MainActivity, src.name)
+                show()
+            }
+        }
+        row.addView(android.view.View(this).apply {
+            background = GradientDrawable().apply { setColor(color); cornerRadius = dp(2).toFloat() }
+        }, LinearLayout.LayoutParams(dp(4), dp(18)).apply { marginEnd = dp(10) })
+        row.addView(text(src.name, 16f, Color.WHITE, bold = true))
+        row.addView(text("  ${src.category}", 11f, catColor(src.category)))
+        row.addView(android.view.View(this), LinearLayout.LayoutParams(0, 1, 1f))
+        row.addView(text(if (unread > 0) "未読 $unread / $n件" else "$n件", 12f, GRAY))
+        row.addView(text(if (closed) "  ▶" else "  ▼", 12f, GRAY))
+        return row
+    }
+
+    private fun siteColor(sources: List<Source>, name: String): Int {
+        val i = sources.indexOfFirst { it.name == name }
+        return SITE_COLORS[(if (i < 0) name.hashCode() and 0x7fffffff else i) % SITE_COLORS.size]
     }
 
     private fun statusText(feed: Feed?): String {
@@ -145,7 +201,7 @@ class MainActivity : Activity() {
         return parts.joinToString("　")
     }
 
-    private fun card(a: Article, read: Boolean, urls: List<String>): LinearLayout {
+    private fun card(a: Article, read: Boolean, urls: List<String>, color: Int, showSite: Boolean): LinearLayout {
         val box = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
             setPadding(dp(14), dp(12), dp(14), dp(12))
@@ -166,7 +222,16 @@ class MainActivity : Activity() {
                 }
             }
         }
-        val meta = text("${a.source}・${a.timeLabel}", 11f, catColor(a.category))
+        val meta = LinearLayout(this).apply {
+            orientation = LinearLayout.HORIZONTAL
+            gravity = Gravity.CENTER_VERTICAL
+        }
+        meta.addView(android.view.View(this).apply {
+            background = GradientDrawable().apply { setColor(color); cornerRadius = dp(4).toFloat() }
+        }, LinearLayout.LayoutParams(dp(8), dp(8)).apply { marginEnd = dp(6) })
+        if (showSite) meta.addView(text(a.source + "　", 11f, color, bold = true))
+        meta.addView(text(a.timeLabel, 11f, GRAY))
+        if (read) meta.addView(text("　既読", 11f, GRAY))
         box.addView(meta)
         box.addView(text(a.title, 16f, Color.WHITE, bold = true).apply { setPadding(0, dp(4), 0, dp(6)) })
         for (s in a.summary) {
@@ -194,6 +259,7 @@ class MainActivity : Activity() {
     private fun catColor(c: String) = when (c) {
         "クラウド" -> 0xFF4DA3FF.toInt()
         "国内IT" -> 0xFF5AD19A.toInt()
+        "セキュリティ" -> 0xFFFF6B6B.toInt()
         else -> 0xFFE0B354.toInt()
     }
 
@@ -208,6 +274,10 @@ class MainActivity : Activity() {
     companion object {
         private const val ALL = "すべて"
         private val GRAY = 0xFF9AA0A6.toInt()
+        private val SITE_COLORS = intArrayOf(
+            0xFF5AD19A.toInt(), 0xFF4DA3FF.toInt(), 0xFFE0B354.toInt(), 0xFFFF9F43.toInt(), 0xFF7FD3FF.toInt(),
+            0xFFFF6B6B.toInt(), 0xFFC58CFF.toInt(), 0xFFFF8CC6.toInt(), 0xFFB5E36B.toInt(), 0xFF9AA0FF.toInt(),
+        )
         private var current: MainActivity? = null
 
         /** 裏で更新が終わったら、開いている画面の表示も直す */

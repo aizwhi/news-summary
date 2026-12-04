@@ -47,6 +47,15 @@ def entry_time(e) -> datetime | None:
     return None
 
 
+def lookback(feed: dict) -> timedelta:
+    """更新の少ないサイト(JPCERTなど)は feeds.json の "days" で長めに取る"""
+    return timedelta(days=feed["days"]) if feed.get("days") else timedelta(hours=LOOKBACK_HOURS)
+
+
+def keep_for(feed: dict | None) -> timedelta:
+    return max(timedelta(days=KEEP_DAYS), lookback(feed or {}))
+
+
 def fetch_feed(feed: dict, now: datetime) -> list[dict]:
     try:
         r = requests.get(feed["url"], headers={"User-Agent": UA}, timeout=30)
@@ -61,7 +70,7 @@ def fetch_feed(feed: dict, now: datetime) -> list[dict]:
         if not url:
             continue
         t = entry_time(e)
-        if t and now - t > timedelta(hours=LOOKBACK_HOURS):
+        if t and now - t > lookback(feed):
             continue
         items.append({
             "source": feed["name"],
@@ -184,14 +193,17 @@ def main() -> int:
         it.pop("_text", None)
         merged[it["url"]] = it
 
-    cutoff = now - timedelta(days=KEEP_DAYS)
-    items = [x for x in merged.values() if datetime.fromisoformat(x["published"]) >= cutoff]
+    by_name = {f["name"]: f for f in feeds}
+    items = [x for x in merged.values()
+             if x["source"] in by_name  # feeds.json から外したサイトは消す
+             and datetime.fromisoformat(x["published"]) >= now - keep_for(by_name[x["source"]])]
     items.sort(key=lambda x: x["published"], reverse=True)
 
     OUT_FILE.parent.mkdir(exist_ok=True)
     OUT_FILE.write_text(json.dumps({
         "generated_at": now.astimezone(JST).isoformat(timespec="seconds"),
         "count": len(items),
+        "sources": [{"name": f["name"], "category": f["category"]} for f in feeds],
         "items": items,
     }, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     ok = sum(1 for x in items if x.get("summarized"))
