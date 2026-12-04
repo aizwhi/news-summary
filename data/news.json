@@ -1,0 +1,286 @@
+{
+ "generated_at": "2026-12-05T00:06:01+09:00",
+ "count": 20,
+ "items": [
+  {
+   "source": "@IT",
+   "category": "国内IT",
+   "title": "「社長もYouTuberも抜いた」 男子中学生のなりたい職業1位に返り咲いた職種と、その理由",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/03/news079.html",
+   "published": "2026-12-04T18:00:00+09:00",
+   "title_ja": "中高生のなりたい職業ランキング",
+   "summary": [
+    "ソニー生命が中高生の将来意識調査を公開",
+    "なりたい職業の上位10位が明らかに",
+    "IT関連職種への関心動向を把握"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "@IT",
+   "category": "国内IT",
+   "title": "AI実装で「内製か、外部か」に迷ったら？ 3つの問いで方針を固める判断シート",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/04/news049.html",
+   "published": "2026-12-04T17:30:00+09:00",
+   "title_ja": "AI実装の内製・外注判断シート",
+   "summary": [
+    "AI実装方針を整理する判断シートを公開",
+    "内製か外部委託かを決める3つの問い",
+    "稟議を通すための論理構成を支援"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "@IT",
+   "category": "国内IT",
+   "title": "情報漏えい企業に消費者が求める「謝罪よりも重要なこと」 どう信頼を取り戻す？",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/04/news048.html",
+   "published": "2026-12-04T17:00:00+09:00",
+   "title_ja": "情報漏えい後の信頼回復に必要なこと",
+   "summary": [
+    "漏えい通知後の消費者行動調査を発表",
+    "謝罪より損失補償と再発防止策が重要",
+    "信頼回復に向けた具体的な対応策"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ITmedia エンタープライズ",
+   "category": "国内IT",
+   "title": "2027年は「AI訴訟でCEO退任」も Forresterが警告する3つのリスク",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news042.html",
+   "published": "2026-12-04T15:00:00+09:00",
+   "title_ja": "2027年、AI訴訟でCEO退任の可能性",
+   "summary": [
+    "Forresterがセキュリティリスク予測を発表",
+    "AI判断の過失による訴訟で経営陣刷新の恐れ",
+    "自律的な大規模障害への備え不足を指摘"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ITmedia エンタープライズ",
+   "category": "国内IT",
+   "title": "経験豊富なアーキテクトほど危ない 設計判断をゆがめる4つの認知バイアス",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news006.html",
+   "published": "2026-12-04T13:40:00+09:00",
+   "title_ja": "設計判断を歪める4つの認知バイアス",
+   "summary": [
+    "経験豊富なアーキテクトほど陥りやすい罠",
+    "設計判断を歪める認知バイアスの種類と対策",
+    "生成AI活用がバイアスを強めるリスクを解説"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ITmedia エンタープライズ",
+   "category": "国内IT",
+   "title": "AIにも\"性格\"がある 使って分かった任せ方のヒント",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news066.html",
+   "published": "2026-12-04T13:00:00+09:00",
+   "title_ja": "AIの「性格」を見極める活用ヒント",
+   "summary": [
+    "モデルごとに異なるAIの振る舞いを比較",
+    "スペック表に現れない特性の把握が重要",
+    "業務への適材適所なAI活用のヒント"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "@IT",
+   "category": "国内IT",
+   "title": "「回線コストが高過ぎる」「総費用が分からない」 オプテージなど4社はどう解決したのか【無料PDF】",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/04/news043.html",
+   "published": "2026-12-04T13:00:00+09:00",
+   "title_ja": "ネットワークコスト削減の導入事例",
+   "summary": [
+    "BBIXがネットワークサービス導入事例を公開",
+    "専用線からの移行やクラウド接続の最適化",
+    "回線コストや費用管理の課題解決策"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "@IT",
+   "category": "国内IT",
+   "title": "クエリ速度「最大2倍」、コスト半減――AWSが分析サービスに「DuckDB」を全面採用した理由",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/04/news047.html",
+   "published": "2026-12-04T12:45:00+09:00",
+   "title_ja": "AWS分析サービスがDuckDBを採用",
+   "summary": [
+    "Amazon AthenaにDuckDBを全面採用",
+    "クエリ速度最大2倍、コスト半減を実現",
+    "今後EMRやRedshiftにも順次展開予定"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "@IT",
+   "category": "国内IT",
+   "title": "パッチ適用は原則14日以内 IPA、SCS評価制度の関連ガイドを更新 ★3・★4の評価手続きを明確化",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/04/news029.html",
+   "published": "2026-12-04T11:00:00+09:00",
+   "title_ja": "IPA、SCS評価制度のガイドを更新",
+   "summary": [
+    "サプライチェーンセキュリティ評価基準を改定",
+    "脆弱性パッチ適用は原則14日以内と明記",
+    "★3・★4取得企業は評価手続きの確認を"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "@IT",
+   "category": "国内IT",
+   "title": "日立の生成AIで、障害発生時の「熟練者頼み」から脱却 日本取引所グループは“判断精度97％”をどう実現？",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/04/news027.html",
+   "published": "2026-12-04T09:45:00+09:00",
+   "title_ja": "日立の生成AIで障害対応の属人化を解消",
+   "summary": [
+    "障害対応の判断を熟練者に頼る現状を打破",
+    "生成AI活用で運用品質の均一化を実現",
+    "日本取引所グループの判断精度97％事例"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "@IT",
+   "category": "国内IT",
+   "title": "AIエージェントが増えるのに「人間向けAPIのまま」では何が問題か 約9000人調査で見えた実態",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/04/news044.html",
+   "published": "2026-12-04T09:00:00+09:00",
+   "title_ja": "AIエージェント普及とAPI管理の課題",
+   "summary": [
+    "4社に1社がAIエージェントを本番運用",
+    "人間向けAPIのままでは管理に限界",
+    "ID管理やセキュリティ対策の遅れが課題"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ITmedia エンタープライズ",
+   "category": "国内IT",
+   "title": "似た被害でも処分に差 サイバー事案の「経営責任」は何で決まるのか",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news025.html",
+   "published": "2026-12-04T07:00:00+09:00",
+   "title_ja": "サイバー事案の経営責任と処分の差",
+   "summary": [
+    "被害状況が似た企業間で異なる処分事例",
+    "経営責任の有無を分ける判断基準を解説",
+    "ガバナンスと再発防止策の重要性"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ITmedia エンタープライズ",
+   "category": "国内IT",
+   "title": "OpenAIとSalesforceが提携拡大 ChatGPTから商談更新、AIエージェント「dots」にも対応",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news034.html",
+   "published": "2026-12-04T07:00:00+09:00",
+   "title_ja": "OpenAIとSalesforceが提携拡大",
+   "summary": [
+    "ChatGPTからSalesforce業務の操作が可能に",
+    "AIエージェント「dots」による自動化対応",
+    "権限外操作を防ぐ統制機能が焦点"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ITmedia エンタープライズ",
+   "category": "国内IT",
+   "title": "モスフードサービスが脱「紙とExcel」 基幹システム刷新に向け、統合マスター基盤導入",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news040.html",
+   "published": "2026-12-04T07:00:00+09:00",
+   "title_ja": "モスフードが基幹システム刷新へ",
+   "summary": [
+    "2028年度までの基幹システム刷新を計画",
+    "紙とExcelによる管理からの脱却を目指す",
+    "統合マスター基盤導入で業務効率化へ"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ITmedia エンタープライズ",
+   "category": "国内IT",
+   "title": "ECC 6.0ユーザーの4社に1社が「使い続ける」 2年連続で増える第三者保守",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news033.html",
+   "published": "2026-12-04T07:00:00+09:00",
+   "title_ja": "SAP ECC 6.0の第三者保守が増加",
+   "summary": [
+    "S/4HANA移行が進む一方ECC 6.0継続も",
+    "標準保守期限を控え第三者保守の需要増",
+    "保守運用先選定がユーザーの課題に"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ITmedia エンタープライズ",
+   "category": "国内IT",
+   "title": "「AI利用率ほぼ100％」はゴールではなかった DXC Japanが次に「全社員FDE化」を掲げる理由",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news022.html",
+   "published": "2026-12-04T07:00:00+09:00",
+   "title_ja": "DXC Japanが掲げる全社員FDE化",
+   "summary": [
+    "AI利用率100％達成後の新たな目標",
+    "全社員のFDE（フルデジタルエンジニア）化",
+    "AI活用でROIを向上させるための戦略"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Azure Updates",
+   "category": "クラウド",
+   "title": "[Launched] Generally Available: Configure server information exposure in Azure Application Gateway",
+   "url": "https://azure.microsoft.com/updates?id=582734",
+   "published": "2026-12-04T04:21:32+09:00",
+   "title_ja": "Azure App Gatewayでサーバー情報隠蔽が可能に",
+   "summary": [
+    "HTTPレスポンスヘッダー等の情報制御に対応",
+    "デフォルトエラーページの情報露出を抑制",
+    "インフラ詳細の公開範囲を細かく設定可能"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Azure Updates",
+   "category": "クラウド",
+   "title": "[In preview] Public Preview: Managed At-Scale OpenTelemetry Data Collection using Azure Monitor pipeline",
+   "url": "https://azure.microsoft.com/updates?id=582683",
+   "published": "2026-12-04T02:00:34+09:00",
+   "title_ja": "Azure MonitorでOpenTelemetry収集がプレビュー",
+   "summary": [
+    "OpenTelemetryデータのマネージド収集機能",
+    "大規模環境でのテレメトリ収集を効率化",
+    "標準化された計測データの運用負荷を軽減"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Publickey",
+   "category": "国内IT",
+   "title": "AWS、PostgreSQLのデータベースブランチ機能をプレビュー公開。オリジナルのデータベースのコピーを簡単に作成可能",
+   "url": "https://www.publickey1.jp/blog/26/awspostgresql.html",
+   "published": "2026-12-04T00:34:06+09:00",
+   "title_ja": "Aurora PostgreSQLにブランチ機能",
+   "summary": [
+    "Amazon Aurora PostgreSQLでDBブランチ作成が可能に",
+    "オリジナルのDBコピーを容易に作成できる新機能",
+    "開発・テスト環境の構築効率化に貢献"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Publickey",
+   "category": "国内IT",
+   "title": "「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ",
+   "url": "https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html",
+   "published": "2026-12-04T00:29:28+09:00",
+   "title_ja": "AWS AI FactoriesがClaude等に対応",
+   "summary": [
+    "顧客データセンターにAI基盤を構築する新サービス",
+    "AnthropicのClaudeやOpenAIのモデルに対応",
+    "オンプレミス環境でのAI活用を支援"
+   ],
+   "summarized": true
+  }
+ ]
+}
