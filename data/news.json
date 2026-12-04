@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T07:47:13+09:00",
- "count": 60,
+ "generated_at": "2026-12-05T07:56:37+09:00",
+ "count": 109,
  "sources": [
   {
    "name": "Publickey",
@@ -195,6 +195,20 @@
     "医療用ソフトの脆弱性が公開直後に悪用",
     "認証情報の窃取を目的とした攻撃",
     "迅速なパッチ適用が求められる"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Security NEXT",
+   "category": "セキュリティ",
+   "title": "施設運営管理システムに不正アクセス、個人情報が流出 - ミズノ",
+   "url": "https://www.security-next.com/193768",
+   "published": "2026-12-04T21:36:10+09:00",
+   "title_ja": "ミズノの施設管理システムで情報流出",
+   "summary": [
+    "不正アクセスにより個人情報が流出。",
+    "スポーツ施設の管理システムが被害。",
+    "現在、影響範囲の調査を実施中。"
    ],
    "summarized": true
   },
@@ -605,6 +619,48 @@
    "summarized": true
   },
   {
+   "source": "@IT",
+   "category": "国内IT",
+   "title": "ソフトウェア開発はどう変わる？ 「組織設計」「人材育成」「開発プロセス」の新たな潮流――IPA調査",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/04/news036.html",
+   "published": "2026-12-04T08:15:00+09:00",
+   "title_ja": "AI時代のソフトウェア開発潮流",
+   "summary": [
+    "IPAが海外の動向を調査・報告",
+    "組織設計と人材育成が重要課題",
+    "開発プロセスの新たな構造を分析"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "@IT",
+   "category": "国内IT",
+   "title": "ARTEXを3分で陥落 AIハッカーを返り討ちにする“ハッカーほいほい”が有能過ぎた",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/04/news026.html",
+   "published": "2026-12-04T08:00:00+09:00",
+   "title_ja": "AIハッカーを返り討ちにする手法",
+   "summary": [
+    "攻撃用AIツールが逆に侵害される",
+    "最短27秒でroot権限を奪取",
+    "プロンプト不要の攻撃実証実験"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "セキュリティ",
+   "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
+   "published": "2026-12-04T07:14:03+09:00",
+   "title_ja": "App Storeの偽Meta広告管理アプリによるアカウント窃取",
+   "summary": [
+    "Metaの広告管理ツールを装う偽アプリが19個確認",
+    "Appleが該当アプリをApp Storeから削除",
+    "Facebookアカウントの不正アクセスを目的化"
+   ],
+   "summarized": true
+  },
+  {
    "source": "ITmedia エンタープライズ",
    "category": "国内IT",
    "title": "似た被害でも処分に差 サイバー事案の「経営責任」は何で決まるのか",
@@ -675,6 +731,118 @@
    "summarized": true
   },
   {
+   "source": "ITmedia エンタープライズ",
+   "category": "国内IT",
+   "title": "Claudeを自社データセンターで稼働、運用はAWS 顧客とAWSが決める「条件」とは",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news037.html",
+   "published": "2026-12-04T07:00:00+09:00",
+   "title_ja": "AWS、オンプレ環境でClaudeを提供",
+   "summary": [
+    "AWS AI Factoriesによる提供開始",
+    "AWSが専用インフラを構築・運用",
+    "入出力データをオンプレに保持可能"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "セキュリティ",
+   "title": "American Bar Association battles AI-powered cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+   "published": "2026-12-04T06:39:06+09:00",
+   "title_ja": "米国法曹協会がAI駆動のサイバー攻撃でサイト停止",
+   "summary": [
+    "AIを活用した悪意ある活動によりWebサイトを停止",
+    "攻撃の影響は1週間以上にわたって継続",
+    "組織のインフラに対する継続的な妨害行為"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "セキュリティ",
+   "title": "Critical vBulletin flaw lets attackers run commands without logging in",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
+   "published": "2026-12-04T06:04:26+09:00",
+   "title_ja": "vBulletinの脆弱性で認証なしのコマンド実行が可能",
+   "summary": [
+    "vBulletinに深刻なリモートコード実行の脆弱性",
+    "単一のリクエストでPHP関数やOSコマンドを実行可能",
+    "認証をバイパスしてサーバーを操作されるリスク"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "@IT",
+   "category": "国内IT",
+   "title": "AIエージェントを乗っ取る「プロンプトインジェクション」とは？ 情報漏えいの手口と身を守る対策",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/04/news012.html",
+   "published": "2026-12-04T05:00:00+09:00",
+   "title_ja": "AIエージェントへの攻撃対策",
+   "summary": [
+    "プロンプトインジェクションの脅威",
+    "AIの振る舞いを乗っ取る攻撃手法",
+    "利用者側が押さえるべき対策"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "@IT",
+   "category": "国内IT",
+   "title": "ソブリンAIはもはや経営課題 「攻めと守りの両輪」が必要とガートナー松本氏が提言",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/04/news010.html",
+   "published": "2026-12-04T05:00:00+09:00",
+   "title_ja": "経営課題としてのソブリンAI",
+   "summary": [
+    "地政学的リスクとAI基盤の重要性",
+    "攻めと守りの両輪での対応が必要",
+    "経営層による正しい理解が不可欠"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "@IT",
+   "category": "国内IT",
+   "title": "「AI-Ready」から「エージェントReady」へ 自律型AI時代のデータ戦略",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/04/news002.html",
+   "published": "2026-12-04T05:00:00+09:00",
+   "title_ja": "自律型AI時代のデータ戦略",
+   "summary": [
+    "AI-Readyからエージェント対応へ",
+    "自律連携には新たなデータ基盤が必要",
+    "エージェントの信頼性を支える設計"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "@IT",
+   "category": "国内IT",
+   "title": "「仕様書がない」のにテストをどう作る？ レガシー移行で頼る“現新比較”にも限界",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/04/news011.html",
+   "published": "2026-12-04T05:00:00+09:00",
+   "title_ja": "仕様書なきレガシー移行のテスト",
+   "summary": [
+    "現行仕様書がない場合のテスト設計",
+    "AI生成テストの不具合継承リスク",
+    "実務における注意点を解説"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "セキュリティ",
+   "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+   "published": "2026-12-04T04:21:39+09:00",
+   "title_ja": "Linuxの21年前の脆弱性でIPv6ファイアウォール回避",
+   "summary": [
+    "Linuxカーネルに長年放置された脆弱性が判明",
+    "細工されたIPv6パケットでFWルールを回避可能",
+    "リモートからの攻撃を許す深刻なセキュリティ欠陥"
+   ],
+   "summarized": true
+  },
+  {
    "source": "Azure Updates",
    "category": "クラウド",
    "title": "[Launched] Generally Available: Configure server information exposure in Azure Application Gateway",
@@ -699,6 +867,62 @@
     "Netfilterの21年前の欠陥が判明",
     "細工したパケットでFW回避が可能",
     "認証不要でリモート攻撃が成立"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "セキュリティ",
+   "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+   "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+   "published": "2026-12-04T02:45:35+09:00",
+   "title_ja": "AI攻撃の激化と巧妙化する手口",
+   "summary": [
+    "AIによる認証情報収集が活発化。",
+    "脆弱なサーバを狙う攻撃が高速化。",
+    "セキュリティチェックを悪用する手口も。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "セキュリティ",
+   "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+   "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+   "published": "2026-12-04T02:43:10+09:00",
+   "title_ja": "CODESYSに深刻な脆弱性",
+   "summary": [
+    "産業用コントローラに深刻な脆弱性。",
+    "認証なしでコード実行の恐れ。",
+    "ネットワーク経由の攻撃に注意。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "セキュリティ",
+   "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+   "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+   "published": "2026-12-04T02:24:41+09:00",
+   "title_ja": "PyPIで悪意あるパッケージを検知",
+   "summary": [
+    "依存関係を鍵にする新手法を確認。",
+    "PyPIを標的とした攻撃が継続中。",
+    "ライブラリ導入時の検証を徹底。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "セキュリティ",
+   "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+   "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+   "published": "2026-12-04T02:04:49+09:00",
+   "title_ja": "AIツールを狙う偽MCPサーバの脅威",
+   "summary": [
+    "GitHub上の偽MCPサーバにマルウェア。",
+    "AIエージェント経由で実行される。",
+    "外部ツールの導入には十分な注意を。"
    ],
    "summarized": true
   },
@@ -745,6 +969,146 @@
    "summarized": true
   },
   {
+   "source": "The Hacker News",
+   "category": "セキュリティ",
+   "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+   "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+   "published": "2026-12-03T23:13:09+09:00",
+   "title_ja": "欧州ホテル業界を狙うLunex攻撃",
+   "summary": [
+    "偽の翻訳拡張機能を装う攻撃。",
+    "情報窃取型マルウェアを配布。",
+    "不審なスクリプト実行の監視を。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Security NEXT",
+   "category": "セキュリティ",
+   "title": "飲食チェーンの顧客や従業員の個人情報流出 - 安楽亭",
+   "url": "https://www.security-next.com/193696",
+   "published": "2026-12-03T22:23:57+09:00",
+   "title_ja": "安楽亭で顧客・従業員の個人情報流出",
+   "summary": [
+    "第三者によるサーバ侵害を確認。",
+    "顧客および従業員の個人情報が流出。",
+    "被害状況の調査と対策を実施中。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "セキュリティ",
+   "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+   "url": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+   "published": "2026-12-03T21:34:55+09:00",
+   "title_ja": "MFAを回避する攻撃手法の現状",
+   "summary": [
+    "AIによるフィッシングの高速・大規模化。",
+    "MFA導入済みでもアカウント乗っ取り。",
+    "耐フィッシングMFAの検討を推奨。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "セキュリティ",
+   "title": "Patches Take Weeks, Here's What to Do Until Then",
+   "url": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
+   "published": "2026-12-03T21:03:32+09:00",
+   "title_ja": "脆弱性パッチ公開までの待機期間におけるリスク対策",
+   "summary": [
+    "脆弱性パッチの公開には数週間かかる場合がある",
+    "攻撃者はパッチ適用前の脆弱性を狙う傾向が強まっている",
+    "脆弱性悪用がデータ侵害の主要な侵入経路となっている"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Security NEXT",
+   "category": "セキュリティ",
+   "title": "不正アクセスで受託業務の個人情報が流出 - プレステージ関連会社",
+   "url": "https://www.security-next.com/192755",
+   "published": "2026-12-03T20:32:05+09:00",
+   "title_ja": "プレステージ関連会社で情報流出",
+   "summary": [
+    "業務システムへの不正アクセスを確認。",
+    "受託業務に関連する個人情報が流出。",
+    "グループ全体でのセキュリティ強化を。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "セキュリティ",
+   "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+   "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+   "published": "2026-12-03T18:33:45+09:00",
+   "title_ja": "vBulletinの深刻な脆弱性でRCEのPoCが公開",
+   "summary": [
+    "認証不要でOSコマンドを実行可能な脆弱性が判明",
+    "CVE-2026-137330として11月に修正済み",
+    "研究者による詳細な分析とPoCが公開された"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "@IT",
+   "category": "国内IT",
+   "title": "「Excel台帳をシステム化して」の丸投げにどう答える？ 情シス向け“移行先”判断ガイド",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/03/news026.html",
+   "published": "2026-12-03T18:00:00+09:00",
+   "title_ja": "Excel台帳のシステム化ガイド",
+   "summary": [
+    "現業部門からの依頼への対応策",
+    "システム化判断のためのガイド公開",
+    "情シス向けの移行先判断基準"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "セキュリティ",
+   "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+   "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+   "published": "2026-12-03T17:56:46+09:00",
+   "title_ja": "自律型AIエージェントによるPerplexityへの攻撃",
+   "summary": [
+    "LLM駆動の自律型エージェントがインフラを標的化",
+    "クラウドやAIサービスの認証情報奪取が目的",
+    "使い捨てアカウントとプロキシを駆使した攻撃"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Security NEXT",
+   "category": "セキュリティ",
+   "title": "就職支援サイトで個人情報が閲覧可能に - 福井県",
+   "url": "https://www.security-next.com/193495",
+   "published": "2026-12-03T17:50:31+09:00",
+   "title_ja": "福井県の就職支援サイトで情報漏洩",
+   "summary": [
+    "就職支援サイト「291JOBS」で漏洩。",
+    "学生や社会人の個人情報が閲覧可能に。",
+    "原因究明と再発防止策の策定を。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "@IT",
+   "category": "国内IT",
+   "title": "「NVIDIA、AMDの先端GPUを試せる」“無償”トライアル 自社モデルでトークン効率を検証可能",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/03/news025.html",
+   "published": "2026-12-03T17:30:00+09:00",
+   "title_ja": "先端GPUの無償トライアル提供",
+   "summary": [
+    "B300やMI350Xをボード単位で提供",
+    "自社モデルの推論効率を検証可能",
+    "ソニーネットワークによる募集"
+   ],
+   "summarized": true
+  },
+  {
    "source": "@IT 自分戦略研究所",
    "category": "キャリア",
    "title": "メルカリでもSCSKでもない、エンジニア転職で「ChatGPT」が推薦するIT業界企業のトップは？",
@@ -755,6 +1119,216 @@
     "ChatGPTが紹介する企業を業界別に順位付け",
     "IT・ソフトウェア業界ではSCSKが上位",
     "メルカリも高い評価を得る結果に"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "セキュリティ",
+   "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
+   "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+   "published": "2026-12-03T16:03:36+09:00",
+   "title_ja": "NSAが耐量子暗号への早期移行を緊急要請",
+   "summary": [
+    "AIによる暗号技術への脅威が新たに判明",
+    "国家安全保障システムに対し移行加速を指示",
+    "既存の暗号システムに対する重大なリスク"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "セキュリティ",
+   "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+   "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+   "published": "2026-12-03T15:44:42+09:00",
+   "title_ja": "TeamCityの深刻な脆弱性でビルドエージェントが乗っ取り可能に",
+   "summary": [
+    "オンプレミス版TeamCityに認証回避の脆弱性",
+    "CVSSスコア9.1の深刻なリモートコード実行",
+    "未認証の攻撃者がビルドエージェントを制御可能"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Security NEXT",
+   "category": "セキュリティ",
+   "title": "「TeamCity」に深刻な脆弱性 - ビルド成果物改ざんのおそれ",
+   "url": "https://www.security-next.com/193718",
+   "published": "2026-12-03T15:17:19+09:00",
+   "title_ja": "TeamCityに深刻な脆弱性",
+   "summary": [
+    "CI/CDツールTeamCityに脆弱性。",
+    "機密情報漏洩や成果物改ざんの恐れ。",
+    "早急なアップデートと影響調査を。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ITmedia エンタープライズ",
+   "category": "国内IT",
+   "title": "顧客数は年初の約4倍 世界で急伸する法務AI「Legora」は日本市場をどう開拓するのか",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/03/news038.html",
+   "published": "2026-12-03T15:00:00+09:00",
+   "title_ja": "法務AI「Legora」が日本市場へ",
+   "summary": [
+    "海外発の法務特化型AIサービス",
+    "顧客数は年初の約4倍に急伸",
+    "日本市場での本格展開を開始"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Security NEXT",
+   "category": "セキュリティ",
+   "title": "WatchGuardのエンドポイント保護製品に深刻な脆弱性",
+   "url": "https://www.security-next.com/193697",
+   "published": "2026-12-03T14:42:24+09:00",
+   "title_ja": "WatchGuard製品に深刻な脆弱性",
+   "summary": [
+    "エンドポイント保護製品に29件の脆弱性。",
+    "リモートからの任意コード実行の恐れ。",
+    "早急なパッチ適用と対策を推奨。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "@IT",
+   "category": "国内IT",
+   "title": "「Windows Server 2016」の更新を本番環境“無傷”で試せる80万円からの検証ラボ",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/03/news018.html",
+   "published": "2026-12-03T13:00:00+09:00",
+   "title_ja": "OS更新を無傷で試せる検証ラボ",
+   "summary": [
+    "Windows Server 2016の更新支援",
+    "本番環境を維持した動作確認が可能",
+    "OSモダナイゼーション検証ラボ"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "@IT",
+   "category": "国内IT",
+   "title": "ランサムウェア被害は減るどころか過去最多 不正アクセスが相次ぐ影で1063件を記録",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/03/news031.html",
+   "published": "2026-12-03T12:45:00+09:00",
+   "title_ja": "ランサムウェア被害が過去最多",
+   "summary": [
+    "2026年10月に過去最多を記録",
+    "商用AIを駆使する新興グループ",
+    "脅威は依然として深刻な状況"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Security NEXT",
+   "category": "セキュリティ",
+   "title": "「109シネマズ」で個人情報流出か - チケット販売にも影響",
+   "url": "https://www.security-next.com/193709",
+   "published": "2026-12-03T11:19:59+09:00",
+   "title_ja": "109シネマズで個人情報流出の可能性",
+   "summary": [
+    "公式Webサイトへの不正アクセス。",
+    "個人情報流出の可能性と販売への影響。",
+    "現在、詳細な調査と対応を実施中。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ITmedia エンタープライズ",
+   "category": "国内IT",
+   "title": "社内コードの7割超をAIが書くOracle 新製品で脆弱性の発見と修正もAIに任せる",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/03/news006.html",
+   "published": "2026-12-03T10:40:00+09:00",
+   "title_ja": "Oracle、AIによる脆弱性修正へ",
+   "summary": [
+    "社内コードの7割超をAIが生成",
+    "脆弱性発見から修正までAIが対応",
+    "悪意あるパッケージ混入対策を強化"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Security NEXT",
+   "category": "セキュリティ",
+   "title": "「Django」に「Django4Shell」など7件の脆弱性 - 修正版公開",
+   "url": "https://www.security-next.com/193690",
+   "published": "2026-12-03T10:33:11+09:00",
+   "title_ja": "Djangoに7件の脆弱性、修正版公開",
+   "summary": [
+    "Djangoに複数の脆弱性が判明。",
+    "「Django4Shell」などを含む。",
+    "早急なセキュリティアップデートを。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ITmedia エンタープライズ",
+   "category": "国内IT",
+   "title": "財務幹部の54％が人員・コスト削減でAI予算を確保へ AI定着前に人員を減らすと何が起きるか",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/03/news014.html",
+   "published": "2026-12-03T10:30:00+09:00",
+   "title_ja": "AI予算確保で人員削減の動き",
+   "summary": [
+    "財務幹部の54％が人員削減を検討",
+    "浮いたコストをAI予算へ充当",
+    "業務定着前の人員減によるリスク"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Security NEXT",
+   "category": "セキュリティ",
+   "title": "「Gemini CLI」の自動トリアージに深刻な脆弱性 - 5月に修正",
+   "url": "https://www.security-next.com/193685",
+   "published": "2026-12-03T09:59:25+09:00",
+   "title_ja": "Gemini CLIの自動トリアージに脆弱性",
+   "summary": [
+    "GitHub Actions上の処理に脆弱性。",
+    "深刻な影響を及ぼす可能性があった。",
+    "5月に修正済み、環境の確認を。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Security NEXT",
+   "category": "セキュリティ",
+   "title": "AI自動化でサイバー攻撃が高速大規模化 - 米当局が警鐘",
+   "url": "https://www.security-next.com/193679",
+   "published": "2026-12-03T09:24:53+09:00",
+   "title_ja": "AI活用によるサイバー攻撃の高速化",
+   "summary": [
+    "AIエージェントによる攻撃が大規模化。",
+    "攻撃の高速化に対し多層防御を強化。",
+    "インシデント対応体制の再確認を。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ITmedia エンタープライズ",
+   "category": "国内IT",
+   "title": "6割超の本番AI、KPIを達成できていなかった IDC調査",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/03/news027.html",
+   "published": "2026-12-03T08:00:00+09:00",
+   "title_ja": "本番AIの6割超がKPI未達",
+   "summary": [
+    "アジア太平洋地域の調査結果",
+    "KPI達成は全体の37％にとどまる",
+    "導入後の変更が困難な領域に注意"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ITmedia エンタープライズ",
+   "category": "国内IT",
+   "title": "機密情報・個人情報の漏えいは約1.6倍 シャドーITのトラブル経験率をLINE WORKSが発表",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/02/news045.html",
+   "published": "2026-12-03T08:00:00+09:00",
+   "title_ja": "シャドーITによる情報漏えいリスク",
+   "summary": [
+    "私物端末利用者の漏えい率が1.6倍",
+    "業務連絡での私用アカウント利用",
+    "IT部門が注視すべきトラブルの存在"
    ],
    "summarized": true
   },
@@ -867,6 +1441,118 @@
     "VMware製品群に複数の脆弱性を確認",
     "仮想基盤のセキュリティ確保を推奨",
     "ベンダー提供の修正版適用が必要"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "JPCERT/CC",
+   "category": "セキュリティ",
+   "title": "Weekly Report: 複数のASUS製品に脆弱性",
+   "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#8",
+   "published": "2026-12-02T09:07:00+09:00",
+   "title_ja": "ASUS製品の複数脆弱性",
+   "summary": [
+    "ASUS製品における脆弱性の報告",
+    "セキュリティ対策の確認を推奨",
+    "詳細は各レポートを参照"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "JPCERT/CC",
+   "category": "セキュリティ",
+   "title": "Weekly Report: 複数のAdobe製品に脆弱性",
+   "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#9",
+   "published": "2026-12-02T09:07:00+09:00",
+   "title_ja": "Adobe製品の複数脆弱性",
+   "summary": [
+    "Adobe製品における脆弱性の報告",
+    "最新版へのアップデートを推奨",
+    "セキュリティリスクへの対応"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "JPCERT/CC",
+   "category": "セキュリティ",
+   "title": "Weekly Report: Hex.pmに信頼できないデータのデシリアライゼーションの脆弱性",
+   "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#10",
+   "published": "2026-12-02T09:07:00+09:00",
+   "title_ja": "Hex.pmのデシリアライゼーション脆弱性",
+   "summary": [
+    "信頼できないデータの処理に問題",
+    "デシリアライゼーションの脆弱性",
+    "システムへの影響と対策の確認"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "JPCERT/CC",
+   "category": "セキュリティ",
+   "title": "Weekly Report: Ghostscriptに解放済みメモリの使用の脆弱性",
+   "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#11",
+   "published": "2026-12-02T09:07:00+09:00",
+   "title_ja": "Ghostscriptのメモリ脆弱性",
+   "summary": [
+    "解放済みメモリ使用の脆弱性",
+    "Ghostscriptにおけるリスク",
+    "パッチ適用等の対応を推奨"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "JPCERT/CC",
+   "category": "セキュリティ",
+   "title": "Weekly Report: 複数のElastic製品に脆弱性",
+   "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#12",
+   "published": "2026-12-02T09:07:00+09:00",
+   "title_ja": "複数のElastic製品に脆弱性",
+   "summary": [
+    "複数のElastic製品で脆弱性を確認。",
+    "詳細な影響範囲の確認を推奨。",
+    "最新版へのアップデートを検討。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "JPCERT/CC",
+   "category": "セキュリティ",
+   "title": "Weekly Report: Google Chromeに不適切な入力検証の脆弱性",
+   "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#13",
+   "published": "2026-12-02T09:07:00+09:00",
+   "title_ja": "Google Chromeに入力検証の脆弱性",
+   "summary": [
+    "Google Chromeに不適切な入力検証の脆弱性。",
+    "ブラウザ経由の攻撃リスクに注意。",
+    "最新バージョンへの更新を推奨。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "JPCERT/CC",
+   "category": "セキュリティ",
+   "title": "Weekly Report: 複数のHPE製品に脆弱性",
+   "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#14",
+   "published": "2026-12-02T09:07:00+09:00",
+   "title_ja": "複数のHPE製品に脆弱性",
+   "summary": [
+    "複数のHPE製品で脆弱性を確認。",
+    "インフラ管理者は影響範囲の確認を。",
+    "ベンダーの修正情報を確認し対応を。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "JPCERT/CC",
+   "category": "セキュリティ",
+   "title": "Weekly Report: JPCERT/CCが「TSUBAMEレポート Overflow（2026年7-9月）」を公開",
+   "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#15",
+   "published": "2026-12-02T09:07:00+09:00",
+   "title_ja": "JPCERT/CCがTSUBAMEレポートを公開",
+   "summary": [
+    "JPCERT/CCが2026年7-9月版を公開。",
+    "観測された攻撃傾向の把握に活用。",
+    "セキュリティ対策の参考資料として。"
    ],
    "summarized": true
   },
