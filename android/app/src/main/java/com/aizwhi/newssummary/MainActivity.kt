@@ -175,7 +175,7 @@ class MainActivity : Activity() {
         row.addView(text(src.name, 16f, Color.WHITE, bold = true))
         row.addView(text("  ${src.category}", 11f, catColor(src.category)))
         row.addView(android.view.View(this), LinearLayout.LayoutParams(0, 1, 1f))
-        row.addView(text(if (unread > 0) "未読 $unread / $n件" else "$n件", 12f, GRAY))
+        row.addView(text(if (unread > 0) "未読 ${unread} / ${n}件" else "${n}件", 12f, GRAY))
         row.addView(text(if (closed) "  ▶" else "  ▼", 12f, GRAY))
         return row
     }
