@@ -105,7 +105,8 @@ object News {
     private val SITE_COLORS = intArrayOf(
         0xFF5AD19A.toInt(), 0xFF4DA3FF.toInt(), 0xFFE0B354.toInt(), 0xFFFF9F43.toInt(), 0xFF7FD3FF.toInt(),
         0xFFFF6B6B.toInt(), 0xFFC58CFF.toInt(), 0xFFFF8CC6.toInt(), 0xFFB5E36B.toInt(), 0xFF9AA0FF.toInt(),
-        0xFFFFD166.toInt(),
+        0xFFFFD166.toInt(), 0xFF4ECDC4.toInt(), 0xFFF38181.toInt(), 0xFFA0E7E5.toInt(), 0xFFFFAAA5.toInt(),
+        0xFF95E1D3.toInt(), 0xFFDDA0DD.toInt(), 0xFFF9ED69.toInt(), 0xFF6C9BFF.toInt(),
     )
 
     fun siteColor(sources: List<Source>, name: String): Int {
@@ -118,6 +119,10 @@ object News {
         "国内IT" -> 0xFF5AD19A.toInt()
         "セキュリティ" -> 0xFFFF6B6B.toInt()
         "キャリア" -> 0xFFC58CFF.toInt()
+        "AI" -> 0xFFFF8CC6.toInt()
+        "Windows" -> 0xFF7FD3FF.toInt()
+        "ネットワーク" -> 0xFFFF9F43.toInt()
+        "開発" -> 0xFFB5E36B.toInt()
         else -> 0xFFE0B354.toInt()
     }
 
