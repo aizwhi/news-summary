@@ -80,7 +80,7 @@ def fetch_feed(feed: dict, now: datetime) -> list[dict]:
             "published": (t or now).astimezone(JST).isoformat(),
             "_text": clean(e.get("summary") or e.get("description") or ""),
         })
-        if len(items) >= PER_FEED:
+        if len(items) >= feed.get("max", PER_FEED):  # 件数の多いサイト(JVNなど)は "max" で絞る
             break
     print(f"{feed['name']}: {len(items)}件")
     return items

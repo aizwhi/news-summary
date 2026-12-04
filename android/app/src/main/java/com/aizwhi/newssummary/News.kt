@@ -106,7 +106,9 @@ object News {
         0xFF5AD19A.toInt(), 0xFF4DA3FF.toInt(), 0xFFE0B354.toInt(), 0xFFFF9F43.toInt(), 0xFF7FD3FF.toInt(),
         0xFFFF6B6B.toInt(), 0xFFC58CFF.toInt(), 0xFFFF8CC6.toInt(), 0xFFB5E36B.toInt(), 0xFF9AA0FF.toInt(),
         0xFFFFD166.toInt(), 0xFF4ECDC4.toInt(), 0xFFF38181.toInt(), 0xFFA0E7E5.toInt(), 0xFFFFAAA5.toInt(),
-        0xFF95E1D3.toInt(), 0xFFDDA0DD.toInt(), 0xFFF9ED69.toInt(), 0xFF6C9BFF.toInt(),
+        0xFF95E1D3.toInt(), 0xFFDDA0DD.toInt(), 0xFFF9ED69.toInt(), 0xFF6C9BFF.toInt(), 0xFFFFB86B.toInt(),
+        0xFF8BE9FD.toInt(), 0xFFE6A0FF.toInt(), 0xFFA8E6A3.toInt(), 0xFFFF7AA2.toInt(), 0xFFC9B6FF.toInt(),
+        0xFF7CE0B5.toInt(), 0xFFFFC2E2.toInt(), 0xFFB0C4FF.toInt(),
     )
 
     fun siteColor(sources: List<Source>, name: String): Int {
@@ -123,6 +125,9 @@ object News {
         "Windows" -> 0xFF7FD3FF.toInt()
         "ネットワーク" -> 0xFFFF9F43.toInt()
         "開発" -> 0xFFB5E36B.toInt()
+        "脆弱性" -> 0xFFFF7AA2.toInt()
+        "ガジェット" -> 0xFF8BE9FD.toInt()
+        "車" -> 0xFFFFB86B.toInt()
         else -> 0xFFE0B354.toInt()
     }
 
@@ -164,10 +169,52 @@ object News {
         val hidden = hiddenCats(ctx)
         val since = System.currentTimeMillis() - windowHours(ctx) * 3600_000L
         val read = if (hideRead(ctx)) readSet(ctx) else emptySet()
+        val carWords = carWords(ctx)
         val items = feed.items.filter {
-            it.category !in hidden && (it.epochMs == 0L || it.epochMs >= since) && it.url !in read
+            it.category !in hidden && (it.epochMs == 0L || it.epochMs >= since) && it.url !in read &&
+                (it.category != CAR || carWords.isEmpty() || matches(it, carWords))
         }
         return feed.copy(items = items)
+    }
+
+    // ---- 車のニュースの絞り込み（メーカー・車種） ----
+    const val CAR = "車"
+
+    /** メーカー名と、記事中での書かれ方 */
+    val MAKERS = listOf(
+        "トヨタ" to listOf("トヨタ", "TOYOTA"),
+        "レクサス" to listOf("レクサス", "LEXUS"),
+        "ホンダ" to listOf("ホンダ", "HONDA"),
+        "日産" to listOf("日産", "NISSAN"),
+        "マツダ" to listOf("マツダ", "MAZDA"),
+        "スバル" to listOf("スバル", "SUBARU"),
+        "スズキ" to listOf("スズキ", "SUZUKI"),
+        "ダイハツ" to listOf("ダイハツ", "DAIHATSU"),
+        "三菱" to listOf("三菱自", "MITSUBISHI"),
+        "輸入車" to listOf("メルセデス", "BMW", "アウディ", "フォルクスワーゲン", "ポルシェ", "ボルボ",
+            "テスラ", "BYD", "ヒョンデ", "ジープ", "プジョー", "ルノー", "フィアット", "MINI", "ランドローバー"),
+    )
+    fun carMakers(ctx: Context): Set<String> = prefs(ctx).getStringSet("car_makers", emptySet()) ?: emptySet()
+    fun setCarMaker(ctx: Context, m: String, on: Boolean) {
+        val set = carMakers(ctx).toMutableSet()
+        if (on) set.add(m) else set.remove(m)
+        prefs(ctx).edit().putStringSet("car_makers", set).apply()
+    }
+    /** 車種などの自由入力（「、」「,」「空白」区切り） */
+    fun carKeywords(ctx: Context) = prefs(ctx).getString("car_keywords", "") ?: ""
+    fun setCarKeywords(ctx: Context, s: String) = prefs(ctx).edit().putString("car_keywords", s).apply()
+
+    /** 絞り込みに使う言葉。空なら絞り込まない */
+    fun carWords(ctx: Context): List<String> {
+        val chosen = carMakers(ctx)
+        val fromMakers = MAKERS.filter { it.first in chosen }.flatMap { it.second }
+        val free = carKeywords(ctx).split(Regex("[,、，　\\s]+")).map { it.trim() }.filter { it.isNotEmpty() }
+        return fromMakers + free
+    }
+
+    private fun matches(a: Article, words: List<String>): Boolean {
+        val text = a.title + " " + a.summary.joinToString(" ")
+        return words.any { text.contains(it, ignoreCase = true) }
     }
 
     /** 全カテゴリ（設定画面用、サイト一覧の順） */

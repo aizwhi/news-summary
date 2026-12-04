@@ -8,7 +8,9 @@ import android.graphics.Typeface
 import android.os.Bundle
 import android.view.ViewGroup
 import android.widget.Button
+import android.view.inputmethod.EditorInfo
 import android.widget.CheckBox
+import android.widget.EditText
 import android.widget.LinearLayout
 import android.widget.RadioButton
 import android.widget.RadioGroup
@@ -54,7 +56,7 @@ class SettingsActivity : Activity() {
         // カテゴリ
         root.addView(section("表示するカテゴリ"))
         val all = News.load(this)
-        val cats = News.allCategories(all).ifEmpty { listOf("国内IT", "キャリア", "ネットワーク", "AI", "Windows", "開発", "クラウド", "セキュリティ") }
+        val cats = News.allCategories(all).ifEmpty { listOf("国内IT", "キャリア", "ネットワーク", "AI", "Windows", "開発", "クラウド", "セキュリティ", "脆弱性", "ガジェット", "車") }
         val hidden = News.hiddenCats(this)
         for (c in cats) {
             val sites = all?.sources.orEmpty().filter { it.category == c }.joinToString("・") { it.name }
@@ -71,6 +73,42 @@ class SettingsActivity : Activity() {
             })
             if (sites.isNotBlank()) root.addView(text(sites, 11f, GRAY).apply { setPadding(dp(32), 0, 0, dp(6)) })
         }
+
+        // 車のニュースの絞り込み
+        root.addView(section("車のニュースの絞り込み"))
+        root.addView(text("選んだメーカーや入力した車種を含む記事だけを表示します。何も選ばなければすべて表示。", 12f, GRAY))
+        val chosen = News.carMakers(this)
+        News.MAKERS.map { it.first }.chunked(3).forEach { rowMakers ->
+            val row = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
+            for (m in rowMakers) {
+                row.addView(CheckBox(this).apply {
+                    text = m
+                    textSize = 14f
+                    setTextColor(Color.WHITE)
+                    buttonTintList = ColorStateList.valueOf(News.catColor(News.CAR))
+                    isChecked = m in chosen
+                    setOnCheckedChangeListener { _, on ->
+                        News.setCarMaker(this@SettingsActivity, m, on)
+                        changed()
+                    }
+                }, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
+            }
+            repeat(3 - rowMakers.size) { row.addView(android.view.View(this), LinearLayout.LayoutParams(0, 1, 1f)) }
+            root.addView(row)
+        }
+        root.addView(text("車種・キーワード（「、」区切り）", 12f, GRAY).apply { setPadding(0, dp(8), 0, 0) })
+        val input = EditText(this).apply {
+            setText(News.carKeywords(this@SettingsActivity))
+            hint = "例：ヴォクシー、ノア、プリウス"
+            textSize = 15f
+            setTextColor(Color.WHITE)
+            setHintTextColor(0xFF6B7078.toInt())
+            setSingleLine(true)
+            imeOptions = EditorInfo.IME_ACTION_DONE
+            setOnEditorActionListener { _, _, _ -> saveCar(); false }
+        }
+        carInput = input
+        root.addView(input)
 
         // 既読
         root.addView(section("既読の記事"))
@@ -100,6 +138,22 @@ class SettingsActivity : Activity() {
             .apply { setPadding(0, dp(16), 0, 0) })
 
         setContentView(ScrollView(this).apply { addView(root) })
+    }
+
+    private var carInput: EditText? = null
+
+    /** 車種の入力は、確定したときと画面を離れるときに保存する */
+    private fun saveCar() {
+        val t = carInput?.text?.toString()?.trim() ?: return
+        if (t != News.carKeywords(this)) {
+            News.setCarKeywords(this, t)
+            changed()
+        }
+    }
+
+    override fun onPause() {
+        super.onPause()
+        saveCar()
     }
 
     /** 設定が変わったらウィジェットと一覧を描き直す */
