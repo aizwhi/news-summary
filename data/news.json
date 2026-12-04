@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T00:55:42+09:00",
- "count": 52,
+ "generated_at": "2026-12-05T07:47:13+09:00",
+ "count": 60,
  "sources": [
   {
    "name": "Publickey",
@@ -9,6 +9,10 @@
   {
    "name": "ITmedia エンタープライズ",
    "category": "国内IT"
+  },
+  {
+   "name": "@IT 自分戦略研究所",
+   "category": "キャリア"
   },
   {
    "name": "@IT",
@@ -40,6 +44,76 @@
   }
  ],
  "items": [
+  {
+   "source": "ITmedia エンタープライズ",
+   "category": "国内IT",
+   "title": "ServiceNowのヘルプデスク権限で管理者セッションを奪取 修正後も残る“仕様”とは",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news016.html",
+   "published": "2026-12-05T07:00:00+09:00",
+   "title_ja": "ServiceNowのセッション奪取脆弱性",
+   "summary": [
+    "管理者権限なしで他人のセッション奪取が可能",
+    "パスワード不要で認証情報が盗まれるリスク",
+    "悪用可能な低権限ロールの特定が重要"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "セキュリティ",
+   "title": "G.SKILL website hacked to distribute malware in software downloads",
+   "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+   "published": "2026-12-05T06:56:42+09:00",
+   "title_ja": "G.SKILL公式サイトが改ざん被害",
+   "summary": [
+    "公式サイトのソフト配布リンクが改ざん",
+    "ダウンロードしたソフトにバックドア混入",
+    "Windows環境を狙ったマルウェア配布"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "セキュリティ",
+   "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+   "published": "2026-12-05T04:18:19+09:00",
+   "title_ja": "TeamCityの脆弱性を悪用した攻撃",
+   "summary": [
+    "CVE-2026-136858を悪用した攻撃を確認",
+    "オンプレミス版TeamCityが標的",
+    "ビルドエージェントの乗っ取りが発生"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "セキュリティ",
+   "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+   "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+   "published": "2026-12-05T03:09:49+09:00",
+   "title_ja": "ChromeがECDSA P-256証明書を遮断",
+   "summary": [
+    "2027年3月にP-256証明書の信頼を停止",
+    "耐量子計算機暗号への移行を加速",
+    "証明書発行局は対応の検討が必要"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "セキュリティ",
+   "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+   "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+   "published": "2026-12-05T01:16:11+09:00",
+   "title_ja": "ロシア・ベラルーシを狙うEAGERBEE",
+   "summary": [
+    "EAGERBEEバックドアに新プラグイン確認",
+    "HiveMindが50以上のコマンドを実行可能",
+    "2024年より標的型攻撃で悪用を確認"
+   ],
+   "summarized": true
+  },
   {
    "source": "BleepingComputer",
    "category": "セキュリティ",
@@ -223,8 +297,8 @@
    "summarized": true
   },
   {
-   "source": "@IT",
-   "category": "国内IT",
+   "source": "@IT 自分戦略研究所",
+   "category": "キャリア",
    "title": "「社長もYouTuberも抜いた」 男子中学生のなりたい職業1位に返り咲いた職種と、その理由",
    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/03/news079.html",
    "published": "2026-12-04T18:00:00+09:00",
@@ -517,6 +591,20 @@
    "summarized": true
   },
   {
+   "source": "@IT 自分戦略研究所",
+   "category": "キャリア",
+   "title": "「AIでエンジニアは不要になる」はもう昔話 5割の日本企業が採用数と提示年収を引き上げる理由",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/03/news077.html",
+   "published": "2026-12-04T08:30:00+09:00",
+   "title_ja": "AI普及でも高まるITエンジニアの需要",
+   "summary": [
+    "半数以上の企業でエンジニア採用数が増加",
+    "6割超の企業が採用難易度の上昇を実感",
+    "提示年収を引き上げる企業も増加傾向"
+   ],
+   "summarized": true
+  },
+  {
    "source": "ITmedia エンタープライズ",
    "category": "国内IT",
    "title": "似た被害でも処分に差 サイバー事案の「経営責任」は何で決まるのか",
@@ -653,6 +741,34 @@
     "顧客データセンターにAI基盤を構築する新サービス",
     "AnthropicのClaudeやOpenAIのモデルに対応",
     "オンプレミス環境でのAI活用を支援"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "@IT 自分戦略研究所",
+   "category": "キャリア",
+   "title": "メルカリでもSCSKでもない、エンジニア転職で「ChatGPT」が推薦するIT業界企業のトップは？",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news088.html",
+   "published": "2026-12-03T17:00:00+09:00",
+   "title_ja": "ChatGPTが推薦するIT企業ランキング",
+   "summary": [
+    "ChatGPTが紹介する企業を業界別に順位付け",
+    "IT・ソフトウェア業界ではSCSKが上位",
+    "メルカリも高い評価を得る結果に"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "@IT 自分戦略研究所",
+   "category": "キャリア",
+   "title": "「エンジニアとして米国で10年生き残った」英語学習法と、たどり着いた“スコアより大切な力”",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/03/news009.html",
+   "published": "2026-12-03T05:00:00+09:00",
+   "title_ja": "米国で生き残るエンジニアの英語力",
+   "summary": [
+    "AI時代でも直接的な意思疎通能力は必須",
+    "海外との協業やマネジメントで重要視",
+    "スコアよりも実務で使える英語力が鍵"
    ],
    "summarized": true
   },
