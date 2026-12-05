@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T11:33:00+09:00",
- "count": 328,
+ "generated_at": "2026-12-06T02:16:29+09:00",
+ "count": 353,
  "sources": [
   {
    "name": "Publickey",
@@ -109,6 +109,174 @@
  ],
  "items": [
   {
+   "source": "BleepingComputer",
+   "category": "セキュリティ",
+   "title": "GL.iNet admits using reverse shells on routers during breach response",
+   "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+   "published": "2026-12-06T00:05:15+09:00",
+   "title_ja": "GL.iNetがルーターへのリバースシェル利用を認める",
+   "summary": [
+    "セキュリティ侵害対応でルーターに接続",
+    "不審とされたIPアドレスの使用を認める",
+    "インシデント対応手法の透明性が課題に"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "セキュリティ",
+   "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+   "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+   "published": "2026-12-05T23:10:19+09:00",
+   "title_ja": "偽のGoogle Play/App Storeページによるカジノ詐欺",
+   "summary": [
+    "偽のアプリストアページが確認される",
+    "カジノ詐欺を目的とした悪質な誘導",
+    "モバイルアプリの配布元確認を推奨"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "セキュリティ",
+   "title": "The State of Cybersecurity in the Age of AI",
+   "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+   "published": "2026-12-05T20:16:48+09:00",
+   "title_ja": "AI時代のサイバーセキュリティの現状",
+   "summary": [
+    "クラウドやAI普及による攻撃対象の拡大",
+    "攻撃手法の高度化と可視性の欠如",
+    "組織が直面するセキュリティの変革期"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "セキュリティ",
+   "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+   "published": "2026-12-05T20:04:59+09:00",
+   "title_ja": "Veeam等の脆弱性を突くサイバー攻撃",
+   "summary": [
+    "Veeam製品等の脆弱性が悪用される事態",
+    "パッチ適用済みの脆弱性が標的に",
+    "管理サーバーへの不正書き込みリスク"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Car Watch",
+   "category": "車",
+   "title": "HRC、「グランツーリスモ7」公式世界大会「グランツーリスモ ワールドシリーズ」のオフィシャルパートナーに 2027年シーズンから参画",
+   "url": "https://car.watch.impress.co.jp/docs/news/2161800.html",
+   "published": "2026-12-05T18:00:00+09:00",
+   "title_ja": "HRCがグランツーリスモ世界大会のパートナーに参画",
+   "summary": [
+    "ホンダ・レーシングが公式パートナーに就任",
+    "2027年シーズンからの参画を表明",
+    "ゲームを通じたモータースポーツ支援"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "セキュリティ",
+   "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+   "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+   "published": "2026-12-05T14:55:22+09:00",
+   "title_ja": "App Storeで半年間潜伏したスパイウェア",
+   "summary": [
+    "イタリア製スパイウェアが審査を通過",
+    "半年間検知されずにストアで公開",
+    "iPhoneユーザーを標的とした不正アプリ"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "セキュリティ",
+   "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+   "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+   "published": "2026-12-05T14:51:09+09:00",
+   "title_ja": "PingIDMとAzureの脆弱性にCISAが警告",
+   "summary": [
+    "悪用が確認された3つの深刻な脆弱性",
+    "CISAがKEVカタログに追加し対応を要請",
+    "連邦機関に対し期限内のパッチ適用を指示"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Car Watch",
+   "category": "車",
+   "title": "「グランツーリスモ7」クリエイター山内一典氏インタビュー、初代ジャケット撮影地「SUGO」収録の思い出を語る",
+   "url": "https://car.watch.impress.co.jp/docs/news/2162238.html",
+   "published": "2026-12-05T13:43:59+09:00",
+   "title_ja": "グランツーリスモ7山内一典氏インタビュー",
+   "summary": [
+    "ワールドファイナル東京大会にて実施",
+    "初代ジャケット撮影地SUGOの思い出",
+    "開発者による制作背景の振り返り"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Car Watch",
+   "category": "車",
+   "title": "トミーテック、ミニカーを走らせながら展示できるディスプレイケース 2027年8月発売",
+   "url": "https://car.watch.impress.co.jp/docs/news/2162216.html",
+   "published": "2026-12-05T12:29:48+09:00",
+   "title_ja": "ミニカーを走行展示できるディスプレイケース発売",
+   "summary": [
+    "トミーテックが新製品を発表",
+    "2027年8月発売、価格は1万780円",
+    "12月10日より予約受付を開始"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Car Watch",
+   "category": "車",
+   "title": "BYD、最高速503.17km/hの電動スーパーカー「ヤンワン U9 エクストリーム」実車を日本初公開",
+   "url": "https://car.watch.impress.co.jp/docs/news/2162237.html",
+   "published": "2026-12-05T12:17:58+09:00",
+   "title_ja": "BYDの電動スーパーカー「ヤンワン U9」日本初公開",
+   "summary": [
+    "最高速503.17km/hの電動車両",
+    "グランツーリスモ大会会場で実車展示",
+    "BYDのハイエンドブランドモデル"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Zenn トレンド",
+   "category": "開発",
+   "title": "Functional Vertical Slice Architecture というフロントエンドアーキテクチャのすすめ",
+   "url": "https://zenn.dev/imaimai17468/articles/c786a7991bc272",
+   "published": "2026-12-05T11:59:20+09:00",
+   "title_ja": "フロントエンドの設計課題とアーキテクチャ",
+   "summary": [
+    "現代のWeb開発における設計上の課題を整理",
+    "機能変更時の影響範囲や依存関係の複雑化",
+    "ビジネスロジックと副作用の分離が困難"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Zenn トレンド",
+   "category": "開発",
+   "title": "Skill / MCP と計測でたわむれる",
+   "url": "https://zenn.dev/google_cloud_jp/articles/8a7c677525092b",
+   "published": "2026-12-05T10:00:16+09:00",
+   "title_ja": "AIエージェント開発におけるSkillと計測",
+   "summary": [
+    "Agent Platform上のGeminiを活用した実測",
+    "AIエージェント開発でのSkillと計測の重要性",
+    "LLM特性による実行結果の数値変動に留意"
+   ],
+   "summarized": true
+  },
+  {
    "source": "Windows Blog",
    "category": "Windows",
    "title": "Post-quantum certificate changes coming to Microsoft Edge",
@@ -133,6 +301,20 @@
     "組織・企業アカウントの請求先認証機能",
     "メールアドレスの所有確認を強化",
     "管理者による請求連絡先の可視化"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Zenn トレンド",
+   "category": "開発",
+   "title": "自分で作ったものをやめた話",
+   "url": "https://zenn.dev/genda_jp/articles/35b17f3aa32b76",
+   "published": "2026-12-05T08:00:06+09:00",
+   "title_ja": "Difyセルフホスト版の運用をやめた理由",
+   "summary": [
+    "検証目的で構築したDify環境を運用終了",
+    "想定以上のコストとクラウド版の機能充実",
+    "監視基盤など自作ツールの見直し事例"
    ],
    "summarized": true
   },
@@ -203,6 +385,34 @@
     "Copilot利用メトリクスAPIを更新",
     "ユーザー単位のPR活動データを追加",
     "1日および28日間のレポートで確認可能"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "生成AIパスポートの取り方",
+   "url": "https://qiita.com/tou_kenichiro/items/5557ac77886d4e2e15fc?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-05T07:09:26+09:00",
+   "title_ja": "生成AIパスポートの取得に向けた学習",
+   "summary": [
+    "生成AIパスポート試験の概要と取得方法",
+    "テスト対象外の障害発生リスクへの言及",
+    "AIリテラシー向上のための資格活用"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "仕様駆動開発の抜け穴だったデザインを、「デザインハーネス」で埋める",
+   "url": "https://qiita.com/arrra/items/7427185a60e23b3e7ea6?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-05T07:08:43+09:00",
+   "title_ja": "仕様駆動開発におけるデザインハーネス",
+   "summary": [
+    "AI活用開発で不足しがちなデザイン工程",
+    "デザインハーネスという概念の導入",
+    "企画から実装までのプロセスを補完"
    ],
    "summarized": true
   },
@@ -301,6 +511,20 @@
     "CVE-2026-136858を悪用した攻撃を確認",
     "オンプレミス版TeamCityが標的",
     "ビルドエージェントの乗っ取りが発生"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Zenn トレンド",
+   "category": "開発",
+   "title": "Unity の落とし穴を CLAUDE.md に7行書いたら、Claude Code が踏む回数が70回中10回→0回になった",
+   "url": "https://zenn.dev/masaki_mori72/articles/38499661c3c555",
+   "published": "2026-12-05T03:25:44+09:00",
+   "title_ja": "Claude Codeの誤用を防ぐCLAUDE.md活用",
+   "summary": [
+    "Unity開発で非推奨コードを提案する課題",
+    "CLAUDE.mdに禁止事項を記述し精度向上",
+    "AIの誤用を劇的に減らすための設定手法"
    ],
    "summarized": true
   },
@@ -445,6 +669,20 @@
    "summarized": true
   },
   {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "数学でサンタさんの足音をクリスマスっぽくしてみた",
+   "url": "https://qiita.com/yui949/items/4e54859318daf7e26a37?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-05T01:29:25+09:00",
+   "title_ja": "数学を用いたクリスマス演出の試み",
+   "summary": [
+    "数学的アプローチによる演出の実験",
+    "授業で学んだ知識の応用と実践",
+    "技術と季節イベントを組み合わせた試み"
+   ],
+   "summarized": true
+  },
+  {
    "source": "The Hacker News",
    "category": "セキュリティ",
    "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
@@ -459,6 +697,20 @@
    "summarized": true
   },
   {
+   "source": "Zenn トレンド",
+   "category": "開発",
+   "title": "Claude Code のサブスクリプションで e2e を動かす",
+   "url": "https://zenn.dev/ubie_dev/articles/ec5badae9082af",
+   "published": "2026-12-05T00:53:37+09:00",
+   "title_ja": "ClaudeサブスクリプションとE2Eテスト",
+   "summary": [
+    "Claudeサブスクは外部エージェントで利用不可",
+    "AIエージェント向けE2Eフレームワークの紹介",
+    "ACP対抗策によるClaude利用の回避策"
+   ],
+   "summarized": true
+  },
+  {
    "source": "BleepingComputer",
    "category": "セキュリティ",
    "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
@@ -469,6 +721,34 @@
     "AIが攻撃の技術的障壁を低下",
     "デバイス改ざんや攻撃が容易に",
     "AIエージェントの監視と制御が重要"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Zenn トレンド",
+   "category": "開発",
+   "title": "【おい、MVCに騙されるな】メディプロのゲーム制作を振り返って",
+   "url": "https://zenn.dev/sasori_256/articles/20261128-media-prog-practice-reflection",
+   "published": "2026-12-05T00:00:07+09:00",
+   "title_ja": "ゲーム制作におけるMVCパターンの再考",
+   "summary": [
+    "ゲーム制作におけるMVCの適用限界を考察",
+    "メディプロでの開発経験に基づく振り返り",
+    "設計パターンに縛られない柔軟な実装の重要性"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Zenn トレンド",
+   "category": "開発",
+   "title": "脆弱性判断AI Agentのおかげで安眠できる",
+   "url": "https://zenn.dev/wwwave/articles/9ceb0469e24c1e",
+   "published": "2026-12-04T23:58:57+09:00",
+   "title_ja": "脆弱性判断AIエージェントによる自動化",
+   "summary": [
+    "急増する脆弱性対応の負荷をAIで軽減",
+    "大量のCVE情報を自動選別する仕組みを構築",
+    "エンジニアの精神的負担を減らす運用事例"
    ],
    "summarized": true
   },
@@ -497,6 +777,20 @@
     "Roblox関連動画で悪意ある拡張機能を配布",
     "820本以上の動画がキャンペーンに利用",
     "情報窃取型マルウェアの感染を確認"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "未経験から就活1ヶ月で内定をもらうまで：学習期間と就活の振り返り",
+   "url": "https://qiita.com/Elu_72b/items/b59d84d40a8bea72fb14?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-04T23:11:35+09:00",
+   "title_ja": "未経験から1ヶ月でWeb開発内定を獲得",
+   "summary": [
+    "異業種からWeb開発学習を経て就職活動",
+    "学習期間と就職活動のプロセスを振り返る",
+    "未経験者のキャリアチェンジ成功事例"
    ],
    "summarized": true
   },
@@ -711,6 +1005,20 @@
    "summarized": true
   },
   {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "Databricksのmetric viewがどれだけ使われているか、systemテーブルで数えてみた",
+   "url": "https://qiita.com/calderarie/items/893bf161f1d04d426f06?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-04T18:57:44+09:00",
+   "title_ja": "Databricksのmetric view利用状況調査",
+   "summary": [
+    "systemテーブルを用いた利用状況の可視化",
+    "データ基盤におけるmetric viewの活用",
+    "Databricks環境の運用管理手法"
+   ],
+   "summarized": true
+  },
+  {
    "source": "GitHub Changelog",
    "category": "開発",
    "title": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
@@ -809,6 +1117,20 @@
    "summarized": true
   },
   {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "そろそろ Active Directory は終わりにしようか",
+   "url": "https://qiita.com/murasamelabo/items/df5879377310054004a7?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-04T17:35:58+09:00",
+   "title_ja": "Active Directoryの概念解説ドキュメント",
+   "summary": [
+    "ADの概念を詳細に解説するドキュメント公開",
+    "オンプレADからEntra ID移行の話ではない",
+    "実機での動作を含めた技術的な理解を促進"
+   ],
+   "summarized": true
+  },
+  {
    "source": "@IT",
    "category": "国内IT",
    "title": "AI実装で「内製か、外部か」に迷ったら？ 3つの問いで方針を固める判断シート",
@@ -819,6 +1141,20 @@
     "AI実装方針を整理する判断シートを公開",
     "内製か外部委託かを決める3つの問い",
     "稟議を通すための論理構成を支援"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "「オブザーバビリティ成熟度チェック」で始めるチームの課題特定と改善アクションの紹介",
+   "url": "https://qiita.com/Fendo181/items/20b84f464d480e0eeda1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-04T17:15:13+09:00",
+   "title_ja": "オブザーバビリティ成熟度チェックの活用",
+   "summary": [
+    "複雑化するシステムへの監視導入と課題",
+    "成熟度チェックを用いた改善アクション",
+    "New Relic等を用いた運用最適化"
    ],
    "summarized": true
   },
@@ -1477,6 +1813,20 @@
     "YAPC::Tokyo 2026での登壇体験記",
     "切実な課題解決に向けた思考過程を共有",
     "エンジニアとしての好奇心とキャリア形成"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "砂漠の真ん中で、地図はどこまで頼れるのか",
+   "url": "https://qiita.com/cho-hyuna/items/b865063b39ab414daf5c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-04T12:58:37+09:00",
+   "title_ja": "通信環境が不安定な場所での地図利用",
+   "summary": [
+    "オフライン環境における地図アプリの有用性",
+    "通信圏外でのナビゲーションの信頼性",
+    "旅行時のデジタルツール活用体験談"
    ],
    "summarized": true
   },
