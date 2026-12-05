@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T08:10:50+09:00",
- "count": 319,
+ "generated_at": "2026-12-05T11:33:00+09:00",
+ "count": 328,
  "sources": [
   {
    "name": "Publickey",
@@ -109,6 +109,62 @@
  ],
  "items": [
   {
+   "source": "Windows Blog",
+   "category": "Windows",
+   "title": "Post-quantum certificate changes coming to Microsoft Edge",
+   "url": "https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/",
+   "published": "2026-12-05T09:00:16+09:00",
+   "title_ja": "Microsoft Edgeの耐量子証明書対応",
+   "summary": [
+    "Microsoft Edgeで証明書仕様を変更",
+    "耐量子計算機暗号への対応を推進",
+    "セキュリティ強化に向けたアップデート"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "GitHub Changelog",
+   "category": "開発",
+   "title": "Billing contact email verification is now available",
+   "url": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification/",
+   "published": "2026-12-05T08:13:59+09:00",
+   "title_ja": "GitHubの請求先メール認証機能",
+   "summary": [
+    "組織・企業アカウントの請求先認証機能",
+    "メールアドレスの所有確認を強化",
+    "管理者による請求連絡先の可視化"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "@IT 自分戦略研究所",
+   "category": "キャリア",
+   "title": "「40年前のCOBOL」「まだ残るIEの亡霊」 技術的負債の清算とAI活用のリアルに迫る",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/05/news003.html",
+   "published": "2026-12-05T08:00:00+09:00",
+   "title_ja": "技術的負債の清算とAI活用の現状",
+   "summary": [
+    "ITエンジニアの関心を集めた記事ランキング",
+    "COBOLやIEなどレガシー環境の課題",
+    "技術的負債の解消とAI活用のリアル"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ITmedia AI+",
+   "category": "AI",
+   "title": "ローソン「鍋さばきロボ」が調理したラーメン発売 スマホで注文、店内調理 3店舗限定",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003746/",
+   "published": "2026-12-05T08:00:00+09:00",
+   "title_ja": "ローソン、ロボット調理ラーメンを発売",
+   "summary": [
+    "ローソンがロボット調理のラーメンを販売",
+    "スマホ注文による店内調理を実施",
+    "3店舗限定での試験的な展開"
+   ],
+   "summarized": true
+  },
+  {
    "source": "GitHub Changelog",
    "category": "開発",
    "title": "New GitHub Apps and OAuth apps require expiring user tokens",
@@ -119,6 +175,20 @@
     "2027年1月5日以降の新規アプリが対象",
     "ユーザーアクセストークンに有効期限が必須",
     "既存のトークンへの影響はなし"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "AWS What's New",
+   "category": "クラウド",
+   "title": "AWS Interconnect - last mile is now generally available with Megaport",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/",
+   "published": "2026-12-05T07:55:00+09:00",
+   "title_ja": "AWS Interconnect - last mile提供開始",
+   "summary": [
+    "Megaport経由のAWS接続サービス提供",
+    "ルーター設定不要のマネージド接続",
+    "冗長化された高可用性ネットワーク環境"
    ],
    "summarized": true
   },
@@ -1089,6 +1159,20 @@
    "summarized": true
   },
   {
+   "source": "Zenn トレンド",
+   "category": "開発",
+   "title": "Storybook の見た目の差分を GitHub Actions で PR ごとに確認できるようにした",
+   "url": "https://zenn.dev/pksha/articles/de30c8af29b068",
+   "published": "2026-12-04T15:16:17+09:00",
+   "title_ja": "GitHub ActionsでUI差分を確認",
+   "summary": [
+    "Storybookの見た目差分を自動検知",
+    "PRごとのUI変更を効率的にレビュー",
+    "外部サービスに頼らないVRT環境の構築"
+   ],
+   "summarized": true
+  },
+  {
    "source": "ケータイ Watch",
    "category": "ガジェット",
    "title": "「パスキー」導入企業・サービスが120を突破、フィッシング詐欺抑止に証券会社から注目",
@@ -1383,6 +1467,20 @@
    "summarized": true
   },
   {
+   "source": "Zenn トレンド",
+   "category": "開発",
+   "title": "YAPC::Tokyo 2026 で登壇、そして好奇心とキャリア",
+   "url": "https://zenn.dev/koyo/articles/cb09888be48cd3",
+   "published": "2026-12-04T12:58:50+09:00",
+   "title_ja": "YAPC::Tokyo 2026登壇とキャリア",
+   "summary": [
+    "YAPC::Tokyo 2026での登壇体験記",
+    "切実な課題解決に向けた思考過程を共有",
+    "エンジニアとしての好奇心とキャリア形成"
+   ],
+   "summarized": true
+  },
+  {
    "source": "ITmedia AI+",
    "category": "AI",
    "title": "富士通が「フルスクラッチ国産モデル」を開発 性能は「Gemma 4 26B A4Bと同等以上」",
@@ -1659,6 +1757,20 @@
     "Qwen4世代初のオープンウェイトモデル。",
     "Qwen3.8-27Bを上回る性能を実現。",
     "Apache 2.0ライセンスで公開。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Zenn トレンド",
+   "category": "開発",
+   "title": "HTML-in-Canvasで作るアクセシブルなUI",
+   "url": "https://zenn.dev/gemcook/articles/css-accessibility-tips5",
+   "published": "2026-12-04T11:58:09+09:00",
+   "title_ja": "HTML-in-Canvasのアクセシビリティ",
+   "summary": [
+    "Canvas描画UIのアクセシビリティ対応",
+    "フォーカスやスクリーンリーダーへの配慮",
+    "Chrome 157以降の機能と未対応策"
    ],
    "summarized": true
   },
@@ -3199,6 +3311,20 @@
     "AI活用による業務変革の振り返り。",
     "プロジェクト管理から育成まで多岐。",
     "先端技術の活用による課題解決。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Zenn トレンド",
+   "category": "開発",
+   "title": "「使っているライブラリで脆弱性あるみたいなんだけどどうする」から始める脆弱性対応",
+   "url": "https://zenn.dev/babyjob/articles/mackey0225-library-vulnerability-first-steps",
+   "published": "2026-12-04T00:00:38+09:00",
+   "title_ja": "ライブラリ脆弱性への対応フロー",
+   "summary": [
+    "ライブラリの脆弱性検知後の対応手順",
+    "JJUG CCCでの登壇内容を記事化",
+    "脆弱性管理の重要性と実践的なアプローチ"
    ],
    "summarized": true
   },
