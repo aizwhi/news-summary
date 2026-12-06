@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06T10:49:22+09:00",
- "count": 377,
+ "generated_at": "2026-12-07T02:14:32+09:00",
+ "count": 406,
  "sources": [
   {
    "name": "Publickey",
@@ -109,6 +109,216 @@
  ],
  "items": [
   {
+   "source": "Publickey",
+   "category": "国内IT",
+   "title": "ミッチェル・ハシモト氏が開発を主導するターミナルマルチプレクサ「Rex」Mac版が正式リリース、Windows版もアーリーアクセスで提供開始",
+   "url": "https://www.publickey1.jp/blog/26/rexmacwindows.html",
+   "published": "2026-12-07T01:01:51+09:00",
+   "title_ja": "ターミナルマルチプレクサ「Rex」Mac版が正式リリース",
+   "summary": [
+    "HashiCorp共同創業者による新ツール「Rex」がMac版で正式公開。",
+    "iOS版も提供開始され、Windows版はアーリーアクセスで利用可能。",
+    "ターミナル操作の効率化を支援するマルチプレクサとして注目。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Publickey",
+   "category": "国内IT",
+   "title": "Next.js 16.5でGo言語によるWebアプリケーション開発が可能に。AI時代にはJS/TSの開発生産性だけでなく、コンパイル言語の効率性も重要に",
+   "url": "https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html",
+   "published": "2026-12-07T00:58:21+09:00",
+   "title_ja": "Next.js 16.5リリース、Go言語によるWeb開発に対応",
+   "summary": [
+    "Next.js 16.5がリリースされ、Go言語でのWeb開発が可能に。",
+    "AI時代を見据え、JS/TSに加えコンパイル言語の効率性を重視。",
+    "Reactベースのフレームワークとして開発生産性の向上を推進。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "セキュリティ",
+   "title": "Monash IVF data breach exposes fertility, patient data",
+   "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+   "published": "2026-12-07T00:13:25+09:00",
+   "title_ja": "豪Monash IVFでデータ侵害、患者情報が流出",
+   "summary": [
+    "オーストラリアの医療企業Monash IVFがハッキング被害。",
+    "患者の健康情報や不妊治療データが盗難される事態が発生。",
+    "医療機関におけるセキュリティ対策の重要性が浮き彫りに。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ケータイ Watch",
+   "category": "ガジェット",
+   "title": "[本日の一品]置時計レベルの巨大文字盤を備えた\"デカデジ\"腕時計",
+   "url": "https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2162028.html",
+   "published": "2026-12-07T00:00:00+09:00",
+   "title_ja": "視認性に優れた「デカデジ」腕時計の紹介",
+   "summary": [
+    "置時計並みの巨大文字盤を備えたデジタル腕時計のレビュー。",
+    "視力低下や老眼があるユーザーでも時刻を確認しやすい設計。",
+    "実用性を重視したウェアラブルデバイスの紹介。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ケータイ Watch",
+   "category": "ガジェット",
+   "title": "[スタパ齋藤の「スタパトロニクスMobile」]M5 Max版Mac Studioを4年ぶり新調、PhotoshopもAI高画質化も待ち時間激減!!",
+   "url": "https://k-tai.watch.impress.co.jp/docs/column/stapa/2161361.html",
+   "published": "2026-12-07T00:00:00+09:00",
+   "title_ja": "M5 Max搭載Mac Studio導入",
+   "summary": [
+    "M5 Maxチップ搭載のMac Studioを購入。",
+    "PhotoshopやAI処理の待ち時間を大幅短縮。",
+    "最新ハードウェアによる業務効率化を実現。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ケータイ Watch",
+   "category": "ガジェット",
+   "title": "[みんなのケータイ]iPhone Duoを購入して1カ月。どうしても気になった2つの「惜しい」ポイント",
+   "url": "https://k-tai.watch.impress.co.jp/docs/column/minna/2161338.html",
+   "published": "2026-12-07T00:00:00+09:00",
+   "title_ja": "iPhone Duo使用1カ月の評価",
+   "summary": [
+    "折りたたみスマホiPhone Duoを1カ月使用。",
+    "エンタメ体験は高い満足度を記録。",
+    "ハードとソフト両面に改善の余地あり。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Car Watch",
+   "category": "車",
+   "title": "【日下部保雄の悠悠閑閑】ダンロップ白河工場",
+   "url": "https://car.watch.impress.co.jp/docs/column/kusakabe/2161962.html",
+   "published": "2026-12-07T00:00:00+09:00",
+   "title_ja": "ダンロップ白河工場見学レポート",
+   "summary": [
+    "タイヤメーカーの主力工場を見学。",
+    "製造現場のプロセスを確認。",
+    "タイヤ勉強会の一環として実施。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Car Watch",
+   "category": "車",
+   "title": "プジョー車の美しさを自身の目線で撮影して伝える試乗＆キャンペーンを体験 「撮るプジョー」にチャレンジしてきた[Sponsored]",
+   "url": "https://car.watch.impress.co.jp/docs/topic/special/2161823.html",
+   "published": "2026-12-07T00:00:00+09:00",
+   "title_ja": "プジョー撮影キャンペーン体験",
+   "summary": [
+    "プジョーの美しさを伝えるキャンペーン開催。",
+    "試乗を通じて車両の魅力を撮影。",
+    "12月20日までの期間限定企画。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Car Watch",
+   "category": "車",
+   "title": "日産エスピノーサCEO、新型「スカイライン」について「笑顔になれる、本当に楽しいクルマ」",
+   "url": "https://car.watch.impress.co.jp/docs/news/2162306.html",
+   "published": "2026-12-06T18:12:43+09:00",
+   "title_ja": "日産エスピノーサCEO新型スカイライン言及",
+   "summary": [
+    "ニスモフェスティバルで新型モデルを初披露。",
+    "エスピノーサCEOが新型スカイラインと明言。",
+    "運転の楽しさを追求したモデル。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ITmedia AI+",
+   "category": "AI",
+   "title": "英MI6長官、AIの「再帰的自己改善」が目前に迫っていると警告 開発企業に3つの要請",
+   "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003754/",
+   "published": "2026-12-06T15:38:32+09:00",
+   "title_ja": "英MI6長官、AIの「再帰的自己改善」リスクに警告",
+   "summary": [
+    "AIの再帰的自己改善が目前に迫り、サイバー混乱の恐れがあると警告。",
+    "開発企業に対し、第三者評価や防御側への優先提供などを要請。",
+    "AI開発における人間の監督維持と安全性の確保が急務。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Car Watch",
+   "category": "車",
+   "title": "日産、エスピノーサCEOが擬装した新モデル初披露 「ニスモフェスティバル2026」に登場",
+   "url": "https://car.watch.impress.co.jp/docs/news/2162274.html",
+   "published": "2026-12-06T15:32:57+09:00",
+   "title_ja": "日産、新型モデルを初披露",
+   "summary": [
+    "ニスモフェスティバル2026で新車を公開。",
+    "エスピノーサCEOが登壇し車両を披露。",
+    "擬装状態でファンイベントに登場。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ケータイ Watch",
+   "category": "ガジェット",
+   "title": "「d払い」でUSJの貸切ナイトに500組1000人を招待、1000円以上の決済で抽選",
+   "url": "https://k-tai.watch.impress.co.jp/docs/news/2161963.html",
+   "published": "2026-12-06T12:00:00+09:00",
+   "title_ja": "d払いでUSJ貸切イベント招待",
+   "summary": [
+    "d払いでUSJ貸切イベント招待キャンペーン開始。",
+    "1000円以上の決済で抽選対象。",
+    "実施期間は2026年12月1日から2027年1月4日。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Zenn トレンド",
+   "category": "開発",
+   "title": "履歴学習を実現するニューラルかな漢字変換モデル「nagamochi-v1」",
+   "url": "https://zenn.dev/azookey/articles/1f566c7167b6e4",
+   "published": "2026-12-06T11:01:28+09:00",
+   "title_ja": "ニューラルかな漢字変換モデル「nagamochi-v1」公開",
+   "summary": [
+    "azooKey向けに新モデル「nagamochi-v1」を構築。",
+    "従来のzenzシリーズとは異なるアーキテクチャを採用。",
+    "履歴学習の精度を大幅に改善し、変換効率を向上。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Car Watch",
+   "category": "車",
+   "title": "日産、フォーミュラE「GEN4」新マシンとカラーリングを初公開 最高出力800HP＆常時4WD化でチャンピオン獲得を目指す",
+   "url": "https://car.watch.impress.co.jp/docs/news/2162231.html",
+   "published": "2026-12-06T11:00:00+09:00",
+   "title_ja": "日産フォーミュラE新マシンGEN4公開",
+   "summary": [
+    "第4世代マシンGEN4を日本初公開。",
+    "最高出力800HPと常時4WDを採用。",
+    "チャンピオン獲得を目指す新仕様。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Car Watch",
+   "category": "車",
+   "title": "スバル、太田市の群馬製作所本工場で「レヴォーグ レイバック X-BREAKプロトタイプ」初公開",
+   "url": "https://car.watch.impress.co.jp/docs/news/2162287.html",
+   "published": "2026-12-06T10:51:26+09:00",
+   "title_ja": "スバル、レヴォーグ新モデル公開",
+   "summary": [
+    "群馬製作所にてファンミーティングを開催。",
+    "10年ぶりの大規模イベントを実施。",
+    "X-BREAKプロトタイプを初公開。"
+   ],
+   "summarized": true
+  },
+  {
    "source": "Car Watch",
    "category": "車",
    "title": "最新高圧洗浄機を試せる「ケルヒャー超体感まつり、ドロンコカー救出大作戦」初開催 家族みんなで性能を味わってみた",
@@ -133,6 +343,20 @@
     "保護者向け機能のデザインを改善",
     "関心項目へのアクセスを簡略化",
     "教師向けガイドの公開も実施"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Zenn トレンド",
+   "category": "開発",
+   "title": "Google Apps Scriptをローカルで開発する",
+   "url": "https://zenn.dev/bita/articles/a78c1aac88a69b",
+   "published": "2026-12-06T09:00:07+09:00",
+   "title_ja": "Google Apps Scriptをローカル環境で開発する方法",
+   "summary": [
+    "claspを利用してApps Scriptをローカル環境で開発・編集。",
+    "コードのビルドからプロジェクトへの反映までを効率化。",
+    "ブラウザエディタに依存しない開発フローの構築が可能。"
    ],
    "summarized": true
   },
@@ -175,6 +399,104 @@
     "楽天24エクスプレスがサービス1周年。",
     "日用品や小型家電の直販サービス。",
     "12月31日まで最大30％オフクーポン配布。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "Flutterのホーム画面ウィジェットでhome_widgetをやめてPigeonに変更した理由",
+   "url": "https://qiita.com/raphael-kawabata/items/26c56dc07cf5db6fbe12?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-06T07:09:23+09:00",
+   "title_ja": "Flutterのホームウィジェット実装をPigeonへ移行",
+   "summary": [
+    "ホーム画面ウィジェットの実装をhome_widgetからPigeonへ変更。",
+    "Flutter開発におけるネイティブ連携の効率化を目的とした移行。",
+    "より安定したウィジェット開発のための技術選定。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "線形代数からはじめるフーリエ変換",
+   "url": "https://qiita.com/uyu0914/items/0ffd42939dc8f5e51ae6?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-06T07:08:52+09:00",
+   "title_ja": "線形代数から学ぶフーリエ変換の基礎",
+   "summary": [
+    "線形代数の知識をベースにしたフーリエ変換の解説。",
+    "物理学の視点から数学的背景を紐解く入門記事。",
+    "信号処理やデータ解析の基礎となる理論の理解。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "Power Automate（クラウドフロー）で、SharePoint リストの画像列をメールの添付ファイルとして送信したい",
+   "url": "https://qiita.com/eigogakuto/items/37484ea4770f45ce335b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-06T07:08:44+09:00",
+   "title_ja": "Power AutomateでSharePointの画像をメール送信",
+   "summary": [
+    "SharePointリスト内の画像をメール添付ファイルとして送信する手法。",
+    "Power Automateのクラウドフローを活用した自動化の実装。",
+    "業務効率化のためのファイル操作フローの解説。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "イチローかAIかクイズ",
+   "url": "https://qiita.com/kawai1001/items/70791173cd913d439a8d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-06T07:08:28+09:00",
+   "title_ja": "星新一賞におけるAI活用作品の現状",
+   "summary": [
+    "文学賞の受賞作品においてAIが活用される事例が増加。",
+    "SFショートショート分野でのAIと人間の共創の可能性。",
+    "創作活動におけるAIの役割と影響についての考察。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "Power Apps 新しい自動生成アプリを確認してみる",
+   "url": "https://qiita.com/yamad365/items/f20d862eef395f05ff6d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-06T07:07:50+09:00",
+   "title_ja": "Power Appsの新しい自動生成アプリの検証",
+   "summary": [
+    "SharePointリストから生成されるPower Appsの最新機能を検証。",
+    "キャンバスアプリの自動生成プロセスと利便性を確認。",
+    "ローコード開発における最新の自動化機能の紹介。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "もしも絵心がない人が描いた動物の正面の絵が象形文字になったら",
+   "url": "https://qiita.com/10long/items/6a3b509d5fd1abfdc3c8?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-06T07:03:59+09:00",
+   "title_ja": "生成AIを活用した象形文字風の動物イラスト作成",
+   "summary": [
+    "絵心がない人が描いた絵をAIで象形文字風に変換する試み。",
+    "生成AIの活用により、誰でも手軽にクリエイティブな表現が可能。",
+    "AI技術の身近な活用事例としての紹介。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Zenn トレンド",
+   "category": "開発",
+   "title": "仕様書を、AI が読める形にした：取得・整形・振り分けの設計",
+   "url": "https://zenn.dev/mediba/articles/8ac621d40b67da",
+   "published": "2026-12-06T07:00:05+09:00",
+   "title_ja": "AIが仕様書を正しく理解するための設計手法",
+   "summary": [
+    "社内Wikiの仕様書をAIが探索しやすいMarkdown形式に整理。",
+    "取得・整形・振り分けの3工程でAIの誤回答リスクを低減。",
+    "Claude Code等のエージェント活用を前提とした設計。"
    ],
    "summarized": true
   },
@@ -263,6 +585,34 @@
    "summarized": true
   },
   {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "All Builders Welcome Grantとして初めて参加したAWS re:Inventで得た、技術以外の4つの学び",
+   "url": "https://qiita.com/hoshi7_n/items/d1c05ed8cd3f2eb2ef6e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-06T00:43:57+09:00",
+   "title_ja": "AWS re:Invent参加で得た技術以外の4つの学び",
+   "summary": [
+    "All Builders Welcome GrantでAWS re:Inventに初参加。",
+    "新サービスや技術セッション以外の視点から得た知見を共有。",
+    "大規模イベントを通じたエンジニアとしての成長と学び。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "AI時代だからこそ、Qiitaにアウトプットする意味があると思う",
+   "url": "https://qiita.com/keitakei777/items/d09eebd08264bc72547d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-06T00:28:37+09:00",
+   "title_ja": "AI時代におけるQiitaへのアウトプットの意義",
+   "summary": [
+    "AIが普及する現代において、技術記事を執筆する学習効果を再考。",
+    "アウトプットを通じた知識の定着と整理の重要性。",
+    "エンジニアの成長プロセスにおける記事投稿の価値。"
+   ],
+   "summarized": true
+  },
+  {
    "source": "BleepingComputer",
    "category": "セキュリティ",
    "title": "GL.iNet admits using reverse shells on routers during breach response",
@@ -277,6 +627,34 @@
    "summarized": true
   },
   {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "Kotlinで円周率を計算してみよう",
+   "url": "https://qiita.com/tmyt/items/fa0f9e5fedd85321c0a4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-06T00:00:36+09:00",
+   "title_ja": "Kotlinを用いた円周率計算の実装",
+   "summary": [
+    "Kotlin言語を活用した円周率計算のプログラミング事例。",
+    "Kotlinの言語仕様である「by」によるプロパティ委譲などを活用。",
+    "言語学習の一環として数学的な計算処理を実装。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Zenn トレンド",
+   "category": "開発",
+   "title": "AIに任せて作った個人ツールたち",
+   "url": "https://zenn.dev/babyjob/articles/introduction-to-personal-tools",
+   "published": "2026-12-06T00:00:07+09:00",
+   "title_ja": "AI活用による個人開発ツールの紹介",
+   "summary": [
+    "AI技術の複雑な話題から離れ、気楽に作成した個人ツールを紹介。",
+    "プロンプトエンジニアリング等の技術を過度に意識せず活用。",
+    "エンジニアの息抜きとしてAIを実用ツールに落とし込む事例。"
+   ],
+   "summarized": true
+  },
+  {
    "source": "BleepingComputer",
    "category": "セキュリティ",
    "title": "CTM360: Fake Google Play and App Store pages push casino scams",
@@ -287,6 +665,20 @@
     "偽のアプリストアページが確認される",
     "カジノ詐欺を目的とした悪質な誘導",
     "モバイルアプリの配布元確認を推奨"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "Copilot Harness のコンテキストウィンドウ上限値を計測してみた",
+   "url": "https://qiita.com/katohiro_fi/items/e8766489e022049a53aa?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-05T22:58:58+09:00",
+   "title_ja": "Copilot Harnessのコンテキストウィンドウ上限を計測",
+   "summary": [
+    "Copilot Studio Agentのコンテキスト保持能力を検証。",
+    "Claude Sonnet 5.5等のモデルを用いて上限値を計測。",
+    "エージェント開発におけるメモリ管理の参考情報。"
    ],
    "summarized": true
   },
@@ -595,6 +987,20 @@
     "Cisco製品による認証基盤の構築",
     "Duo SSOとEntra IDの連携",
     "AI Guardrailsの導入検証"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "Laravel Rust・Goの登場でどう変わる？3つのLaravelの違いを整理してみた",
+   "url": "https://qiita.com/_kuma/items/851506f106ec6b77b32b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-05T07:11:59+09:00",
+   "title_ja": "LaravelにおけるPHP・Rust・Goの使い分け",
+   "summary": [
+    "PHP、Rust、Goを用いたLaravelの構成の違いを整理。",
+    "2026年12月時点のベータ版情報に基づいた技術動向。",
+    "フレームワークの進化と多言語対応の現状を解説。"
    ],
    "summarized": true
   },
