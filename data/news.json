@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06T02:16:29+09:00",
- "count": 353,
+ "generated_at": "2026-12-06T10:49:22+09:00",
+ "count": 377,
  "sources": [
   {
    "name": "Publickey",
@@ -109,6 +109,160 @@
  ],
  "items": [
   {
+   "source": "Car Watch",
+   "category": "車",
+   "title": "最新高圧洗浄機を試せる「ケルヒャー超体感まつり、ドロンコカー救出大作戦」初開催 家族みんなで性能を味わってみた",
+   "url": "https://car.watch.impress.co.jp/docs/news/2162272.html",
+   "published": "2026-12-06T10:15:00+09:00",
+   "title_ja": "ケルヒャー高圧洗浄機の体験イベント開催",
+   "summary": [
+    "カインズ一部店舗で体験イベントを実施。",
+    "高圧洗浄機シリーズの性能を実演。",
+    "ドロンコカー救出をテーマにした企画。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ケータイ Watch",
+   "category": "ガジェット",
+   "title": "TikTokの「ペアレンタルコントロール」が刷新、教師向けガイドの公開も",
+   "url": "https://k-tai.watch.impress.co.jp/docs/news/2161654.html",
+   "published": "2026-12-06T10:00:00+09:00",
+   "title_ja": "TikTokのペアレンタルコントロール刷新",
+   "summary": [
+    "保護者向け機能のデザインを改善",
+    "関心項目へのアクセスを簡略化",
+    "教師向けガイドの公開も実施"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "@IT",
+   "category": "国内IT",
+   "title": "2026年「よく使うプログラミング言語」ランキングTOP 10――JavaScriptに陰り、Java・PHP衰退",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/06/news002.html",
+   "published": "2026-12-06T08:00:00+09:00",
+   "title_ja": "2026年プログラミング言語ランキング",
+   "summary": [
+    "主要調査で言語勢力図に大きな変動",
+    "AIコーディングエージェントが標準化",
+    "JavaScript等の人気に陰りが見える"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ITmedia AI+",
+   "category": "AI",
+   "title": "AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
+   "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
+   "published": "2026-12-06T07:42:25+09:00",
+   "title_ja": "AIが暗号の弱点を発見、PQC移行を前倒し",
+   "summary": [
+    "AIモデル試験で暗号技術の弱点を発見",
+    "差し迫った脅威ではないと共同声明",
+    "2027年前半に耐量子暗号へ移行前倒し"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ケータイ Watch",
+   "category": "ガジェット",
+   "title": "「楽天24エクスプレス」1周年キャンペーン、最大30％オフクーポンを配布",
+   "url": "https://k-tai.watch.impress.co.jp/docs/news/2161383.html",
+   "published": "2026-12-06T07:30:00+09:00",
+   "title_ja": "楽天24エクスプレス1周年記念キャンペーン",
+   "summary": [
+    "楽天24エクスプレスがサービス1周年。",
+    "日用品や小型家電の直販サービス。",
+    "12月31日まで最大30％オフクーポン配布。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ケータイ Watch",
+   "category": "ガジェット",
+   "title": "PayPay銀行、キャンペーンで円定期預金1年ものに税引前 年1.7%の金利",
+   "url": "https://k-tai.watch.impress.co.jp/docs/news/2162109.html",
+   "published": "2026-12-06T07:00:00+09:00",
+   "title_ja": "PayPay銀行、円定期預金で年1.7%金利",
+   "summary": [
+    "新規入金分を対象とした定期預金キャンペーン。",
+    "1年もの定期預金で年1.7％の金利適用。",
+    "他金融機関からの振込入金が対象。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ケータイ Watch",
+   "category": "ガジェット",
+   "title": "PayPayカード、海外の店舗で10％還元 年末年始の旅行が対象",
+   "url": "https://k-tai.watch.impress.co.jp/docs/news/2162101.html",
+   "published": "2026-12-06T06:00:00+09:00",
+   "title_ja": "PayPayカード、海外店舗利用で10%還元",
+   "summary": [
+    "海外実店舗での決済で10％ポイント還元。",
+    "期間は12月25日から2027年1月4日まで。",
+    "ポイント付与上限は2000ポイント。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "セキュリティ",
+   "title": "Mixpanel discloses new security breach impacting customers",
+   "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+   "published": "2026-12-06T05:33:30+09:00",
+   "title_ja": "Mixpanelでセキュリティ侵害発生",
+   "summary": [
+    "サードパーティ製ソフトの脆弱性を悪用",
+    "システムへの不正アクセスを確認",
+    "顧客データへの影響を公表"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "セキュリティ",
+   "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+   "published": "2026-12-06T04:29:11+09:00",
+   "title_ja": "インターネット暗号の脆弱性確認",
+   "summary": [
+    "AnthropicとOpenAIが独立して発見",
+    "既存の暗号技術に数学的な弱点",
+    "インターネットの安全性に関わる問題"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "セキュリティ",
+   "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+   "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+   "published": "2026-12-06T03:12:30+09:00",
+   "title_ja": "AI試験で判明した暗号の脆弱性",
+   "summary": [
+    "AIモデルのテスト中に暗号の弱点を発見",
+    "数学的基盤に起因する恒久的な課題",
+    "米政府の警告と連携した対応"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "セキュリティ",
+   "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+   "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+   "published": "2026-12-06T02:28:53+09:00",
+   "title_ja": "自律型AIを悪用した攻撃への警告",
+   "summary": [
+    "政府や重要インフラへのAI攻撃を確認",
+    "偵察からデータ窃取まで自動化",
+    "FBIがサイバー攻撃の脅威を警告"
+   ],
+   "summarized": true
+  },
+  {
    "source": "BleepingComputer",
    "category": "セキュリティ",
    "title": "GL.iNet admits using reverse shells on routers during breach response",
@@ -133,6 +287,20 @@
     "偽のアプリストアページが確認される",
     "カジノ詐欺を目的とした悪質な誘導",
     "モバイルアプリの配布元確認を推奨"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "エージェントの返答を「見て分かる」形で受け取る：VS Code の /html-preview と /vscode-ui、画面添付と Mark Up を整理した",
+   "url": "https://qiita.com/shahin0809/items/2719c0039c4e947cf05d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-05T21:25:43+09:00",
+   "title_ja": "VS CodeでのAI返答表示を整理",
+   "summary": [
+    "VS CodeのAI連携機能を解説",
+    "画面添付とマークアップの活用法",
+    "DevOps効率化のためのTips"
    ],
    "summarized": true
   },
@@ -221,6 +389,20 @@
    "summarized": true
   },
   {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "ClaudeCodeで3Dアニメを作ってみたら地球がたこ焼きになった。",
+   "url": "https://qiita.com/tomoki-miso/items/e20d6992ca6c783a6019?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-05T13:12:58+09:00",
+   "title_ja": "ClaudeCodeで3Dアニメーション作成",
+   "summary": [
+    "AIを活用した3Dモデリングの検証",
+    "PythonとBlenderによる自動生成",
+    "開発作業の片手間でアニメ制作を試行"
+   ],
+   "summarized": true
+  },
+  {
    "source": "Car Watch",
    "category": "車",
    "title": "トミーテック、ミニカーを走らせながら展示できるディスプレイケース 2027年8月発売",
@@ -259,6 +441,20 @@
     "現代のWeb開発における設計上の課題を整理",
     "機能変更時の影響範囲や依存関係の複雑化",
     "ビジネスロジックと副作用の分離が困難"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "OpenWiki ─ コードベースの Wiki を AI エージェントに書かせて保守させる",
+   "url": "https://qiita.com/futomaru/items/1f193f3b2654e81da4ae?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-05T10:14:53+09:00",
+   "title_ja": "AIエージェントによるWiki保守",
+   "summary": [
+    "コードベースのWikiを自動生成",
+    "AIによるリポジトリ理解の効率化",
+    "LangChainのOpenWikiを活用"
    ],
    "summarized": true
   },
@@ -391,6 +587,48 @@
   {
    "source": "Qiita 人気記事",
    "category": "開発",
+   "title": "DuoとSecure Access、そしてAI Guardrailsを試してみる",
+   "url": "https://qiita.com/udagaaaa/items/92b6878d36c987335787?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-05T07:12:20+09:00",
+   "title_ja": "DuoとSecure Accessの検証",
+   "summary": [
+    "Cisco製品による認証基盤の構築",
+    "Duo SSOとEntra IDの連携",
+    "AI Guardrailsの導入検証"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "WAF導入におけるインフラ設計のポイント ― IP制御の使い分けと構成の違い",
+   "url": "https://qiita.com/h3-ikeda/items/516c334a014ade6fa452?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-05T07:09:41+09:00",
+   "title_ja": "WAF導入時のインフラ設計ポイント",
+   "summary": [
+    "セキュリティ強度を左右する配置構成",
+    "IP制御の使い分けと運用負荷の考慮",
+    "性能とコストのバランス最適化"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "AIに作らせたモックが「2回目のデプロイ」で落ちた～モック段階で決めておくべきDB更新方法～",
+   "url": "https://qiita.com/warabi714/items/a62e87af568d1a53455b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-05T07:09:38+09:00",
+   "title_ja": "AI生成モックのデプロイ失敗と対策",
+   "summary": [
+    "デプロイ時に発生したDB更新の不具合",
+    "ローカルと環境差異によるトラブル",
+    "モック段階でのDB設計の重要性"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
    "title": "生成AIパスポートの取り方",
    "url": "https://qiita.com/tou_kenichiro/items/5557ac77886d4e2e15fc?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
    "published": "2026-12-05T07:09:26+09:00",
@@ -405,6 +643,20 @@
   {
    "source": "Qiita 人気記事",
    "category": "開発",
+   "title": "自由参加の社内勉強会で「Git・CI/CD・MCPがわからない」壁をどう越えたか 〜ハードルを下げる『平らな言葉×漫画HTML×10問テスト』の実践記〜",
+   "url": "https://qiita.com/KoheiYamashita1/items/d7ea5c8479a2f7b9672a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-05T07:09:04+09:00",
+   "title_ja": "社内勉強会のハードルを下げる工夫",
+   "summary": [
+    "GitやCI/CDの学習障壁を解消",
+    "平易な言葉と漫画で概念を可視化",
+    "理解度を確認する10問テストの活用"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
    "title": "仕様駆動開発の抜け穴だったデザインを、「デザインハーネス」で埋める",
    "url": "https://qiita.com/arrra/items/7427185a60e23b3e7ea6?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
    "published": "2026-12-05T07:08:43+09:00",
@@ -413,6 +665,48 @@
     "AI活用開発で不足しがちなデザイン工程",
     "デザインハーネスという概念の導入",
     "企画から実装までのプロセスを補完"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "ポケモン151匹で一番長くなるしりとりを見つけたい①【深さ優先探索編】",
+   "url": "https://qiita.com/ishi720/items/8e108332ffed2b833587?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-05T07:07:56+09:00",
+   "title_ja": "ポケモンしりとり最長記録の探索",
+   "summary": [
+    "深さ優先探索による最適解の算出",
+    "初代151匹を用いたしりとり検証",
+    "アルゴリズムによる組み合わせの最適化"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "AI時代にヒトにしか書けない記事を書く",
+   "url": "https://qiita.com/tqnserver/items/487e06dc6d827ebae0ce?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-05T07:06:57+09:00",
+   "title_ja": "AI時代に人間が書くべき記事とは",
+   "summary": [
+    "AI進化に伴う執筆価値の再定義",
+    "人間にしか書けない内容の考察",
+    "独自の視点と経験の重要性"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "使われるほど粗利が減るAIサービス。安いモデルに替えても45%しか下がらず、効いたのは高いモデルを呼ぶ回数だった",
+   "url": "https://qiita.com/jksoft/items/38c15c16fd838799e42d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-05T07:03:45+09:00",
+   "title_ja": "AIサービスの粗利を改善する運用",
+   "summary": [
+    "利用増で原価が増える構造の課題",
+    "安価なモデルへの変更だけでは不十分",
+    "高コストモデルの呼び出し回数削減が鍵"
    ],
    "summarized": true
   },
@@ -455,6 +749,20 @@
     "公式サイトのソフト配布リンクが改ざん",
     "ダウンロードしたソフトにバックドア混入",
     "Windows環境を狙ったマルウェア配布"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "AWS What's New",
+   "category": "クラウド",
+   "title": "GLM 5.4 by Z.ai is now generally available on Amazon Bedrock",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
+   "published": "2026-12-05T06:43:00+09:00",
+   "title_ja": "Amazon BedrockでGLM 5.4提供開始",
+   "summary": [
+    "Z.aiの最新モデルがBedrockで利用可能",
+    "Loop Transformerによる深い推論",
+    "ゲームや3Dモデル設計にも対応"
    ],
    "summarized": true
   },
@@ -693,6 +1001,20 @@
     "EAGERBEEバックドアに新プラグイン確認",
     "HiveMindが50以上のコマンドを実行可能",
     "2024年より標的型攻撃で悪用を確認"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "非線形データで線形回帰すると何が起きる？",
+   "url": "https://qiita.com/Islay_tr/items/16f163b1ea168062f3da?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-05T01:00:08+09:00",
+   "title_ja": "非線形データに対する線形回帰の挙動",
+   "summary": [
+    "線形回帰の適用範囲と限界の考察",
+    "非線形データでも向きの特定は可能",
+    "データ構造に関わらず活用できる手法"
    ],
    "summarized": true
   },
@@ -2947,6 +3269,20 @@
     "社内インフラをCloudflare Oneへ移行。",
     "既存のVPN装置を撤去し集約。",
     "検討から完了まで約14ヶ月の記録。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "初めての開発業務で意識しておいた方が良いこと10選",
+   "url": "https://qiita.com/bisketoriba/items/f7008d39dd35e30da5b6?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-04T07:03:52+09:00",
+   "title_ja": "新人開発者が意識すべき10のポイント",
+   "summary": [
+    "開発業務を始める際の心構え",
+    "インターン経験に基づく実践的助言",
+    "業務効率と品質を高めるための指針"
    ],
    "summarized": true
   },
