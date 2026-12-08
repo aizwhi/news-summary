@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08T15:48:10+09:00",
- "count": 733,
+ "generated_at": "2026-12-09T05:33:27+09:00",
+ "count": 828,
  "sources": [
   {
    "name": "Publickey",
@@ -109,6 +109,916 @@
  ],
  "items": [
   {
+   "source": "@IT",
+   "category": "国内IT",
+   "title": "見積もりが崩れるのは「COBOLの外側」――JCL、帳票、外字、他社接続という“レガシー移行の伏兵”",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news012.html",
+   "published": "2026-12-09T05:00:00+09:00",
+   "title_ja": "レガシー移行のボトルネックは「プログラムの外側」",
+   "summary": [
+    "AIによるコード変換だけでは移行期間の短縮は困難。",
+    "JCLや帳票、外部接続など周辺資産が移行の障壁となる。",
+    "見積もり段階でプログラム外の資産を考慮する必要がある。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "@IT",
+   "category": "国内IT",
+   "title": "それって、どの「サプライチェーン」？ 実は曖昧な攻撃の全体像を整理する",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news008.html",
+   "published": "2026-12-09T05:00:00+09:00",
+   "title_ja": "サプライチェーン攻撃の全体像とリスクを整理",
+   "summary": [
+    "攻撃対象は開発環境だけでなく、取引先や外部サービスにも及ぶ。",
+    "企業間のつながりが新たな侵入経路となるリスクを認識すべき。",
+    "開発者はサプライチェーン全体のセキュリティ対策が必須。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "セキュリティ",
+   "title": "Microsoft releases Windows 10 KB5134642 extended security update",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
+   "published": "2026-12-09T04:55:16+09:00",
+   "title_ja": "Windows 10向け拡張セキュリティ更新プログラム公開",
+   "summary": [
+    "Windows 10向けKB5134642がリリース。",
+    "2026年12月の月例パッチに加えバグ修正を含む。",
+    "セキュリティ強化と不具合解消を実施。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "セキュリティ",
+   "title": "Texas Workforce Commission down for days amid account hijack reports",
+   "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
+   "published": "2026-12-09T04:34:56+09:00",
+   "title_ja": "テキサス州労働委員会、アカウント乗っ取りで停止",
+   "summary": [
+    "失業給付ポータル等が緊急メンテナンスで停止。",
+    "居住者のアカウント乗っ取り被害が相次ぐ。",
+    "メールや銀行情報、MFA設定が改ざん。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "GitHub Changelog",
+   "category": "開発",
+   "title": "New Lightfield detector, fewer Google false positives",
+   "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga/",
+   "published": "2026-12-09T04:32:08+09:00",
+   "title_ja": "GitHubシークレットスキャンの精度向上",
+   "summary": [
+    "GitHubのシークレットスキャン機能強化。",
+    "新検出器導入による誤検知の削減。",
+    "セキュリティスキャン精度の向上。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "セキュリティ",
+   "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+   "published": "2026-12-09T04:03:53+09:00",
+   "title_ja": "Microsoft 12月パッチ、過去最多1,541件を修正",
+   "summary": [
+    "1,541件の脆弱性を修正するパッチを公開。",
+    "悪用が確認されたゼロデイ脆弱性2件を含む。",
+    "公開済みの脆弱性2件もあわせて対処。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "セキュリティ",
+   "title": "New macOS malware hides remote access behind virtual display",
+   "url": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
+   "published": "2026-12-09T03:55:03+09:00",
+   "title_ja": "仮想ディスプレイを悪用するmacOS向け新マルウェア",
+   "summary": [
+    "Rust製マルウェア「LawfulRAT」を確認。",
+    "仮想ディスプレイで遠隔操作を隠蔽する。",
+    "ブラウザ操作や情報窃取を行う機能を持つ。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "セキュリティ",
+   "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
+   "published": "2026-12-09T03:41:02+09:00",
+   "title_ja": "Windows 11向け累積更新プログラム公開",
+   "summary": [
+    "Windows 11各バージョン向け更新を公開。",
+    "セキュリティ脆弱性の修正とバグ対応を実施。",
+    "新機能の追加も含まれる。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Azure Updates",
+   "category": "クラウド",
+   "title": "[Launched] Generally Available: Microsoft Azure now available from new cloud region in Taiwan",
+   "url": "https://azure.microsoft.com/updates?id=582662",
+   "published": "2026-12-09T03:30:10+09:00",
+   "title_ja": "Microsoft Azureが台湾リージョンを開設",
+   "summary": [
+    "台湾北部にAzureの新リージョンを開設。",
+    "国内データ保持と低遅延接続を実現。",
+    "AIイノベーションとDXを加速。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Google Cloud Blog",
+   "category": "クラウド",
+   "title": "Building Twist, a multimodal content understanding platform",
+   "url": "https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/",
+   "published": "2026-12-09T02:00:00+09:00",
+   "title_ja": "動画コンテンツ理解プラットフォーム「Twist」",
+   "summary": [
+    "動画内容を詳細に理解するプラットフォーム。",
+    "マルチモーダルなコンテンツ解析を実現。",
+    "社内チームの動画活用ニーズを統合。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Google Cloud Blog",
+   "category": "クラウド",
+   "title": "Building a bug-fixing agent that proves its patches and gets better as it learns",
+   "url": "https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/",
+   "published": "2026-12-09T02:00:00+09:00",
+   "title_ja": "バグ修正を自動化するAIエージェント",
+   "summary": [
+    "Geminiモデルを活用したバグ修正エージェントを開発。",
+    "脆弱性スキャンから修正までを自動化。",
+    "エンジニアの修正作業負荷を大幅に軽減。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Google Cloud Blog",
+   "category": "クラウド",
+   "title": "Developer's guide to Nano Banana 3",
+   "url": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3/",
+   "published": "2026-12-09T02:00:00+09:00",
+   "title_ja": "画像生成モデル「Nano Banana 3」公開",
+   "summary": [
+    "API経由でNano Banana 3が利用可能に。",
+    "高解像度生成や柔軟なサイズ変更に対応。",
+    "本番環境向けの画像生成・編集機能を強化。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Google Cloud Blog",
+   "category": "クラウド",
+   "title": "Introducing Nano Banana 3: Precision and control over every image, at enterprise scale",
+   "url": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3/",
+   "published": "2026-12-09T02:00:00+09:00",
+   "title_ja": "Nano Banana 3の企業向け機能詳細",
+   "summary": [
+    "画像の部分編集やレイヤー分離が可能に。",
+    "SVG出力やテキスト編集機能で一貫性を維持。",
+    "エンタープライズ規模での運用精度を向上。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Google Cloud Blog",
+   "category": "クラウド",
+   "title": "How Airwallex ships real-time AI with Zipline and Bigtable",
+   "url": "https://cloud.google.com/blog/products/databases/how-airwallex-ships-real-time-ai-with-zipline-and-bigtable/",
+   "published": "2026-12-09T02:00:00+09:00",
+   "title_ja": "AirwallexのリアルタイムAI基盤",
+   "summary": [
+    "リアルタイムAIの課題はデータの鮮度と精度。",
+    "Zipline AIとBigtableでデータボトルネックを解消。",
+    "不正検知モデルの低遅延な運用を実現。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Google Cloud Blog",
+   "category": "クラウド",
+   "title": "The ultimate Nano Banana 3 prompting guide",
+   "url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana/",
+   "published": "2026-12-09T02:00:00+09:00",
+   "title_ja": "Nano Banana 3プロンプトガイド",
+   "summary": [
+    "Nano Banana 3の性能を最大化する手法を解説。",
+    "深度レイヤーやタイポグラフィの制御が可能。",
+    "ブランド要件に合わせた画像生成のコツを紹介。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "セキュリティ",
+   "title": "Nestlé investigates cyberattack claimed by two hacking groups",
+   "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+   "published": "2026-12-09T01:41:24+09:00",
+   "title_ja": "ネスレ、ハッカー集団によるサイバー攻撃を調査",
+   "summary": [
+    "ネスレがサイバー攻撃の被害を調査中。",
+    "2つのハッカー集団が犯行声明を出す。",
+    "社内システムへの侵入とデータ窃取を主張。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "セキュリティ",
+   "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+   "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+   "published": "2026-12-09T01:41:03+09:00",
+   "title_ja": "AIエージェントを狙うコード窃取攻撃",
+   "summary": [
+    "531のドメインでGitリポジトリを狙う攻撃。",
+    "AIエージェントを騙しコードを送信させる手法。",
+    "バックアップサービスを装う巧妙な手口。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ケータイ Watch",
+   "category": "ガジェット",
+   "title": "推し活ならソフトバンク？ 2万人アリーナで5G SA接続率81.1％を実現した通信対策",
+   "url": "https://k-tai.watch.impress.co.jp/docs/news/2163036.html",
+   "published": "2026-12-09T01:25:39+09:00",
+   "title_ja": "ソフトバンク、アリーナで5G SA接続率81％",
+   "summary": [
+    "大規模イベントでの通信品質対策を強化",
+    "5G SA接続率81.1％を達成",
+    "高密度環境下での安定した通信を実現"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Google Cloud Blog",
+   "category": "クラウド",
+   "title": "Cloud CISO Perspectives: The CISO’s role in focusing on preparedness, not panic",
+   "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-the-ciso-role-preparedness-not-panic/",
+   "published": "2026-12-09T01:00:00+09:00",
+   "title_ja": "CISOが備えるべき組織のレジリエンス",
+   "summary": [
+    "パニックを避け、組織の回復力を高める重要性。",
+    "システム的なレジリエンス構築の指針を提示。",
+    "経営層への報告と備えの重要性を強調。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Publickey",
+   "category": "国内IT",
+   "title": "PostgreSQLの大規模処理を支えるコネクションプーリング、ロードバランシング、ヘルスチェックなどを統合した「PG Proxy」、Datadogがオープンソースで公開",
+   "url": "https://www.publickey1.jp/blog/26/postgresqlpg_proxydatadog.html",
+   "published": "2026-12-09T00:04:14+09:00",
+   "title_ja": "Datadog、PostgreSQL用プロキシ「PG Proxy」を公開",
+   "summary": [
+    "DatadogがGo言語製のPostgreSQLプロキシをOSSとして公開。",
+    "コネクションプーリングやロードバランシング、ヘルスチェックを統合。",
+    "大規模なPostgreSQL環境の運用効率化を支援するツール。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "セキュリティ",
+   "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+   "published": "2026-12-09T00:01:11+09:00",
+   "title_ja": "ゼロデイ攻撃対策：MSPが備えるべき5つの防御層",
+   "summary": [
+    "パッチ未提供時のゼロデイ攻撃対策を解説。",
+    "検知、封じ込め、影響範囲の限定が重要。",
+    "安全なシステム復旧のための5層防御策。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ケータイ Watch",
+   "category": "ガジェット",
+   "title": "[本日の一品]漫画などがカラーで読める「Kindle Colorsoft」に洗練された新モデルが登場",
+   "url": "https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2163004.html",
+   "published": "2026-12-09T00:00:00+09:00",
+   "title_ja": "カラー表示対応のKindle新モデル",
+   "summary": [
+    "Kindle Colorsoftに新モデルが登場",
+    "電子ペーパーでカラー表示を実現",
+    "漫画などのカラーコンテンツ閲覧に対応"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ケータイ Watch",
+   "category": "ガジェット",
+   "title": "[みんなのケータイ]仕事の電話が快適になる「Galaxy Z Fold8」の自動通話録音と文字起こし留守電",
+   "url": "https://k-tai.watch.impress.co.jp/docs/column/minna/2162967.html",
+   "published": "2026-12-09T00:00:00+09:00",
+   "title_ja": "Galaxy Z Fold8の通話録音・文字起こし",
+   "summary": [
+    "標準電話アプリの利便性が向上",
+    "自動通話録音と文字起こし機能を搭載",
+    "ビジネスシーンでの通話管理を効率化"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ケータイ Watch",
+   "category": "ガジェット",
+   "title": "「圏外」表示の場所で「au Starlink Direct」の実力を検証――数秒で衛星に接続、登山や災害時に頼れる“安心感”を体感[Sponsored]",
+   "url": "https://k-tai.watch.impress.co.jp/docs/topic/special/2157639.html",
+   "published": "2026-12-09T00:00:00+09:00",
+   "title_ja": "au Starlink Directの通信実力を検証",
+   "summary": [
+    "衛星通信対応スマホでの接続を検証",
+    "圏外エリアでも数秒で衛星通信が可能",
+    "登山や災害時の通信手段として期待"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Car Watch",
+   "category": "車",
+   "title": "ポルシェ、911の上に据える新ミッドシップスーパースポーツ「ミッションS」アジア初公開",
+   "url": "https://car.watch.impress.co.jp/docs/news/2163023.html",
+   "published": "2026-12-09T00:00:00+09:00",
+   "title_ja": "ポルシェ、新スーパースポーツを初公開",
+   "summary": [
+    "コンセプトカー「Mission S」を発表",
+    "アジア初公開を東京で開催",
+    "ミッドシップの新型モデル"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ITmedia AI+",
+   "category": "AI",
+   "title": "The New York Times、SpaceXのAI部門を著作権侵害で提訴 「Grokがペイウォールを回避して記事を出力」",
+   "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003846/",
+   "published": "2026-12-08T22:34:50+09:00",
+   "title_ja": "NYTがSpaceXのAI部門を著作権侵害で提訴",
+   "summary": [
+    "AI「Grok」が記事を無断学習しペイウォールを回避と主張。",
+    "著作権侵害として損害賠償やモデルの破棄を求めている。",
+    "AI学習における著作権と有料コンテンツの扱いが争点。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Security NEXT",
+   "category": "セキュリティ",
+   "title": "個人情報含むHDDが所在不明、緊急点検で判明 - 都水道局",
+   "url": "https://www.security-next.com/193899",
+   "published": "2026-12-08T22:33:46+09:00",
+   "title_ja": "都水道局で個人情報入りHDD紛失",
+   "summary": [
+    "個人情報を含むHDDの所在が不明に。",
+    "緊急点検により紛失が判明。",
+    "再発防止に向けた管理体制の見直しを実施。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "セキュリティ",
+   "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+   "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+   "published": "2026-12-08T22:31:48+09:00",
+   "title_ja": "FortraがCobalt Strike鍵を失効",
+   "summary": [
+    "AI主導のサイバー攻撃を受け鍵を全失効。",
+    "顧客情報や製品への影響は確認されず。",
+    "予防措置としてライセンスを刷新。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Security NEXT",
+   "category": "セキュリティ",
+   "title": "複数の臨床研究関連システムで侵害、個人情報流出の可能性 - 厚労省",
+   "url": "https://www.security-next.com/193894",
+   "published": "2026-12-08T22:27:05+09:00",
+   "title_ja": "臨床研究システム侵害による情報流出",
+   "summary": [
+    "厚労省の臨床研究関連システムが侵害。",
+    "個人情報を含むファイルが流出した可能性。",
+    "現在、詳細な被害状況を調査中。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "セキュリティ",
+   "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+   "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+   "published": "2026-12-08T21:50:20+09:00",
+   "title_ja": "クラウド事業者Latitudeで侵害発生",
+   "summary": [
+    "セキュリティ侵害によりVMアクセスを停止。",
+    "全顧客にパスワードとSSH鍵の変更を要請。",
+    "管理サービスをオフラインにして調査中。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ITmedia AI+",
+   "category": "AI",
+   "title": "Suno、YouTubeのAI楽曲収益化除外に「趣旨に同意」 人間の関与度を示す「Liner Notes」導入へ",
+   "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003843/",
+   "published": "2026-12-08T21:30:06+09:00",
+   "title_ja": "Suno、AI楽曲の収益化除外方針に同意し新機能導入へ",
+   "summary": [
+    "YouTubeのAI楽曲収益化除外方針にSunoが同意を表明。",
+    "人間の関与度を示す「Liner Notes」機能を導入予定。",
+    "AI生成物における人間の創造性と労力の評価を重視。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "@IT",
+   "category": "国内IT",
+   "title": "コンタクトレンズのアイシティに不正アクセス 情報漏えいの有無は",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news090.html",
+   "published": "2026-12-08T20:50:00+09:00",
+   "title_ja": "アイシティで不正アクセス発生、情報漏えいを調査中",
+   "summary": [
+    "HOYA運営のコンタクトレンズ専門店で不正アクセスを検知。",
+    "マイページやアプリなどのシステムメンテナンスを実施済み。",
+    "現在、個人情報の漏えい有無について調査を進めている。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "セキュリティ",
+   "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+   "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+   "published": "2026-12-08T20:39:46+09:00",
+   "title_ja": "2026年に多発したAI攻撃の傾向",
+   "summary": [
+    "AIエージェントが悪用される事例が増加。",
+    "既存のペネトレーションツールが転用される傾向。",
+    "Webアプリの脆弱性診断と対策が急務。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "セキュリティ",
+   "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+   "published": "2026-12-08T20:35:20+09:00",
+   "title_ja": "CISA、Exchangeサーバーの脆弱性修正を命令",
+   "summary": [
+    "悪用が確認されたExchangeの脆弱性を指摘。",
+    "米政府機関に対し木曜日までの修正を命令。",
+    "緊急の緩和措置を求める指示。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "セキュリティ",
+   "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+   "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+   "published": "2026-12-08T20:20:18+09:00",
+   "title_ja": "LinuxカーネルにTCPポート乗っ取り脆弱性",
+   "summary": [
+    "9年前から存在するTCPポート乗っ取りの欠陥。",
+    "ローカルユーザーが通信を傍受できるリスク。",
+    "2週間で2,300件以上のCVEが発行。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Security NEXT",
+   "category": "セキュリティ",
+   "title": "NVIDIAのLinux向けGPUドライバに脆弱性 - 修正版を公開",
+   "url": "https://www.security-next.com/193910",
+   "published": "2026-12-08T20:16:18+09:00",
+   "title_ja": "NVIDIAのLinuxドライバに脆弱性",
+   "summary": [
+    "Linux向けGPUドライバに脆弱性を確認。",
+    "修正版ドライバが既に公開済み。",
+    "ユーザーは速やかなアップデートを推奨。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "セキュリティ",
+   "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+   "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+   "published": "2026-12-08T19:49:13+09:00",
+   "title_ja": "Android 18ベータ版でNFC保護強化",
+   "summary": [
+    "NFCリレー攻撃に対する保護機能を導入。",
+    "RustベースのPNGコーデックを採用。",
+    "非接触決済のセキュリティを大幅に強化。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ケータイ Watch",
+   "category": "ガジェット",
+   "title": "AI利用経験者の56％がおすすめの商品を質問、「ChatGPT」が最多",
+   "url": "https://k-tai.watch.impress.co.jp/docs/news/2162961.html",
+   "published": "2026-12-08T18:57:09+09:00",
+   "title_ja": "AI利用者の56％が商品検索に活用",
+   "summary": [
+    "商品選びにおけるAI利用実態調査",
+    "利用者の過半数がおすすめ商品を質問",
+    "ChatGPTの利用率が最多"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "セキュリティ",
+   "title": "Australia Post discloses data breach affecting 5 million customers",
+   "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+   "published": "2026-12-08T18:57:06+09:00",
+   "title_ja": "オーストラリア郵便、500万人規模のデータ流出",
+   "summary": [
+    "顧客500万人と従業員33万人のデータ流出。",
+    "攻撃者による不正アクセスが原因。",
+    "被害状況の開示と調査を実施。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ケータイ Watch",
+   "category": "ガジェット",
+   "title": "Starlink、期間限定の月額料金半額キャンペーン",
+   "url": "https://k-tai.watch.impress.co.jp/docs/news/2162945.html",
+   "published": "2026-12-08T18:39:35+09:00",
+   "title_ja": "Starlink、月額料金半額キャンペーン",
+   "summary": [
+    "新規申し込み対象の期間限定キャンペーン",
+    "月額料金が半額となる割引を実施",
+    "契約中は割引価格が継続適用"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Car Watch",
+   "category": "車",
+   "title": "GAZOO Racingの坪井翔選手が2027年シーズンにPREMA RacingからF2参戦",
+   "url": "https://car.watch.impress.co.jp/docs/news/2162969.html",
+   "published": "2026-12-08T18:37:00+09:00",
+   "title_ja": "坪井翔選手、2027年シーズンにF2参戦",
+   "summary": [
+    "GAZOO Racing所属の坪井翔選手",
+    "2027年シーズンよりF2へ参戦",
+    "PREMA Racingからの出場が決定"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ケータイ Watch",
+   "category": "ガジェット",
+   "title": "アンカー、睡眠特化型イヤホン「Anker Sleep Earbuds 4」15日発売 27年1月から前倒し",
+   "url": "https://k-tai.watch.impress.co.jp/docs/news/2162792.html",
+   "published": "2026-12-08T18:34:13+09:00",
+   "title_ja": "Anker、睡眠特化型イヤホンを15日発売",
+   "summary": [
+    "睡眠用ワイヤレスイヤホンを発売",
+    "当初予定から前倒しで12月15日展開",
+    "価格は3万4990円"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "窓の杜",
+   "category": "Windows",
+   "title": "PDF/DOCX/PPTX文書を直接編集できる無料ツール「Eddocu」v1.3.26s ほか【ダイジェストニュース】",
+   "url": "https://forest.watch.impress.co.jp/docs/digest/2162970.html",
+   "published": "2026-12-08T18:27:39+09:00",
+   "title_ja": "PDF等を直接編集できる無料ツール「Eddocu」",
+   "summary": [
+    "PDFやDOCX、PPTXを直接編集可能な無料ツール。",
+    "最新版v1.3.26sがリリース。",
+    "ドキュメント編集の利便性を高めるツールとして紹介。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "PC Watch",
+   "category": "ガジェット",
+   "title": "OBS Studio最新ベータ版、VST3フィルタとASIOに対応",
+   "url": "https://pc.watch.impress.co.jp/docs/news/2162963.html",
+   "published": "2026-12-08T18:14:55+09:00",
+   "title_ja": "OBS Studioベータ版でVST3/ASIO対応",
+   "summary": [
+    "OBS Studio 33.1.0-beta1公開",
+    "VST3フィルタとASIOへの対応を追加",
+    "小規模アップデートもベータテスト実施"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "@IT",
+   "category": "国内IT",
+   "title": "「君のCLAUDE.mdはもう盛り過ぎ」 Claude 5世代で“通用しなくなった”コンテキストの6つの常識",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news033.html",
+   "published": "2026-12-08T18:00:00+09:00",
+   "title_ja": "Claude 5世代におけるコンテキスト管理の常識",
+   "summary": [
+    "Anthropicが最新モデルのコンテキストエンジニアリングを解説。",
+    "従来のプロンプト手法が通用しなくなった点を指摘。",
+    "最新モデルに適したベストプラクティスへの更新が必要。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "セキュリティ",
+   "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+   "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+   "published": "2026-12-08T17:48:17+09:00",
+   "title_ja": "HashiCorpが自動アップグレード停止を推奨",
+   "summary": [
+    "CI環境への攻撃を受け自動更新の停止を推奨。",
+    "認証情報を盗むコードがリポジトリで実行。",
+    "製品の新規リリースも一時的に制限。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ケータイ Watch",
+   "category": "ガジェット",
+   "title": "Back Market、中古スマホ調査 予算6万円未満が6割以上",
+   "url": "https://k-tai.watch.impress.co.jp/docs/news/2162913.html",
+   "published": "2026-12-08T17:44:46+09:00",
+   "title_ja": "中古スマホ購入予算、6割が6万円未満",
+   "summary": [
+    "中古・リファービッシュ品の意識調査",
+    "予算6万円未満が全体の6割以上",
+    "iPhone SE第3世代が購入機種で首位"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ITmedia AI+",
+   "category": "AI",
+   "title": "OpenAI、Notionらツール間のコンテキスト共有に向けグループ発足 「サイロ間の連携に過ぎない」とObsidianが反論",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/08/2000003835/",
+   "published": "2026-12-08T17:39:01+09:00",
+   "title_ja": "AIツール間のコンテキスト共有グループに反論",
+   "summary": [
+    "OpenAIら4社がAIツール間連携のワーキンググループを設立。",
+    "Obsidian側は「既存の相互運用性で十分」と必要性を否定。",
+    "ツール間のデータ連携のあり方を巡る議論が活発化。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "セキュリティ",
+   "title": "Woolworths shuts down website, online shopping after new breach",
+   "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+   "published": "2026-12-08T17:38:40+09:00",
+   "title_ja": "Woolworths、セキュリティ侵害でサイト停止",
+   "summary": [
+    "豪大手スーパーのWoolworthsがサイト停止。",
+    "新たなセキュリティ侵害が発生したため。",
+    "オンラインショッピング機能も利用不可。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "PC Watch",
+   "category": "ガジェット",
+   "title": "OpenAI、自然言語でデモ動画を作成できるCodexプラグイン「Capture」",
+   "url": "https://pc.watch.impress.co.jp/docs/news/2162924.html",
+   "published": "2026-12-08T17:34:36+09:00",
+   "title_ja": "OpenAI、デモ動画作成プラグイン「Capture」",
+   "summary": [
+    "Codex用プラグイン「Capture」を発表",
+    "アプリ動作の録画・編集・共有が可能",
+    "デモ動画やスクリーンショット作成に最適"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "@IT 自分戦略研究所",
+   "category": "キャリア",
+   "title": "ITエンジニアも“フィジカルAIの担い手”に？ 製造装置を3カ月で自作する初心者向け無料講座",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news032.html",
+   "published": "2026-12-08T17:30:00+09:00",
+   "title_ja": "39歳以下対象、製造装置を自作する無料講座が開講",
+   "summary": [
+    "AIで機械を制御する「フィジカルAI」を学ぶ無料講座が開始。",
+    "未経験者が3カ月で製造装置を自作するカリキュラム。",
+    "ロボットやハードウェア制御技術の習得を目指す。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "窓の杜",
+   "category": "Windows",
+   "title": "無料の3DCG統合環境「Blender 5.3」ではヘアースタイリング時間が大幅に短縮【Blender ウォッチング】",
+   "url": "https://forest.watch.impress.co.jp/docs/serial/blenderwthing/2162905.html",
+   "published": "2026-12-08T17:29:00+09:00",
+   "title_ja": "「Blender 5.3」でヘアースタイリングが高速化",
+   "summary": [
+    "無料の3DCG統合環境Blenderの最新情報を紹介。",
+    "新バージョンではヘアースタイリング処理が大幅に短縮。",
+    "3DCG制作の効率化に寄与するアップデート。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ケータイ Watch",
+   "category": "ガジェット",
+   "title": "携帯キャリアと銀行・証券の「まとめ使い」、楽天モバイルが首位を維持――ＭＭ総研調査",
+   "url": "https://k-tai.watch.impress.co.jp/docs/news/2162866.html",
+   "published": "2026-12-08T17:26:40+09:00",
+   "title_ja": "金融・証券のクロスユース、楽天が首位",
+   "summary": [
+    "携帯キャリアと金融サービスの利用調査",
+    "楽天モバイルが銀行・証券で首位を維持",
+    "グループ内サービスの利用率を比較"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "AWS ブログ",
+   "category": "クラウド",
+   "title": "Chronos-3 の紹介：自然言語で予測をステアリングする",
+   "url": "https://aws.amazon.com/jp/blogs/news/introducing-chronos-3/",
+   "published": "2026-12-08T17:04:39+09:00",
+   "title_ja": "時系列予測モデル「Chronos-3」の紹介",
+   "summary": [
+    "自然言語で予測を制御可能な基盤モデル。",
+    "テキスト情報で時系列予測を調整可能。",
+    "Amazon Scienceによる最新技術解説。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "PC Watch",
+   "category": "ガジェット",
+   "title": "Cohere、日本語対応の音声認識「Transcribe 2」公開。軽量版Nanoも",
+   "url": "https://pc.watch.impress.co.jp/docs/news/2162911.html",
+   "published": "2026-12-08T17:03:21+09:00",
+   "title_ja": "Cohere、日本語対応の音声認識モデルを公開",
+   "summary": [
+    "音声認識モデル「Transcribe 2」公開",
+    "Apache 2.0ライセンスのオープンウェイト",
+    "ローカル環境や独自クラウドで実行可能"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "AWS ブログ",
+   "category": "クラウド",
+   "title": "AWS Transit Gateway と AWS Cloud WAN の 1:1 NAT のご紹介",
+   "url": "https://aws.amazon.com/jp/blogs/news/introducing-11-nat-on-aws-transit-gateway-and-aws-cloud-wan/",
+   "published": "2026-12-08T17:02:41+09:00",
+   "title_ja": "AWSネットワークの1:1 NAT機能追加",
+   "summary": [
+    "Transit GatewayとCloud WANの機能強化。",
+    "マネージドな1:1 NATによるアドレス変換。",
+    "重複CIDR環境での接続課題を解決。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "@IT",
+   "category": "国内IT",
+   "title": "AzureでもGoogle Cloudでもない、「AWS」のシェアを奪った“意外な要因”",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news034.html",
+   "published": "2026-12-08T17:00:00+09:00",
+   "title_ja": "AWSのシェア低下、開発者のクラウド利用動向に変化",
+   "summary": [
+    "JetBrainsの調査でAWSの利用率が50％へ低下。",
+    "AzureやGoogle Cloudへの明確な移行は見られない。",
+    "クラウド利用の分散化や選定基準の変化が示唆される。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "PC Watch",
+   "category": "ガジェット",
+   "title": "第12～14世代Intel Coreのハイパースレッディングに不具合、修正予定なし",
+   "url": "https://pc.watch.impress.co.jp/docs/news/2162908.html",
+   "published": "2026-12-08T16:57:00+09:00",
+   "title_ja": "Intel第12-14世代CPUのHT機能に不具合",
+   "summary": [
+    "ハイパースレッディングに動作不具合",
+    "一部ソフトウェアで予期せぬ挙動の可能性",
+    "修正予定はなくBIOSでの緩和のみ対応"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "AWS ブログ",
+   "category": "クラウド",
+   "title": "AWS 上の Smartsheet MCP で AI エージェントにワークフローのコンテキストを提供する",
+   "url": "https://aws.amazon.com/jp/blogs/news/workflow-context-for-ai-agents-with-smartsheet-mcp-on-aws/",
+   "published": "2026-12-08T16:45:47+09:00",
+   "title_ja": "Smartsheet MCPによるAIエージェント連携",
+   "summary": [
+    "Smartsheet MCPサーバーの一般提供開始。",
+    "AIエージェントにワークフロー情報を共有。",
+    "開発者向け連携手順と活用例の紹介。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "AWS ブログ",
+   "category": "クラウド",
+   "title": "AWS Quick と Amazon Bedrock で RAG のアクセス制御を再考する",
+   "url": "https://aws.amazon.com/jp/blogs/news/rethinking-access-control-for-rag-with-amazon-quick-and-amazon-bedrock/",
+   "published": "2026-12-08T16:45:37+09:00",
+   "title_ja": "RAGにおけるアクセス制御のリアルタイム適用",
+   "summary": [
+    "RAG回答時の権限反映課題を解決。",
+    "AWS QuickとBedrockによるACL適用。",
+    "ナレッジソースの権限を維持した検索。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "セキュリティ",
+   "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+   "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+   "published": "2026-12-08T16:44:42+09:00",
+   "title_ja": "WhatsAppが端末内詐欺検知を導入",
+   "summary": [
+    "メッセージの詐欺リスクを警告する機能。",
+    "エンドツーエンド暗号化を維持したまま検知。",
+    "不審な送信元からのチャットを一時停止。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Zenn トレンド",
+   "category": "開発",
+   "title": "AI開発時代に「モバイルエンジニア」という職種は本当に不要なのか？",
+   "url": "https://zenn.dev/trustdock/articles/625fb31b1cf4df",
+   "published": "2026-12-08T16:41:28+09:00",
+   "title_ja": "AI時代にモバイルエンジニアは不要か",
+   "summary": [
+    "AIによるコード生成の高速化で開発手法が変化。",
+    "「専業エンジニア不要論」が議論される背景を考察。",
+    "AI活用下でのエンジニアの役割の変化について論じる。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "セキュリティ",
+   "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+   "published": "2026-12-08T16:36:09+09:00",
+   "title_ja": "Fortra、サイバー攻撃を受けCobalt Strike鍵を失効",
+   "summary": [
+    "AI主導のサイバー攻撃を受けサーバーを停止。",
+    "全Cobalt Strikeライセンスキーを失効。",
+    "不正利用防止のための緊急措置。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "窓の杜",
+   "category": "Windows",
+   "title": "無料オフィスアプリ「ibisOffice」にAIアシスタント、対応ファイル形式もさらに拡充／初版以降も積極的なアップデート、Linux版や「Windows on Arm」バイナリも",
+   "url": "https://forest.watch.impress.co.jp/docs/news/2162868.html",
+   "published": "2026-12-08T16:27:09+09:00",
+   "title_ja": "無料オフィスアプリ「ibisOffice」にAI搭載",
+   "summary": [
+    "オフィススイート「ibisOffice」がv0.8.11に更新。",
+    "AIアシスタント搭載と対応ファイル形式の拡充を実施。",
+    "LinuxやWindows on Armへの対応も強化。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "徳丸本第3版発刊のお知らせ",
+   "url": "https://qiita.com/ockeghem/items/4299d694903a32296018?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-08T16:13:03+09:00",
+   "title_ja": "Webセキュリティの定番「徳丸本」第3版が発刊",
+   "summary": [
+    "Webアプリケーションセキュリティの解説書が改訂。",
+    "体系的に学べる「徳丸本」の第3版が発刊。",
+    "PHP開発者向けにセキュリティ対策の重要性を周知。"
+   ],
+   "summarized": true
+  },
+  {
    "source": "窓の杜",
    "category": "Windows",
    "title": "主要ブラウザーがポスト量子暗号への移行を前倒し、Google/Microsoft/Mozillaが声明／超知能（SI）の進展で、一部の現行方式の安全性に懸念",
@@ -147,6 +1057,20 @@
     "2027年1月のGmail仕様変更に注意",
     "独自ドメインメールの送受信に影響",
     "エックスサーバーが利用者に警告"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "セキュリティ",
+   "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+   "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+   "published": "2026-12-08T15:10:57+09:00",
+   "title_ja": "Exchangeの深刻な脆弱性をCISAが警告",
+   "summary": [
+    "Microsoft Exchangeの深刻な脆弱性を確認。",
+    "悪用が確認されたためKEVカタログに追加。",
+    "CVSSスコア9.3のなりすまし脆弱性。"
    ],
    "summarized": true
   },
@@ -203,6 +1127,34 @@
     "横浜市がiPadの継続採用を決定",
     "神戸や名古屋などでも新規採用",
     "教育現場でのApple製品導入が加速"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "JVN iPedia",
+   "category": "脆弱性",
+   "title": "複数のセイコーエプソン製インクジェットプリンターにおけるNULLポインタ参照の脆弱性",
+   "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046873.html",
+   "published": "2026-12-08T14:35:00+09:00",
+   "title_ja": "エプソン製プリンターにNULLポインタ参照の脆弱性",
+   "summary": [
+    "複数のインクジェットプリンターに脆弱性。",
+    "NULLポインタ参照（CWE-476）を確認。",
+    "JVNにて製品利用者へ注意喚起。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "【AWS re:Invent 2026 まとめ】結局どれが大事？厳選50アップデート＆注目5機能を実機検証してみた",
+   "url": "https://qiita.com/KyoyaNishida/items/0c1c506240fec978caf0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-08T14:34:13+09:00",
+   "title_ja": "AWS re:Invent 2026の注目アップデート",
+   "summary": [
+    "re:Invent 2026の主要発表を総括。",
+    "AIエージェント関連の最新動向を解説。",
+    "膨大なアップデートから重要機能を厳選。"
    ],
    "summarized": true
   },
@@ -361,6 +1313,20 @@
    "summarized": true
   },
   {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "忙しい効率厨が新しい趣味を始める際にAIを活用してスムーズに趣味を開拓したので方法論を整理してみた",
+   "url": "https://qiita.com/takasuke22/items/9ebb12ddc06afc622ed3?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-08T12:55:42+09:00",
+   "title_ja": "AIを活用した効率的な趣味の開拓法",
+   "summary": [
+    "忙しい社会人向けの趣味開拓メソッド。",
+    "AIを活用して効率的に情報を収集・整理。",
+    "試行錯誤を減らし最短で楽しむための工夫。"
+   ],
+   "summarized": true
+  },
+  {
    "source": "AWS ブログ",
    "category": "クラウド",
    "title": "株式会社ワン・オー・ワン様の Amazon Bedrock AgentCore Runtime 活用事例「人事データの権限設計を崩さずにスキルナビを MCP 対応」",
@@ -441,6 +1407,132 @@
     "全9種類の福箱をECサイトで販売",
     "価格帯は8000円から2万2000円",
     "12月16日より順次出荷予定"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "JVN iPedia",
+   "category": "脆弱性",
+   "title": "アップルのHomeView Software等の複数製品における認証に関する脆弱性",
+   "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046872.html",
+   "published": "2026-12-08T12:36:00+09:00",
+   "title_ja": "Apple製品のBluetoothペアリングに関する脆弱性",
+   "summary": [
+    "HomeViewやiOS等で認証の不備を修正。",
+    "悪意ある端末が操作なしでペアリング可能。",
+    "最新OSへのアップデートで対処。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "JVN iPedia",
+   "category": "脆弱性",
+   "title": "アップルのHomeView Software等の複数製品における過度な認証試行の不適切な制限に関する脆弱性",
+   "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046871.html",
+   "published": "2026-12-08T12:36:00+09:00",
+   "title_ja": "Apple製品のペアリング試行回数制限の脆弱性",
+   "summary": [
+    "認証試行の制限回避が可能な脆弱性を修正。",
+    "攻撃者がペアリングコードを総当たり可能。",
+    "状態管理の改善によりロジックを修正。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "JVN iPedia",
+   "category": "脆弱性",
+   "title": "GitLab.orgのGitLabにおけるセキュリティ決定の信頼できない入力への依存に関する脆弱性",
+   "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046870.html",
+   "published": "2026-12-08T12:36:00+09:00",
+   "title_ja": "GitLab、設定不備による権限昇格の脆弱性を修正",
+   "summary": [
+    "管理者がロックした設定を回避できる問題。",
+    "プロジェクトでコードレビューが有効化可能。",
+    "GitLab EEの複数バージョンで修正。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "JVN iPedia",
+   "category": "脆弱性",
+   "title": "langflowにおけるエンコードおよびエスケープに関する脆弱性",
+   "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046869.html",
+   "published": "2026-12-08T12:36:00+09:00",
+   "title_ja": "Langflow、入力検証不備による情報漏洩の脆弱性",
+   "summary": [
+    "Langflow 1.0.0〜1.13.0に脆弱性。",
+    "不適切な入力検証により機密情報が流出。",
+    "リモート攻撃者による情報取得のリスク。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "JVN iPedia",
+   "category": "脆弱性",
+   "title": "langflowにおけるコードインジェクションの脆弱性",
+   "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046868.html",
+   "published": "2026-12-08T12:36:00+09:00",
+   "title_ja": "Langflow、サンドボックス脱出によるコード実行",
+   "summary": [
+    "Langflow 1.0.0〜1.13.0に脆弱性。",
+    "ASTフィルタ回避によるコード実行が可能。",
+    "認証済み攻撃者による任意のコード実行。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "JVN iPedia",
+   "category": "脆弱性",
+   "title": "langflowにおけるコードインジェクションの脆弱性",
+   "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046867.html",
+   "published": "2026-12-08T12:36:00+09:00",
+   "title_ja": "Langflow、モジュールインポート時のコード実行",
+   "summary": [
+    "Langflow 1.0.0〜1.13.0に脆弱性。",
+    "不適切なコード生成制御に起因する問題。",
+    "任意のPythonモジュール実行のリスク。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "JVN iPedia",
+   "category": "脆弱性",
+   "title": "GitLab.orgのGitLabにおけるユーザ制御の鍵による認証回避に関する脆弱性",
+   "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046866.html",
+   "published": "2026-12-08T12:36:00+09:00",
+   "title_ja": "GitLab、シークレット値が閲覧可能な脆弱性を修正",
+   "summary": [
+    "認可チェック不備によりシークレットを閲覧。",
+    "GitLab Duo Agent経由で発生。",
+    "EEの複数バージョンで修正済み。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "JVN iPedia",
+   "category": "脆弱性",
+   "title": "PostgreSQL.orgのPostgreSQLにおける複数の脆弱性",
+   "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046865.html",
+   "published": "2026-12-08T12:36:00+09:00",
+   "title_ja": "PostgreSQL、Use after freeの脆弱性を修正",
+   "summary": [
+    "並列ワーカー間の処理に起因する脆弱性。",
+    "任意のコード実行の恐れがある重大な問題。",
+    "旧バージョン利用者は早急な更新が必要。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "JVN iPedia",
+   "category": "脆弱性",
+   "title": "PostgreSQL.orgのPostgreSQLにおける型の取り違えに関する脆弱性",
+   "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046864.html",
+   "published": "2026-12-08T12:36:00+09:00",
+   "title_ja": "PostgreSQLに任意のコード実行の脆弱性",
+   "summary": [
+    "複合値フィールドの型混同に脆弱性あり",
+    "OSユーザー権限で任意コード実行の恐れ",
+    "最新版へのアップデートを推奨"
    ],
    "summarized": true
   },
@@ -585,6 +1677,20 @@
    "summarized": true
   },
   {
+   "source": "Security NEXT",
+   "category": "セキュリティ",
+   "title": "サイクリング情報サイトが改ざん、公開を停止 - 栃木県",
+   "url": "https://www.security-next.com/193770",
+   "published": "2026-12-08T11:55:05+09:00",
+   "title_ja": "栃木県サイト改ざん、偽サイトも確認",
+   "summary": [
+    "サイクリング情報サイト「ぐるとち」が改ざん。",
+    "同サイトを装った偽サイトの存在も確認。",
+    "現在はサイトの公開を停止中。"
+   ],
+   "summarized": true
+  },
+  {
    "source": "PC Watch",
    "category": "ガジェット",
    "title": "AIを乗り換えても指示やスキルはそのまま、OpenAIら4社が新構想",
@@ -651,6 +1757,20 @@
     "ウィルキンソン炭酸水が大幅割引",
     "12月15日までのクーポン適用で半額",
     "1本あたり約44円の特価販売"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Zenn トレンド",
+   "category": "開発",
+   "title": "Is QA dead?",
+   "url": "https://zenn.dev/kauche/articles/c8f4b762ee60bf",
+   "published": "2026-12-08T11:31:11+09:00",
+   "title_ja": "AI時代におけるQAエンジニアのキャリアを考える",
+   "summary": [
+    "AIエージェントの普及でQA不要論が浮上。",
+    "QAという職種の将来性と役割の変化について考察。",
+    "AI時代に求められる品質保証のあり方を提示。"
    ],
    "summarized": true
   },
@@ -823,6 +1943,20 @@
    "summarized": true
   },
   {
+   "source": "Security NEXT",
+   "category": "セキュリティ",
+   "title": "顧客向けページに大量アクセス、個人情報が流出 - 富国生命",
+   "url": "https://www.security-next.com/193892",
+   "published": "2026-12-08T10:37:31+09:00",
+   "title_ja": "富国生命で顧客情報が流出",
+   "summary": [
+    "顧客向けマイページへの大量アクセスを確認。",
+    "個人情報が外部へ流出したことを公表。",
+    "不正アクセスへの対策を強化中。"
+   ],
+   "summarized": true
+  },
+  {
    "source": "PC Watch",
    "category": "ガジェット",
    "title": "【本日みつけたお買い得品】Ryzen 7搭載ミニPCが約1万6千円引き！Amazonタイムセール",
@@ -889,6 +2023,20 @@
     "ネットワーク監視ツールで複数の脆弱性が判明。",
     "11月のアップデートで修正済み。",
     "利用者に対して速やかな適用を呼びかけ。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Zenn トレンド",
+   "category": "開発",
+   "title": "Snowflakeでセマンティックレイヤーを使いこなす：Semantic StudioとDataOpsを両立する",
+   "url": "https://zenn.dev/dataheroes/articles/6977e495d6e046",
+   "published": "2026-12-08T10:07:19+09:00",
+   "title_ja": "Snowflakeでセマンティックレイヤーを構築",
+   "summary": [
+    "Semantic Viewでデータに意味付けを行いSQL生成を支援。",
+    "Semantic StudioでDataOpsと両立した構築が可能。",
+    "自然言語によるデータ分析環境の整備手法を解説。"
    ],
    "summarized": true
   },
@@ -1131,6 +2279,20 @@
    "summarized": true
   },
   {
+   "source": "Zenn トレンド",
+   "category": "開発",
+   "title": "ABEJA-CC-JAより新しい2026年9月の日本語データセットを公開。品質・カテゴリータグ付き",
+   "url": "https://zenn.dev/yukito_lmlab/articles/cc-ja-tagged-2026-39",
+   "published": "2026-12-08T08:30:05+09:00",
+   "title_ja": "ABEJA、新しい日本語データセットを公開",
+   "summary": [
+    "2026年9月時点の日本語データセットを公開。",
+    "品質とカテゴリータグ付きで継続事前学習に最適。",
+    "古いデータセットの課題を解消し最新知識の習得を支援。"
+   ],
+   "summarized": true
+  },
+  {
    "source": "@IT",
    "category": "国内IT",
    "title": "「プログラミングを学ぶ」はもう古い？ 検索行動から見えた“時代の変化”",
@@ -1183,6 +2345,20 @@
     "21件の脆弱性を修正。",
     "Critical評価の脆弱性が3件存在。",
     "権限昇格などへの対策を実施。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "【イライラXSS選手権】たった100文字でWebページはどこまで乗っ取れるのか？",
+   "url": "https://qiita.com/tamura__246/items/1cd7553670ab9774bf9c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-08T08:04:43+09:00",
+   "title_ja": "100文字で学ぶXSSの仕組みと対策",
+   "summary": [
+    "XSSの仕組みを短文の例で解説。",
+    "脆弱な入力欄がもたらすリスクの可視化。",
+    "攻撃手法の理解と適切な防御策の提示。"
    ],
    "summarized": true
   },
@@ -1323,6 +2499,104 @@
     "NVIDIA GPUドライバの脆弱性を突かれインフラが侵害された。",
     "クラウド事業者のハイパーバイザーが攻撃対象となった事例。",
     "ドライバレベルのセキュリティ管理の重要性が浮き彫りに。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "年末ということで振り返りのアドベントカレンダー",
+   "url": "https://qiita.com/qiitasystemi_sm/items/5433e4056d8af8e45ca4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-08T07:12:54+09:00",
+   "title_ja": "年末の振り返りとAI活用体験記",
+   "summary": [
+    "個人の年間活動と振り返りの記録。",
+    "業務におけるAI活用事例の紹介。",
+    "エンジニアとしての学びと成長のまとめ。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "blueMSX+ を開発・公開した話",
+   "url": "https://qiita.com/hesoten_msx/items/e0ddf61fa8857c4e135d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-08T07:12:08+09:00",
+   "title_ja": "MSXエミュレータ「blueMSX+」の開発",
+   "summary": [
+    "定番エミュレータのモダン環境対応。",
+    "blueMSX+の開発経緯と改善点。",
+    "レガシー資産を快適に動かすための工夫。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "【本気で学ぶOCI】動画や音楽をOCIのObject Storageだけで配信してみた",
+   "url": "https://qiita.com/na-tamura/items/b9d4e961efec5692ca22?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-08T07:10:38+09:00",
+   "title_ja": "OCI Object Storageでの動画配信検証",
+   "summary": [
+    "OCI Object Storageの活用事例紹介。",
+    "画像・動画・音楽ファイルを配信する手順。",
+    "クラウドストレージの静的配信能力を検証。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "「QA前品質」を高めて不具合削減へ～データ可視化とAI活用で築いたプロダクト×QAの協力体制",
+   "url": "https://qiita.com/Hokori/items/871ad5afa199865fae98?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-08T07:10:16+09:00",
+   "title_ja": "QA前品質の向上による不具合削減",
+   "summary": [
+    "テストフェーズの負荷軽減に向けた取り組み。",
+    "データ可視化とAI活用による品質改善。",
+    "開発とQAの協力体制構築による効率化。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "友達に「サイトが開かない」と言われたので、趣味のゲームを SLO で監視してみた",
+   "url": "https://qiita.com/yangzaiqi/items/4601fcb9bdae271289b6?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-08T07:10:05+09:00",
+   "title_ja": "自作ゲームのSLO監視によるトラブル対応",
+   "summary": [
+    "ユーザーからの遅延報告をきっかけに監視。",
+    "SLOを用いたブラウザゲームの性能監視。",
+    "サービス品質を定量的に把握する重要性。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "シャッフルランチBotを運用して分かった、1行の要件に書かれていない6つの課題",
+   "url": "https://qiita.com/yoshitsuguH/items/3f0a961272b82b43ed24?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-08T07:10:01+09:00",
+   "title_ja": "シャッフルランチBot運用で得た6つの課題",
+   "summary": [
+    "社内交流用Botの開発・運用事例を紹介。",
+    "要件定義には現れない運用上の課題を6点抽出。",
+    "ツール開発における現場のリアルな知見を共有。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "開発環境から実行したバッチで本番DBを全消しした話",
+   "url": "https://qiita.com/ishi720/items/25cd3edca0e01dfaa6f0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-08T07:05:07+09:00",
+   "title_ja": "開発環境のバッチで本番DBを全消去した事例",
+   "summary": [
+    "開発環境から実行したバッチ処理のミス。",
+    "本番環境のデータベースを全消去した体験談。",
+    "環境分離や権限管理の重要性を再確認。"
    ],
    "summarized": true
   },
@@ -1929,6 +3203,20 @@
    "summarized": true
   },
   {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "【GuardDuty】夜中に起こされたくない！EC2の隔離をLambdaで自動化してみた",
+   "url": "https://qiita.com/KyoyaNishida/items/c1d13497aaf42a7e917f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-07T23:40:19+09:00",
+   "title_ja": "GuardDutyとLambdaによるEC2隔離自動化",
+   "summary": [
+    "セキュリティアラート対応の自動化手法。",
+    "GuardDuty検知時にLambdaでEC2を隔離。",
+    "運用負荷軽減と迅速なインシデント対応。"
+   ],
+   "summarized": true
+  },
+  {
    "source": "AWS What's New",
    "category": "クラウド",
    "title": "Durability for Amazon ElastiCache for Valkey is now available in the AWS European Sovereign Cloud",
@@ -1953,6 +3241,20 @@
     "Rust製フルスタックフレームワークが登場。",
     "PHPやComposerを使用しない構成。",
     "macOS環境での導入手順と詰まった箇所の記録。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "スプシを渡さずに進捗だけ見せる。Sheets canvasのダッシュボード公開してみた",
+   "url": "https://qiita.com/sakakitani/items/d1e75cb16e2d7468df24?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-07T23:14:17+09:00",
+   "title_ja": "Sheets canvasで進捗ダッシュボードを公開",
+   "summary": [
+    "スプレッドシートを共有せずに進捗を可視化。",
+    "Sheets canvasを活用したダッシュボード作成。",
+    "閲覧権限を制限しつつ情報を共有する手法。"
    ],
    "summarized": true
   },
@@ -2107,6 +3409,20 @@
     "スパイウェア経由のデータに開発元が関与",
     "政治的対立者への監視データが流出",
     "ポーランド首相が不正利用を指摘"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "【PHP】PEAR/PECL終了のお知らせ",
+   "url": "https://qiita.com/rana_kualu/items/4720e785840df6958d6b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-07T20:31:52+09:00",
+   "title_ja": "PHPのPEAR/PECL終了に関するお知らせ",
+   "summary": [
+    "PHPライブラリの歴史的役割の終了。",
+    "Composerへの移行が標準化された背景。",
+    "レガシー環境の保守に関する注意喚起。"
    ],
    "summarized": true
   },
@@ -2275,6 +3591,20 @@
     "API認証情報窃取の脆弱性を悪用",
     "政府機関に対し緩和策の適用を命令",
     "Azure API Managementが対象"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Zenn トレンド",
+   "category": "開発",
+   "title": "誰でも作れる時代に、何をもってエンジニアと名乗るのか",
+   "url": "https://zenn.dev/nakakiiro/articles/engineering-starts-with-taking-things-apart",
+   "published": "2026-12-07T18:24:34+09:00",
+   "title_ja": "AI時代におけるエンジニアの定義とは",
+   "summary": [
+    "Coding Agentの登場で誰でも開発可能な時代へ。",
+    "「動くものを速く作る」だけではないエンジニアの価値。",
+    "技術の変遷の中でエンジニアと名乗る意味を再考。"
    ],
    "summarized": true
   },
@@ -4388,6 +5718,20 @@
     "攻撃者はAIで脆弱性を分析しパッチを悪用。",
     "企業のパッチ適用スピードとのギャップが深刻。",
     "明日から取り組める脆弱性対策の改善策。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "AIはなぜ「さっき言ったこと」を忘れるのか",
+   "url": "https://qiita.com/soriegedon/items/349848e16e13e03b92f9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-07T04:28:53+09:00",
+   "title_ja": "AIが文脈を忘れる理由と対策",
+   "summary": [
+    "AIエージェントの文脈管理に関する解説。",
+    "README.md等のドキュメント活用が鍵。",
+    "AIの記憶保持を助ける設定ファイルの重要性。"
    ],
    "summarized": true
   },
@@ -10324,20 +11668,6 @@
     "JPCERT/CCが2026年7-9月版を公開。",
     "観測された攻撃傾向の把握に活用。",
     "セキュリティ対策の参考資料として。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "@IT ネットワーク",
-   "category": "ネットワーク",
-   "title": "【書評】「ネットワークなんて触ったことないから分からない」人も必見 AWSで基礎が学べる無料の電子書籍",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news035.html",
-   "published": "2026-12-01T17:00:00+09:00",
-   "title_ja": "AWSで学ぶクラウド時代のネットワーク",
-   "summary": [
-    "物理ネットワーク未経験者向け解説書。",
-    "AWS環境で基礎知識を習得可能。",
-    "クラウドエンジニアの必読資料。"
    ],
    "summarized": true
   },
