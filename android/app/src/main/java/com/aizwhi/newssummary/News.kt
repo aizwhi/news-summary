@@ -161,6 +161,14 @@ object News {
         prefs(ctx).edit().putStringSet("hidden_cats", set).apply()
     }
 
+    /** 非表示にしたサイト */
+    fun hiddenSites(ctx: Context): Set<String> = prefs(ctx).getStringSet("hidden_sites", emptySet()) ?: emptySet()
+    fun setSiteHidden(ctx: Context, name: String, hidden: Boolean) {
+        val set = hiddenSites(ctx).toMutableSet()
+        if (hidden) set.add(name) else set.remove(name)
+        prefs(ctx).edit().putStringSet("hidden_sites", set).apply()
+    }
+
     /** 既読の記事を一覧から外すか */
     fun hideRead(ctx: Context) = prefs(ctx).getBoolean("hide_read", false)
     fun setHideRead(ctx: Context, on: Boolean) = prefs(ctx).edit().putBoolean("hide_read", on).apply()
@@ -169,11 +177,12 @@ object News {
     fun loadVisible(ctx: Context): Feed? {
         val feed = load(ctx) ?: return null
         val hidden = hiddenCats(ctx)
+        val offSites = hiddenSites(ctx)
         val since = System.currentTimeMillis() - windowHours(ctx) * 3600_000L
         val read = if (hideRead(ctx)) readSet(ctx) else emptySet()
         val carWords = carWords(ctx)
         val items = feed.items.filter {
-            it.category !in hidden && (it.epochMs == 0L || it.epochMs >= since) && it.url !in read &&
+            it.category !in hidden && it.source !in offSites && (it.epochMs == 0L || it.epochMs >= since) && it.url !in read &&
                 (it.category != CAR || carWords.isEmpty() || matches(it, carWords))
         }
         return feed.copy(items = items)

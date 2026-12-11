@@ -54,12 +54,15 @@ class SettingsActivity : Activity() {
         root.addView(group)
 
         // カテゴリ
-        root.addView(section("表示するカテゴリ"))
+        root.addView(section("表示するカテゴリとサイト"))
+        root.addView(text("カテゴリごと、またはサイトごとにオン・オフできます。", 12f, GRAY))
         val all = News.load(this)
         val cats = News.allCategories(all).ifEmpty { listOf("国内IT", "キャリア", "ネットワーク", "AI", "Windows", "開発", "クラウド", "セキュリティ", "脆弱性", "ガジェット", "車", "経済", "株式") }
         val hidden = News.hiddenCats(this)
+        val hiddenSites = News.hiddenSites(this)
+        val sources = all?.sources.orEmpty()
         for (c in cats) {
-            val sites = all?.sources.orEmpty().filter { it.category == c }.joinToString("・") { it.name }
+            val siteBoxes = mutableListOf<CheckBox>()
             root.addView(CheckBox(this).apply {
                 text = c
                 textSize = 15f
@@ -68,10 +71,29 @@ class SettingsActivity : Activity() {
                 isChecked = c !in hidden
                 setOnCheckedChangeListener { _, on ->
                     News.setCatHidden(this@SettingsActivity, c, !on)
+                    siteBoxes.forEach { it.isEnabled = on; it.alpha = if (on) 1f else 0.4f }
                     changed()
                 }
             })
-            if (sites.isNotBlank()) root.addView(text(sites, 11f, GRAY).apply { setPadding(dp(32), 0, 0, dp(6)) })
+            // そのカテゴリのサイト（カテゴリがオフのときは薄く表示して触れない）
+            for (s in sources.filter { it.category == c }) {
+                val box = CheckBox(this).apply {
+                    text = s.name
+                    textSize = 13f
+                    setTextColor(0xFFC9CDD2.toInt())
+                    buttonTintList = ColorStateList.valueOf(News.siteColor(sources, s.name))
+                    isChecked = s.name !in hiddenSites
+                    isEnabled = c !in hidden
+                    alpha = if (c in hidden) 0.4f else 1f
+                    setOnCheckedChangeListener { _, on ->
+                        News.setSiteHidden(this@SettingsActivity, s.name, !on)
+                        changed()
+                    }
+                }
+                siteBoxes.add(box)
+                root.addView(box, LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT)
+                    .apply { marginStart = dp(28) })
+            }
         }
 
         // 車のニュースの絞り込み
