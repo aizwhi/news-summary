@@ -56,7 +56,7 @@ class SettingsActivity : Activity() {
         // カテゴリ
         root.addView(section("表示するカテゴリ"))
         val all = News.load(this)
-        val cats = News.allCategories(all).ifEmpty { listOf("国内IT", "キャリア", "ネットワーク", "AI", "Windows", "開発", "クラウド", "セキュリティ", "脆弱性", "ガジェット", "車") }
+        val cats = News.allCategories(all).ifEmpty { listOf("国内IT", "キャリア", "ネットワーク", "AI", "Windows", "開発", "クラウド", "セキュリティ", "脆弱性", "ガジェット", "車", "経済", "株式") }
         val hidden = News.hiddenCats(this)
         for (c in cats) {
             val sites = all?.sources.orEmpty().filter { it.category == c }.joinToString("・") { it.name }

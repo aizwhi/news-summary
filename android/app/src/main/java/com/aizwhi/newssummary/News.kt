@@ -128,6 +128,8 @@ object News {
         "脆弱性" -> 0xFFFF7AA2.toInt()
         "ガジェット" -> 0xFF8BE9FD.toInt()
         "車" -> 0xFFFFB86B.toInt()
+        "経済" -> 0xFFFFD166.toInt()
+        "株式" -> 0xFF4ECDC4.toInt()
         else -> 0xFFE0B354.toInt()
     }
 
