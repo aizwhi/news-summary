@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-12T10:37:13+09:00",
- "count": 1299,
+ "generated_at": "2026-12-12T19:39:38+09:00",
+ "count": 1342,
  "sources": [
   {
    "name": "Publickey",
@@ -132,6 +132,356 @@
   }
  ],
  "items": [
+  {
+   "source": "ダイヤモンド・オンライン",
+   "category": "経済",
+   "title": "「見たことがあるのに思い出せない」人は要注意…記憶力を伸ばす意外な習慣 - ニュースな本",
+   "url": "https://diamond.jp/articles/-/405120",
+   "published": "2026-12-12T19:30:00+09:00",
+   "title_ja": "記憶力を高める「思い出す」習慣",
+   "summary": [
+    "検索に頼らず記憶を引き出す重要性",
+    "知識の詰め込みより想起が鍵",
+    "紙とペンで実践できる記憶術"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Investing.com 株式市場",
+   "category": "株式",
+   "title": "辞任後もMegaspeedに深く関与し続けたAlice Huang＝ロイター",
+   "url": "https://jp.investing.com/news/stock-market-news/article-1788286",
+   "published": "2026-12-12T19:24:11+09:00",
+   "title_ja": "Alice Huang氏のMegaspeed関与",
+   "summary": [
+    "辞任後も同社への関与を継続",
+    "経営体制における影響力に注目",
+    "ロイター報道による最新動向"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "セキュリティ",
+   "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+   "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+   "published": "2026-12-12T19:10:06+09:00",
+   "title_ja": "NemesIIS脆弱性を悪用した機密情報探索",
+   "summary": [
+    "ASP.NETのNemesIIS脆弱性を悪用した攻撃を確認",
+    "ARTEX AIフレームワークで機密情報を探索",
+    "侵害後の永続的なアクセス確保が目的の可能性"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "東洋経済オンライン",
+   "category": "経済",
+   "title": "【総集編】2026年「投資園」BEST5！億り人のテクニック&極意を一気見！／名古屋の長期投資家さん／上岡正明さん／ナスダッ子さん／東山一悟さん／Rickyさん | ビジネス | 東洋経済オンライン",
+   "url": "https://toyokeizai.net/articles/-/967455?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "published": "2026-12-12T19:00:00+09:00",
+   "title_ja": "2026年版・資産運用テクニック総集編",
+   "summary": [
+    "資産運用をテーマにした動画シリーズ総集編",
+    "投資家によるテクニックや極意を解説",
+    "長期投資の視点から資産形成を学ぶ"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "セキュリティ",
+   "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+   "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+   "published": "2026-12-12T18:44:28+09:00",
+   "title_ja": "メモリ上でC#を実行するバックドア",
+   "summary": [
+    "ロシアのTurlaグループによるShadowWraithを確認",
+    "感染端末のメモリ上でC#コードをコンパイル・実行",
+    "ファイルとして残らず動作が動的に変化する特性"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ザイ・オンライン",
+   "category": "株式",
+   "title": "NISA口座で人気の｢投資信託ランキング｣トップ10！ 12/7～12/11に楽天証券のNISA口座(つみたて投資枠＋成長投資枠)で買われた投資信託ランキングを公開 - NISAで人気の株・投資信託ランキング[2026年]",
+   "url": "https://diamond.jp/zai/articles/-/1076848",
+   "published": "2026-12-12T17:20:00+09:00",
+   "title_ja": "NISAで人気の投資信託ランキング",
+   "summary": [
+    "楽天証券の週間買付・積立状況を公開",
+    "投資初心者の銘柄選びの参考に",
+    "買付金額や残高別のランキング"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Investing.com 株式市場",
+   "category": "株式",
+   "title": "AnthropicがNasdaq 100に加入、CoreWeaveは年次入れ替えで除外",
+   "url": "https://jp.investing.com/news/stock-market-news/article-1788268",
+   "published": "2026-12-12T16:06:07+09:00",
+   "title_ja": "AnthropicがNasdaq 100に採用",
+   "summary": [
+    "AnthropicがNasdaq 100へ新規加入",
+    "CoreWeaveは年次入れ替えで除外",
+    "主要指数の構成銘柄が変更"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "東洋経済オンライン",
+   "category": "経済",
+   "title": "日銀の運命を決めた10分間の会談､白川総裁はなぜ自民党に出向いたのか 2％物価目標への道① | 政治・経済・投資 | 東洋経済オンライン",
+   "url": "https://toyokeizai.net/articles/-/967101?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "published": "2026-12-12T16:00:00+09:00",
+   "title_ja": "日銀2％目標達成の裏側と政治的背景",
+   "summary": [
+    "物価目標2％達成までの13年半を振り返る",
+    "安倍氏と白川総裁の会談が転換点に",
+    "政権交代と金融政策の歴史的経緯を解説"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ザイ・オンライン",
+   "category": "株式",
+   "title": "スペース（9622）、4期連続の「増配」を発表して、配当利回り5.2％に！ 年間配当は4年で2.2倍に増加、2026年12月期は前期比2円増の｢1株あたり80円｣に - 配当【増配・減配】最新ニュース！",
+   "url": "https://diamond.jp/zai/articles/-/1076841",
+   "published": "2026-12-12T16:00:00+09:00",
+   "title_ja": "スペースが4期連続増配、利回り5.2％",
+   "summary": [
+    "年間配当を1株80円へ増額修正",
+    "4期連続の増配で利回り5.2％に",
+    "配当性向50％以上の維持を目指す"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Investing.com 株式市場",
+   "category": "株式",
+   "title": "国内外の注目経済指標：米PPI・小売売上高に注目、主要中銀の政策スタンスも相場を左右",
+   "url": "https://jp.investing.com/news/stock-market-news/article-1788242",
+   "published": "2026-12-12T14:00:03+09:00",
+   "title_ja": "米経済指標と中銀政策の注目点",
+   "summary": [
+    "米PPIと小売売上高の発表に注目",
+    "主要中銀の政策スタンスが市場を左右",
+    "今後の相場変動要因を整理"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Investing.com 株式市場",
+   "category": "株式",
+   "title": "ユーロ圏株式は英国・スイス市場に対する優位性を取り戻せるか",
+   "url": "https://jp.investing.com/news/stock-market-news/article-1788241",
+   "published": "2026-12-12T13:57:41+09:00",
+   "title_ja": "ユーロ圏株式の市場優位性回復の可能性",
+   "summary": [
+    "英国・スイス市場との比較分析",
+    "ユーロ圏株のパフォーマンスに注目",
+    "市場優位性を取り戻せるかが焦点"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Investing.com 株式市場",
+   "category": "株式",
+   "title": "サイバー攻撃疑惑で米9州の健康保険市場がオフライン",
+   "url": "https://jp.investing.com/news/stock-market-news/article-1788221",
+   "published": "2026-12-12T12:44:00+09:00",
+   "title_ja": "米9州で健康保険市場がオフラインに",
+   "summary": [
+    "サイバー攻撃の疑いでシステム停止",
+    "米国内の健康保険市場に影響",
+    "インフラのセキュリティリスクが顕在化"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "今日から始める AI×bot",
+   "url": "https://qiita.com/chanta/items/81ac24a75d4ce0ee8d62?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-12T12:24:25+09:00",
+   "title_ja": "初心者向けAI×bot開発の始め方",
+   "summary": [
+    "bot開発の第一歩を解説。",
+    "何を作るべきか迷う層への指針。",
+    "AIを活用した開発の導入。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Investing.com 株式市場",
+   "category": "株式",
+   "title": "注目銘柄：2026年12月14日〜18日の週",
+   "url": "https://jp.investing.com/news/stock-market-news/article-1788218",
+   "published": "2026-12-12T12:04:15+09:00",
+   "title_ja": "2026年12月14日週の注目銘柄",
+   "summary": [
+    "週間の投資対象としての注目株",
+    "市場動向を踏まえた銘柄選定",
+    "投資判断の参考情報"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "東洋経済オンライン",
+   "category": "経済",
+   "title": "コンソメも市販ルーも不要！《黄金比率》で失敗知らず､感動の口どけ…白ワインと相性抜群｢絶品チキングラタン｣の極意 | ライフ | 東洋経済オンライン",
+   "url": "https://toyokeizai.net/articles/-/967100?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "published": "2026-12-12T12:00:00+09:00",
+   "title_ja": "失敗しない絶品チキングラタンの極意",
+   "summary": [
+    "ホワイトソースのダマを防ぐ調理のコツ",
+    "家庭でできる贅沢なグラタンのレシピ",
+    "年末のイベントに最適な料理の紹介"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "PC Watch",
+   "category": "ガジェット",
+   "title": "Qwen4で賢くなった判断AI「Clef 2」。Jev互換・無償のまま精度急伸",
+   "url": "https://pc.watch.impress.co.jp/docs/news/2164299.html",
+   "published": "2026-12-12T11:54:03+09:00",
+   "title_ja": "Cloudflareの判断AI「Clef 2」公開",
+   "summary": [
+    "Qwen4採用の意思決定モデル「Clef 2」公開",
+    "文章生成を行わず判断に特化した軽量モデル",
+    "Apache 2.0ライセンスで商用利用も可能"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "PC Watch",
+   "category": "ガジェット",
+   "title": "【今すぐ読みたい！人気記事】WindowsマシンにUbuntuを入れた！使い方さっぱり分かんない！なんて人のためのUbuntu入門 - PC Watch",
+   "url": "https://pc.watch.impress.co.jp/docs/topic/readitnow/2164301.html",
+   "published": "2026-12-12T11:37:21+09:00",
+   "title_ja": "Windowsユーザー向けUbuntu入門",
+   "summary": [
+    "Windows 10サポート終了に伴う移行検討",
+    "Ubuntuインストール後の基本操作を解説",
+    "OS乗り換えを検討するユーザー向けガイド"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "PC Watch",
+   "category": "ガジェット",
+   "title": "【今すぐ読みたい！人気記事】若者は知らないかもしれない、おじさんおすすめのフリーソフト - PC Watch",
+   "url": "https://pc.watch.impress.co.jp/docs/topic/readitnow/2164300.html",
+   "published": "2026-12-12T11:36:04+09:00",
+   "title_ja": "業務効率化に役立つ定番フリーソフト",
+   "summary": [
+    "オフィスワークを支える定番アプリの紹介",
+    "Windows標準機能だけでは足りない作業を補完",
+    "生産性向上に寄与するツール選定のヒント"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "東洋経済オンライン",
+   "category": "経済",
+   "title": "防衛費70兆～80兆円を求める｢借金軍拡派｣の危うい論理､国家財政を弱め自衛隊をも疲弊させる｢総額ありき｣の弊害 | 政治・経済・投資 | 東洋経済オンライン",
+   "url": "https://toyokeizai.net/articles/-/967220?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "published": "2026-12-12T11:30:00+09:00",
+   "title_ja": "防衛費増額と財政規律の危うい関係",
+   "summary": [
+    "防衛費増額議論における財政リスクを指摘",
+    "借金による軍拡が国家財政に与える影響",
+    "総額ありきの議論に対する警鐘"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "東洋経済オンライン",
+   "category": "経済",
+   "title": "菜の花に合うのは｢キハ37か国鉄色か｣久留里線と木次線が語るローカル線愛 人口620万人の千葉を走る路線はなぜ廃止に？ | ライフ | 東洋経済オンライン",
+   "url": "https://toyokeizai.net/articles/-/966900?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "published": "2026-12-12T11:00:00+09:00",
+   "title_ja": "ローカル線廃止に揺れる鉄道愛のドラマ",
+   "summary": [
+    "廃線危機にあるローカル線の現状と課題",
+    "鉄道ファンが語る路線への深い愛情",
+    "地域交通の存続と鉄道の価値を考える"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ダイヤモンド・オンライン",
+   "category": "経済",
+   "title": "インドネシアが日本製の中古電車を「買う」と決定→わずか1カ月半で撤回した「まさかの理由」〈2026年9位〉 - DOL人気記事ランキング",
+   "url": "https://diamond.jp/articles/-/405388",
+   "published": "2026-12-12T11:00:00+09:00",
+   "title_ja": "インドネシア、日本製中古車両の輸入を撤回",
+   "summary": [
+    "インドネシア国鉄が輸入方針を再撤回",
+    "国産化優先の政府方針が背景",
+    "車両不足解消の目処は立たず"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ダイヤモンド・オンライン",
+   "category": "経済",
+   "title": "引退後も手放さない…車いすテニス界のレジェンド・国枝慎吾を奮い立たせる「最強の言葉」 - DOL>連載>INTERVIEW「新しい時代」の生き方、働き方",
+   "url": "https://diamond.jp/articles/-/404810",
+   "published": "2026-12-12T11:00:00+09:00",
+   "title_ja": "国枝慎吾が語る人生の歩みと挑戦",
+   "summary": [
+    "車いすテニスのレジェンドが引退を語る",
+    "ケガの克服とプロとしての苦悩",
+    "新たな道を開拓した人生観"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ダイヤモンド・オンライン",
+   "category": "経済",
+   "title": "生活保護世帯の子どもが大学に行くのは「ぜいたく」なのか？10代の若者に課される“過酷な負担” - ニュースな本",
+   "url": "https://diamond.jp/articles/-/404301",
+   "published": "2026-12-12T11:00:00+09:00",
+   "title_ja": "生活保護世帯の子どもの大学進学の壁",
+   "summary": [
+    "経済的困窮と進学の狭間で揺れる親子",
+    "自己責任論が強いる過酷な負担",
+    "子どもの夢を支える親の苦悩"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ザイ・オンライン",
+   "category": "株式",
+   "title": "｢JCBマジカル クリスマス2027｣で東京ディズニーランドを完全貸切！ トイ・ストーリーホテルの宿泊付き招待券などが当たるキャンペーンの参加方法を紹介！ - クレジットカードおすすめ最新ニュース[2026年]",
+   "url": "https://diamond.jp/zai/articles/-/1076724",
+   "published": "2026-12-12T11:00:00+09:00",
+   "title_ja": "JCBディズニー貸切キャンペーン開催",
+   "summary": [
+    "ディズニーランド貸切招待券が当たる",
+    "JCBカード利用で抽選に参加可能",
+    "ホテル宿泊付きペアチケットも対象"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ダイヤモンド・オンライン",
+   "category": "経済",
+   "title": "【サイゼリヤ】200円台から幸せになれる…！2026年に食べて大正解だった「ご褒美スイーツ」5選 - 今日のリーマンめし!!",
+   "url": "https://diamond.jp/articles/-/405694",
+   "published": "2026-12-12T10:31:00+09:00",
+   "title_ja": "2026年サイゼリヤ絶品スイーツ5選",
+   "summary": [
+    "200円台から楽しめる高コスパ商品",
+    "トリフアイスやチョコケーキを厳選",
+    "実際に食べてわかったおすすめ点"
+   ],
+   "summarized": true
+  },
   {
    "source": "東洋経済オンライン",
    "category": "経済",
@@ -749,6 +1099,34 @@
    "summarized": true
   },
   {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "Sunsama という時間管理の考え方（と、仕事道具をバイブコードする）って素敵",
+   "url": "https://qiita.com/Flisan/items/7a15b9e2ebc0b9a8e7fa?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-12T07:09:29+09:00",
+   "title_ja": "Sunsamaを活用した時間管理術",
+   "summary": [
+    "タスク管理ツールSunsamaの紹介。",
+    "時間管理の考え方を自作ツールへ応用。",
+    "エンジニアの業務効率化手法。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "Apple Magic Keyboardが折り畳めたらいいのに、、、を、実現するアプリ（？）",
+   "url": "https://qiita.com/nabettu/items/10d5a18eb5f65293c0d2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-12T07:05:09+09:00",
+   "title_ja": "キーボード折り畳みを実現するアプリ",
+   "summary": [
+    "クソアプリアドベントカレンダー記事。",
+    "物理的な制約をアプリで解決する試み。",
+    "ユニークな開発事例の紹介。"
+   ],
+   "summarized": true
+  },
+  {
    "source": "ITmedia エンタープライズ",
    "category": "国内IT",
    "title": "Microsoft「.NET Framework」の脆弱性悪用が拡大 適用済みでも必要な確認とは",
@@ -913,6 +1291,20 @@
     "Amazonタイムセールで23.8型モニターが約4割引き。",
     "270Hzの高リフレッシュレートに対応。",
     "低コストで高速な表示環境を整えるチャンス。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Zenn トレンド",
+   "category": "開発",
+   "title": "コンテキストスイッチとの戦い",
+   "url": "https://zenn.dev/s_yoshida/articles/context-switch-battle",
+   "published": "2026-12-12T06:10:15+09:00",
+   "title_ja": "開発環境の改善によるコンテキストスイッチの軽減",
+   "summary": [
+    "並列作業による負担を軽減する手法を紹介。",
+    "分散していたTodoをアプリで一元管理。",
+    "開発環境の最適化で集中力を維持する。"
    ],
    "summarized": true
   },
@@ -1197,6 +1589,20 @@
    "summarized": true
   },
   {
+   "source": "Google Cloud Blog",
+   "category": "クラウド",
+   "title": "What’s new with Google Cloud",
+   "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
+   "published": "2026-12-12T02:00:00+09:00",
+   "title_ja": "Google Cloudの最新アップデート",
+   "summary": [
+    "Google Cloudの最新情報を集約。",
+    "ApigeeでのAIエージェントエラー処理。",
+    "公式ブログの活用ガイド。"
+   ],
+   "summarized": true
+  },
+  {
    "source": "AWS What's New",
    "category": "クラウド",
    "title": "Amazon Aurora DSQL now supports AWS CloudFormation for CDC streams",
@@ -1235,6 +1641,20 @@
     "追加ストレージボリューム利用時のリージョン間自動バックアップに対応。",
     "災害対策としてスナップショットとトランザクションログを複製可能。",
     "最大256TiBまでのストレージ拡張環境で利用できる。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "【Delphi】RADWinUI の紹介",
+   "url": "https://qiita.com/ht_deko/items/7eb529473b940756070d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-12T00:01:42+09:00",
+   "title_ja": "Delphi向けUIフレームワークRADWinUI",
+   "summary": [
+    "WinUI 3を活用するUIフレームワーク。",
+    "Windows専用のUI開発環境。",
+    "DelphiでのUI実装を支援。"
    ],
    "summarized": true
   },
@@ -1305,6 +1725,20 @@
     "ベクトルバケットへのリクエスト詳細を記録可能に。",
     "セキュリティ監査やアクセス分析、コスト配分に活用できる。",
     "ログ配信は追加料金なしで、ストレージ料金のみ発生する。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "Issue artifacts が GA！Issue に調査メモとモックを残す：エージェント運用の新しい定番",
+   "url": "https://qiita.com/shahin0809/items/781347b543fa2fb70952?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-11T22:41:22+09:00",
+   "title_ja": "Issue artifactsのGAとエージェント運用",
+   "summary": [
+    "Issueへの調査メモやモック保存が容易に。",
+    "GitHub Copilot連携の最新Tips。",
+    "DevOpsにおけるエージェント運用の新定番。"
    ],
    "summarized": true
   },
@@ -1575,6 +2009,20 @@
    "summarized": true
   },
   {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "AI時代の最低限セキュリティ",
+   "url": "https://qiita.com/okahirocom/items/eb735c141b6e766996ed?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-11T21:03:16+09:00",
+   "title_ja": "AI時代のbotサーバーセキュリティ",
+   "summary": [
+    "bot運用における最低限のセキュリティ。",
+    "新規参入者向けの防御策。",
+    "サーバー保護の基礎知識。"
+   ],
+   "summarized": true
+  },
+  {
    "source": "The Hacker News",
    "category": "セキュリティ",
    "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
@@ -1585,6 +2033,90 @@
     "約4,300の内部リポジトリが侵害。",
     "エンタープライズ顧客のデータが流出。",
     "GitHubが調査結果を公表し通知を実施。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Zenn トレンド",
+   "category": "開発",
+   "title": "あのチャットアプリ、電気通信事業法の届出って必要なんだっけ？",
+   "url": "https://zenn.dev/417/articles/masakazu-random-chat-law-20261211",
+   "published": "2026-12-11T20:48:55+09:00",
+   "title_ja": "匿名チャットアプリと電気通信事業法の届出",
+   "summary": [
+    "匿名チャット公開時の法的要件を整理。",
+    "法令と官公庁文書に基づき要件を切り分け。",
+    "個別判断は窓口への確認を推奨。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "JVN iPedia",
+   "category": "脆弱性",
+   "title": "Hitachi Advanced DatabaseおよびHitachi Advanced Data Binderにおけるサービス拒否の脆弱性",
+   "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047782.html",
+   "published": "2026-12-11T20:16:00+09:00",
+   "title_ja": "Hitachi製品のサービス拒否脆弱性",
+   "summary": [
+    "Hitachi Advanced Database等の製品に脆弱性",
+    "サービス拒否（DoS）攻撃を受ける可能性",
+    "最新の修正パッチ適用を推奨"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "JVN iPedia",
+   "category": "脆弱性",
+   "title": "Hitachi Advanced DatabaseおよびHitachi Advanced Data Binderにおける認可の欠如の脆弱性",
+   "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047781.html",
+   "published": "2026-12-11T20:16:00+09:00",
+   "title_ja": "Hitachi製品の認可欠如の脆弱性",
+   "summary": [
+    "Hitachi Advanced Database等の製品に脆弱性",
+    "適切な認可チェックが行われない不備",
+    "権限外の操作を許すリスクがある"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "JVN iPedia",
+   "category": "脆弱性",
+   "title": "Hitachi Advanced DatabaseおよびHitachi Advanced Data Binderにおけるアクセス制御不備の脆弱性",
+   "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047780.html",
+   "published": "2026-12-11T20:16:00+09:00",
+   "title_ja": "Hitachi製品のアクセス制御不備",
+   "summary": [
+    "Hitachi Advanced Database等の製品に脆弱性",
+    "アクセス制御の不備により不正アクセスの恐れ",
+    "製品のアップデートによる対策が必要"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "JVN iPedia",
+   "category": "脆弱性",
+   "title": "Hitachi Advanced Databaseにおける認証情報検証不備の脆弱性",
+   "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047779.html",
+   "published": "2026-12-11T20:16:00+09:00",
+   "title_ja": "Hitachi製品の認証情報検証不備",
+   "summary": [
+    "Hitachi Advanced Databaseに脆弱性",
+    "Keycloak認証機能利用時に影響が発生",
+    "認証情報の検証が不適切となる不備"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "JVN iPedia",
+   "category": "脆弱性",
+   "title": "Hitachi Advanced DatabaseおよびHitachi Advanced Data Binderにおける認証バイパスの脆弱性",
+   "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047778.html",
+   "published": "2026-12-11T20:16:00+09:00",
+   "title_ja": "Hitachi製品の認証バイパス脆弱性",
+   "summary": [
+    "Hitachi Advanced Database等の製品に脆弱性",
+    "認証プロセスを回避されるリスク",
+    "不正なログインを許す可能性がある"
    ],
    "summarized": true
   },
@@ -1627,6 +2159,76 @@
     "クリーク・アンド・リバー社が合弁設立。",
     "台湾ECVの日本法人と提携。",
     "2027年1月にクラウド事業を開始。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "JVN iPedia",
+   "category": "脆弱性",
+   "title": "JP1/Automatic Job Management System 3 - Managerにおける複数の脆弱性",
+   "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047777.html",
+   "published": "2026-12-11T20:01:00+09:00",
+   "title_ja": "JP1/AJS3 Managerの複数脆弱性",
+   "summary": [
+    "JP1/AJS3 Managerに複数の脆弱性を確認",
+    "システム運用への影響を避けるため対策必須",
+    "ベンダー公開の修正情報を確認すること"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "JVN iPedia",
+   "category": "脆弱性",
+   "title": "JP1製品における複数の脆弱性",
+   "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047776.html",
+   "published": "2026-12-11T20:01:00+09:00",
+   "title_ja": "JP1製品群における複数の脆弱性",
+   "summary": [
+    "JP1シリーズ製品に複数の脆弱性が存在",
+    "セキュリティリスク低減のためパッチ適用を",
+    "詳細な影響範囲は製品情報を参照"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "JVN iPedia",
+   "category": "脆弱性",
+   "title": "Hitachi Advanced Databaseにおけるサーバ上のファイルの不正な書込みの脆弱性",
+   "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047775.html",
+   "published": "2026-12-11T20:01:00+09:00",
+   "title_ja": "Hitachi製品の不正ファイル書き込み",
+   "summary": [
+    "Hitachi Advanced Databaseに脆弱性",
+    "サーバ上のファイルが不正に書き換えられる恐れ",
+    "攻撃者による任意のファイル操作リスク"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "JVN iPedia",
+   "category": "脆弱性",
+   "title": "Hitachi Advanced DatabaseおよびHitachi Advanced Data Binderにおける不適切なファイルアクセス権設定の脆弱性",
+   "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047774.html",
+   "published": "2026-12-11T20:01:00+09:00",
+   "title_ja": "Hitachi製品の不適切なファイル権限",
+   "summary": [
+    "Hitachi Advanced Database等の製品に脆弱性",
+    "ファイルアクセス権の設定が不適切",
+    "権限外のユーザーによる閲覧・改ざんリスク"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "JVN iPedia",
+   "category": "脆弱性",
+   "title": "Hitachi Advanced DatabaseおよびHitachi Advanced Data BinderにおけるOSコマンド・インジェクションの脆弱性",
+   "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047773.html",
+   "published": "2026-12-11T20:01:00+09:00",
+   "title_ja": "Hitachi製品のOSコマンド注入脆弱性",
+   "summary": [
+    "Hitachi Advanced Database等の製品に脆弱性",
+    "OSコマンド・インジェクションの危険性",
+    "任意のコマンド実行によるシステム侵害リスク"
    ],
    "summarized": true
   },
@@ -2345,6 +2947,20 @@
    "summarized": true
   },
   {
+   "source": "Zenn トレンド",
+   "category": "開発",
+   "title": "「とりあえずアップデート」で終わらせないために、脆弱性の影響判定エージェントの運用を始めてみる",
+   "url": "https://zenn.dev/mediba/articles/75b93e3cbd04a2",
+   "published": "2026-12-11T16:39:11+09:00",
+   "title_ja": "脆弱性影響判定エージェントの運用開始",
+   "summary": [
+    "脆弱性対応の工数削減を目指す。",
+    "複数リポジトリの依存関係を自動判定。",
+    "人手による確認作業からの脱却。"
+   ],
+   "summarized": true
+  },
+  {
    "source": "Security NEXT",
    "category": "セキュリティ",
    "title": "「FortiManager」「FortiAnalyzer」に複数脆弱性 - 悪用も確認",
@@ -2425,6 +3041,20 @@
     "15年ぶりのリニューアルオープン",
     "最新の店舗デザイン基準を導入",
     "千葉エリアの旗艦店として運用"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Zenn トレンド",
+   "category": "開発",
+   "title": "AI が書いたコードを人間はどこまで把握すべきか？ Lean 4 と PBT から考える「仕様と実装の分離」",
+   "url": "https://zenn.dev/lambda_funtaro/articles/lean4-spec-and-impl-separation",
+   "published": "2026-12-11T16:26:26+09:00",
+   "title_ja": "AI生成コードの把握と仕様・実装の分離",
+   "summary": [
+    "AI生成コードの検証手法を考察。",
+    "仕様（型）と実装の分離が重要。",
+    "機械検証を活用した信頼性の確保。"
    ],
    "summarized": true
   },
@@ -3927,6 +4557,20 @@
    "summarized": true
   },
   {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "『システム開発と「具体と抽象」』から学んだ、仕事に活かしたい考え方",
+   "url": "https://qiita.com/ibuki_hada/items/c71764914e30e9ffb86f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-11T09:31:50+09:00",
+   "title_ja": "システム開発における具体と抽象の活用",
+   "summary": [
+    "『システム開発と「具体と抽象」』の書評。",
+    "抽象化思考を業務へ活かす手法。",
+    "開発現場での問題解決能力向上。"
+   ],
+   "summarized": true
+  },
+  {
    "source": "東洋経済オンライン",
    "category": "経済",
    "title": "YouTubeで予習した人ほど…タイパ時代の｢車の買い方｣が9000人超の調査データで浮き彫りに | ライフ | 東洋経済オンライン",
@@ -4035,6 +4679,20 @@
     "IISの脆弱性CVE-2026-105519に対応。",
     "すでに悪用が確認されており早急な適用が必要。",
     "適用にはOSの再起動が必要な場合あり。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Zenn トレンド",
+   "category": "開発",
+   "title": "Claude Code でプロジェクトの業務知識をためて、探す時間を考える時間に変えている",
+   "url": "https://zenn.dev/wisevine/articles/637e3bc236fcb5",
+   "published": "2026-12-11T09:00:11+09:00",
+   "title_ja": "業務知識の蓄積による生産性向上",
+   "summary": [
+    "過去の決定事項を探す時間を削減。",
+    "業務知識を構造化して記録。",
+    "検索から思考へリソースを転換。"
    ],
    "summarized": true
   },
@@ -4405,6 +5063,20 @@
   {
    "source": "Qiita 人気記事",
    "category": "開発",
+   "title": "動画生成AIで妖怪を作ったら首は伸びず狸はアライグマに。狙った姿で出すプロンプトの書き方",
+   "url": "https://qiita.com/tobisako/items/58603e6489bff6c9ed74?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-11T07:11:45+09:00",
+   "title_ja": "動画生成AIのプロンプト制御手法",
+   "summary": [
+    "狙った姿で動画生成するコツ。",
+    "プロンプトの書き方と失敗例を解説。",
+    "ホラー動画制作プロジェクトの知見。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
    "title": "5,000本動画の進捗もSNS自動投稿もAI残量も。社内ダッシュボード「GridHub」が業務プラットフォームに育つまで",
    "url": "https://qiita.com/izumi_ryousuke/items/92fc4ba36ac5268bbe1b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
    "published": "2026-12-11T07:11:43+09:00",
@@ -4503,6 +5175,20 @@
   {
    "source": "Qiita 人気記事",
    "category": "開発",
+   "title": "Node.js（Express）でログインシステムを作ってみた ～bcrypt・セッション管理・3段階ロック・2段階認証～",
+   "url": "https://qiita.com/tattttt/items/6e1ba6f47579d62303f6?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-11T07:07:35+09:00",
+   "title_ja": "Node.jsでのログインシステム構築",
+   "summary": [
+    "ExpressとSQLiteで実装。",
+    "bcryptによるパスワードハッシュ化。",
+    "セッション管理と2段階認証の実装。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
    "title": "12時間の朗読を聴かせたのに、（ ´∀｀）は「あおい」が言えなかった話",
    "url": "https://qiita.com/taguchi_sapeet/items/472cc93e72eaf0b72f69?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
    "published": "2026-12-11T07:06:17+09:00",
@@ -4511,6 +5197,48 @@
     "104音を計算で作成し繋ぎ合わせる音声合成の試み。",
     "長時間の朗読データを用いても特定の単語が発音困難。",
     "音声生成の仕組みと学習の限界についての考察。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "『伝わるコードレビュー 開発チームの生産性を高める「上手な伝え方」の教科書』を読んで",
+   "url": "https://qiita.com/naito_neegi/items/cde26fb9e2e91bc939a3?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-11T07:06:15+09:00",
+   "title_ja": "伝わるコードレビューの技術",
+   "summary": [
+    "コードレビューの伝え方を学ぶ。",
+    "チームの生産性を高めるレビュー手法。",
+    "書籍を通じたコミュニケーションの改善。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "Excelの便利機能紹介",
+   "url": "https://qiita.com/r-ishida/items/93f3b4ce04b1b8340e8b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-11T07:05:37+09:00",
+   "title_ja": "業務効率化に役立つExcel便利機能",
+   "summary": [
+    "設計書作成等で使えるExcel機能。",
+    "あまり知られていない便利機能を紹介。",
+    "資料作成の効率化を支援。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "実用的なLinuxコマンド集",
+   "url": "https://qiita.com/hiroya0605/items/35164a0b9bbb9c7b0658?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-11T07:03:40+09:00",
+   "title_ja": "実用的なLinuxコマンド集",
+   "summary": [
+    "エンジニア向けの備忘録コマンド集。",
+    "duコマンドによる容量確認方法。",
+    "実務で使い勝手の良いコマンドを紹介。"
    ],
    "summarized": true
   },
@@ -5533,6 +6261,20 @@
     "Web版ChatGPTで読み込みエラーが多発",
     "GPTsやプロジェクト機能へのアクセスに影響",
     "OpenAIが修正プログラムを順次展開中"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "VS Code 1.150 マルチルート Agents：複数リポジトリを1セッションで扱う。ワークスペース・worktree・指示ファイルの注意点",
+   "url": "https://qiita.com/shahin0809/items/ca12683828ddf30ae4db?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-10T21:05:32+09:00",
+   "title_ja": "VS Code 1.150のマルチルートAgents",
+   "summary": [
+    "複数リポジトリを1セッションで操作可能。",
+    "ワークスペースやworktreeの活用。",
+    "指示ファイル運用時の注意点を解説。"
    ],
    "summarized": true
   },
@@ -8304,11 +9046,13 @@
    "title": "VS Code 1.150 速報まとめ：マルチルート Agents・スマホで続き・デバッグ文脈・Inbox 優先度を一気に整理",
    "url": "https://qiita.com/shahin0809/items/60129e68dfbc866648f2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
    "published": "2026-12-09T23:57:54+09:00",
-   "title_ja": "VS Code 1.150 速報まとめ：マルチルート Agents・スマホで続き・デバッグ文脈・Inbox 優先度を一気に整理",
+   "title_ja": "VS Code 1.150アップデート速報",
    "summary": [
-    "はじめに こんにちは！一人アドカレ９日目のロホマン シャヒンです！ この記事は、VS Code × GitHub Copilot × GitHub の DevO"
+    "マルチルートAgents等の新機能を解説。",
+    "スマホ連携やデバッグ文脈の整理。",
+    "Inbox優先度管理の最新動向。"
    ],
-   "summarized": false
+   "summarized": true
   },
   {
    "source": "The Hacker News",
@@ -17920,146 +18664,6 @@
     "Veeam製品等の脆弱性が悪用される事態",
     "パッチ適用済みの脆弱性が標的に",
     "管理サーバーへの不正書き込みリスク"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Zenn トレンド",
-   "category": "開発",
-   "title": "脆弱性検知ツール作ってみた",
-   "url": "https://zenn.dev/wwwave/articles/25eedc6bb7a468",
-   "published": "2026-12-05T18:14:00+09:00",
-   "title_ja": "SBOMを活用した脆弱性検知ツールの自作",
-   "summary": [
-    "SBOM情報を基に脆弱性を検知するGAS製ツールを開発。",
-    "1日1回自動で関連脆弱性をチェックし通知する仕組み。",
-    "情報収集と対応判断の負荷軽減を目的とした運用。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Car Watch",
-   "category": "車",
-   "title": "HRC、「グランツーリスモ7」公式世界大会「グランツーリスモ ワールドシリーズ」のオフィシャルパートナーに 2027年シーズンから参画",
-   "url": "https://car.watch.impress.co.jp/docs/news/2161800.html",
-   "published": "2026-12-05T18:00:00+09:00",
-   "title_ja": "HRCがグランツーリスモ世界大会のパートナーに参画",
-   "summary": [
-    "ホンダ・レーシングが公式パートナーに就任",
-    "2027年シーズンからの参画を表明",
-    "ゲームを通じたモータースポーツ支援"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Zenn トレンド",
-   "category": "開発",
-   "title": "PRレビューのダブルミートプロキシ問題",
-   "url": "https://zenn.dev/karamage/articles/9448158b5e898f",
-   "published": "2026-12-05T17:02:32+09:00",
-   "title_ja": "PRレビューにおけるAI介在のダブルミート問題",
-   "summary": [
-    "AI同士のやり取りによるレビューの遅延。",
-    "人間が介在する際の非効率な往復作業。",
-    "AI活用におけるワークフローの課題。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "The Hacker News",
-   "category": "セキュリティ",
-   "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-   "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-   "published": "2026-12-05T14:55:22+09:00",
-   "title_ja": "App Storeで半年間潜伏したスパイウェア",
-   "summary": [
-    "イタリア製スパイウェアが審査を通過",
-    "半年間検知されずにストアで公開",
-    "iPhoneユーザーを標的とした不正アプリ"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "The Hacker News",
-   "category": "セキュリティ",
-   "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-   "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-   "published": "2026-12-05T14:51:09+09:00",
-   "title_ja": "PingIDMとAzureの脆弱性にCISAが警告",
-   "summary": [
-    "悪用が確認された3つの深刻な脆弱性",
-    "CISAがKEVカタログに追加し対応を要請",
-    "連邦機関に対し期限内のパッチ適用を指示"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Car Watch",
-   "category": "車",
-   "title": "「グランツーリスモ7」クリエイター山内一典氏インタビュー、初代ジャケット撮影地「SUGO」収録の思い出を語る",
-   "url": "https://car.watch.impress.co.jp/docs/news/2162238.html",
-   "published": "2026-12-05T13:43:59+09:00",
-   "title_ja": "グランツーリスモ7山内一典氏インタビュー",
-   "summary": [
-    "ワールドファイナル東京大会にて実施",
-    "初代ジャケット撮影地SUGOの思い出",
-    "開発者による制作背景の振り返り"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Qiita 人気記事",
-   "category": "開発",
-   "title": "ClaudeCodeで3Dアニメを作ってみたら地球がたこ焼きになった。",
-   "url": "https://qiita.com/tomoki-miso/items/e20d6992ca6c783a6019?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-   "published": "2026-12-05T13:12:58+09:00",
-   "title_ja": "ClaudeCodeで3Dアニメーション作成",
-   "summary": [
-    "AIを活用した3Dモデリングの検証",
-    "PythonとBlenderによる自動生成",
-    "開発作業の片手間でアニメ制作を試行"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Car Watch",
-   "category": "車",
-   "title": "トミーテック、ミニカーを走らせながら展示できるディスプレイケース 2027年8月発売",
-   "url": "https://car.watch.impress.co.jp/docs/news/2162216.html",
-   "published": "2026-12-05T12:29:48+09:00",
-   "title_ja": "ミニカーを走行展示できるディスプレイケース発売",
-   "summary": [
-    "トミーテックが新製品を発表",
-    "2027年8月発売、価格は1万780円",
-    "12月10日より予約受付を開始"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Car Watch",
-   "category": "車",
-   "title": "BYD、最高速503.17km/hの電動スーパーカー「ヤンワン U9 エクストリーム」実車を日本初公開",
-   "url": "https://car.watch.impress.co.jp/docs/news/2162237.html",
-   "published": "2026-12-05T12:17:58+09:00",
-   "title_ja": "BYDの電動スーパーカー「ヤンワン U9」日本初公開",
-   "summary": [
-    "最高速503.17km/hの電動車両",
-    "グランツーリスモ大会会場で実車展示",
-    "BYDのハイエンドブランドモデル"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Zenn トレンド",
-   "category": "開発",
-   "title": "Functional Vertical Slice Architecture というフロントエンドアーキテクチャのすすめ",
-   "url": "https://zenn.dev/imaimai17468/articles/c786a7991bc272",
-   "published": "2026-12-05T11:59:20+09:00",
-   "title_ja": "フロントエンドの設計課題とアーキテクチャ",
-   "summary": [
-    "現代のWeb開発における設計上の課題を整理",
-    "機能変更時の影響範囲や依存関係の複雑化",
-    "ビジネスロジックと副作用の分離が困難"
    ],
    "summarized": true
   },
