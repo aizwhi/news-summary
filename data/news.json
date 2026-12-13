@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T09:13:54+09:00",
- "count": 1372,
+ "generated_at": "2026-12-13T17:47:27+09:00",
+ "count": 1382,
  "sources": [
   {
    "name": "Publickey",
@@ -132,6 +132,244 @@
   }
  ],
  "items": [
+  {
+   "source": "東洋経済オンライン",
+   "category": "経済",
+   "title": "発表！ヤバい会社大賞2026､銅メダルはタイムズカー､銀メダルはあのメガバンク､圧巻の金メダルは…？ | ビジネス | 東洋経済オンライン",
+   "url": "https://toyokeizai.net/articles/-/967211?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "published": "2026-12-13T16:00:00+09:00",
+   "title_ja": "ヤバい会社大賞2026の発表",
+   "summary": [
+    "情報漏洩や不祥事企業をまとめた特集。",
+    "サイバー攻撃時代の企業セキュリティを問う。",
+    "東洋経済オンラインによる調査記事。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "セキュリティ",
+   "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+   "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+   "published": "2026-12-13T15:14:43+09:00",
+   "title_ja": "チベット組織を狙うフィッシング攻撃",
+   "summary": [
+    "洪水被害を装ったスピアフィッシング。",
+    "StormBambooによるSliver配布活動。",
+    "200以上の組織が標的となったサイバー攻撃。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Investing.com 株式市場",
+   "category": "株式",
+   "title": "インドの株式市場、8,140億ドルの反発が2027年に重大な試練に直面",
+   "url": "https://jp.investing.com/news/stock-market-news/article-1788398",
+   "published": "2026-12-13T13:32:18+09:00",
+   "title_ja": "インド株式市場が2027年に試練へ",
+   "summary": [
+    "インド市場の反発が転換点を迎える",
+    "8140億ドル規模の市場動向に注目",
+    "2027年に重大な試練が到来"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "東洋経済オンライン",
+   "category": "経済",
+   "title": "110番に電話をかけて｢少林寺じゃー！｣と叫ぶだけ…大人には意味不明な《迷惑動画》が中学生を駆り立てるワケ | ライフ | 東洋経済オンライン",
+   "url": "https://toyokeizai.net/articles/-/966799?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "published": "2026-12-13T12:00:00+09:00",
+   "title_ja": "迷惑動画を拡散する中学生の心理",
+   "summary": [
+    "SNSの再生数を狙った迷惑行為の流行。",
+    "模倣と拡散による過激化のメカニズム。",
+    "大人には理解しがたい若年層の行動心理。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Investing.com 株式市場",
+   "category": "株式",
+   "title": "AIガバナンスが直面する5つの緊急課題",
+   "url": "https://jp.investing.com/news/stock-market-news/article-1788392",
+   "published": "2026-12-13T11:34:46+09:00",
+   "title_ja": "AIガバナンスの5つの緊急課題",
+   "summary": [
+    "AI導入におけるガバナンスの重要性",
+    "現在直面している5つの課題を整理",
+    "組織的なAI管理体制の構築に向け"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "東洋経済オンライン",
+   "category": "経済",
+   "title": "セールスフォースの四半期売上高が1.8兆円に拡大 スラックは協業ツールから｢エージェントのインフラ｣へ | 政治・経済・投資 | 東洋経済オンライン",
+   "url": "https://toyokeizai.net/articles/-/966923?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "published": "2026-12-13T11:30:00+09:00",
+   "title_ja": "セールスフォース決算とSlackの進化",
+   "summary": [
+    "四半期売上高が1.8兆円に拡大。",
+    "Slackをエージェントのインフラへ転換。",
+    "AI活用によるプラットフォーム戦略。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ケータイ Watch",
+   "category": "ガジェット",
+   "title": "HUAWEI、修理作業費や往復宅配料をキャンペーンで無料に",
+   "url": "https://k-tai.watch.impress.co.jp/docs/news/2164179.html",
+   "published": "2026-12-13T11:00:00+09:00",
+   "title_ja": "HUAWEI、修理費無料キャンペーン",
+   "summary": [
+    "サポート強化月間として修理費を無料化。",
+    "クリーニングサービスも対象。",
+    "2026年1月10日までの期間限定。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ダイヤモンド・オンライン",
+   "category": "経済",
+   "title": "「誰のおかげで食べていけると思っているの」小島慶子が夫に言い放って気づいた、自分の残念な本性〈2026年8位〉 - DOL人気記事ランキング",
+   "url": "https://diamond.jp/articles/-/405390",
+   "published": "2026-12-13T11:00:00+09:00",
+   "title_ja": "夫婦の価値観と稼ぐことの葛藤",
+   "summary": [
+    "専業主夫の夫に対する本音と葛藤。",
+    "稼ぐ人が偉いという価値観との向き合い方。",
+    "小島慶子による夫婦関係のエッセイ。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ザイ・オンライン",
+   "category": "株式",
+   "title": "「JALカード」が、最大5万マイルや京都のスイートルーム宿泊券が当たるキャンペーンを開催！ 合計5万円を利用すると抽選に参加できる「冬フェス」を紹介！ - クレジットカードおすすめ最新ニュース[2026年]",
+   "url": "https://diamond.jp/zai/articles/-/1076723",
+   "published": "2026-12-13T11:00:00+09:00",
+   "title_ja": "JALカードの冬フェスキャンペーン",
+   "summary": [
+    "最大5万マイル等が当たる抽選を実施",
+    "合計5万円以上の利用が参加条件",
+    "宿泊券など豪華景品が当たる機会"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ダイヤモンド・オンライン",
+   "category": "経済",
+   "title": "【スターバックス】紙袋みたいなデザインが可愛すぎる！2026年に買って大正解だった「おしゃれバッグ」5選 - これ、買ってよかった！",
+   "url": "https://diamond.jp/articles/-/405205",
+   "published": "2026-12-13T10:31:00+09:00",
+   "title_ja": "スターバックスのおしゃれバッグ5選",
+   "summary": [
+    "2026年購入のスタババッグを紹介。",
+    "紙袋風デザインなど人気の5選。",
+    "実用性とデザイン性を兼ねた製品。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ケータイ Watch",
+   "category": "ガジェット",
+   "title": "ソフトバンク、イギリスなどで国際ローミングサービスを拡充",
+   "url": "https://k-tai.watch.impress.co.jp/docs/news/2163641.html",
+   "published": "2026-12-13T10:00:00+09:00",
+   "title_ja": "ソフトバンク、国際ローミングを拡充",
+   "summary": [
+    "国際ローミング対象国・地域を追加。",
+    "イギリスやインドなど9カ国が対象。",
+    "海外利用の利便性を向上。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "東洋経済オンライン",
+   "category": "経済",
+   "title": "豊臣秀長が52歳で死ななければ｢朝鮮出兵｣｢秀次事件｣はどうなっていたか？《豊臣家の良心の死》が変えた日本の未来 | キャリア・教育 | 東洋経済オンライン",
+   "url": "https://toyokeizai.net/articles/-/966949?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "published": "2026-12-13T10:00:00+09:00",
+   "title_ja": "豊臣秀長が存命だった場合の歴史考察",
+   "summary": [
+    "豊臣秀長の死が歴史に与えた影響を解説。",
+    "朝鮮出兵や秀次事件の可能性を考察。",
+    "歴史のifを紐解くキャリア・教育記事。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ダイヤモンド・オンライン",
+   "category": "経済",
+   "title": "「老後はひとりで気楽に暮らしたい」と思っている人に知ってほしいこと［見逃し配信・12月第2週］ - 書籍編集局から",
+   "url": "https://diamond.jp/articles/-/405643",
+   "published": "2026-12-13T10:00:00+09:00",
+   "title_ja": "書籍オンライン人気記事BEST5",
+   "summary": [
+    "書籍オンラインの週間人気記事を紹介",
+    "読者の反響が大きかった記事を抽出",
+    "先週の注目トピックを振り返る"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ダイヤモンド・オンライン",
+   "category": "経済",
+   "title": "「毎日のように着てる」「全色揃えました」GUの“ふんわりカーディガン”羽織るだけでポカポカなんです！「一目惚れしました」《購入レビュー》 - 明日なに着てく？",
+   "url": "https://diamond.jp/articles/-/405158",
+   "published": "2026-12-13T10:00:00+09:00",
+   "title_ja": "GUのニットガウンの製品レビュー",
+   "summary": [
+    "スーパーオーバーサイズニットガウンを紹介",
+    "ゆったりとしたシルエットで体型をカバー",
+    "ふんわりとした肌ざわりが特徴"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Investing.com 株式市場",
+   "category": "株式",
+   "title": "SKハイニックス・レバレッジETFの崩壊、アジア全域で規制強化を促す",
+   "url": "https://jp.investing.com/news/stock-market-news/article-1788387",
+   "published": "2026-12-13T09:56:57+09:00",
+   "title_ja": "SKハイニックスETF崩壊と規制強化",
+   "summary": [
+    "レバレッジETFの崩壊が市場に影響",
+    "アジア全域で金融規制の強化を誘発",
+    "投資商品への監視体制が見直しへ"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ダイヤモンド・オンライン",
+   "category": "経済",
+   "title": "カードが25枚も入った！しまむらの「手ぶらで持てるミニ財布」お会計がスムーズになって天才…！《購入レビュー》 - これ、買ってよかった！",
+   "url": "https://diamond.jp/articles/-/404844",
+   "published": "2026-12-13T09:31:00+09:00",
+   "title_ja": "しまむらのミニ財布の製品レビュー",
+   "summary": [
+    "リボン付きフラグメントケースを紹介",
+    "カード25枚収納可能な高い収納力",
+    "デザイン性と使い勝手を両立"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "DuckDBで「神奈川の真ん中」問題に終止符を打つ",
+   "url": "https://qiita.com/nkmr_RL/items/3dc45261e0ee640ec2ff?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-13T09:30:05+09:00",
+   "title_ja": "DuckDBで神奈川の真ん中を特定",
+   "summary": [
+    "DuckDBを用いた地理空間データの分析。",
+    "神奈川県の中心市区町村を特定する試み。",
+    "MIERUNE Advent Calendar記事。"
+   ],
+   "summarized": true
+  },
   {
    "source": "ケータイ Watch",
    "category": "ガジェット",
@@ -511,6 +749,48 @@
    "summarized": true
   },
   {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "蘭に名前を聞かれたときにとっさに名乗れるように練習するゲームを作った",
+   "url": "https://qiita.com/mega_yadoran/items/894f5906185750677e98?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-13T07:11:44+09:00",
+   "title_ja": "とっさに偽名を名乗る練習ゲーム",
+   "summary": [
+    "突然の問いかけに偽名を答える練習。",
+    "クソアプリAdvent Calendar 2026記事。",
+    "コナン風の状況を想定したジョークアプリ。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "行政事務標準文字のテストケース",
+   "url": "https://qiita.com/local_devya/items/d1289d0f791277b9c364?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-13T07:09:26+09:00",
+   "title_ja": "行政事務標準文字のテストケース",
+   "summary": [
+    "公共システム開発におけるテスト観点。",
+    "行政事務標準文字の検証パターンを提示。",
+    "テスト内容を保証するものではない点に注意。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "古いノートPCに、Proxmox VEを入れて学習用サーバにしてみた",
+   "url": "https://qiita.com/k2-uchiyama/items/419b8a42a4c2c81816e0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-13T07:04:32+09:00",
+   "title_ja": "古いPCをProxmoxで学習サーバ化",
+   "summary": [
+    "余ったPCを活用した検証環境の構築。",
+    "Proxmox VEによる仮想化基盤の作成。",
+    "クラウドコストを抑えた学習環境の整備。"
+   ],
+   "summarized": true
+  },
+  {
    "source": "東洋経済オンライン",
    "category": "経済",
    "title": "6年間学年1位だったが､東大理三に6.6点届かず…｢生きていくのが怖くなるほど絶望した｣彼女が1浪してつかんだ合格 | ライフ | 東洋経済オンライン",
@@ -693,6 +973,20 @@
    "summarized": true
   },
   {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "場当たり的な対策では生成AIは止められない ― いくら禁止文字を足しても生成AIが別ルートで脆弱性を見つける話",
+   "url": "https://qiita.com/tamura__246/items/1ef3bb6257805a6de324?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-13T03:23:12+09:00",
+   "title_ja": "生成AIの脆弱性突破と対策の限界",
+   "summary": [
+    "生成AIによる脆弱性攻撃の検証記録。",
+    "場当たり的な禁止文字対策の無効性を指摘。",
+    "Webアプリのセキュリティ対策の難しさ。"
+   ],
+   "summarized": true
+  },
+  {
    "source": "Investing.com 株式市場",
    "category": "株式",
    "title": "サイバーマンデーセール延長：InvestingProが55%オフで市場の最良銘柄を発掘",
@@ -717,6 +1011,20 @@
     "ゲーム開発元がデータ侵害の発生を警告。",
     "プレイヤーのゲーム内キャラと現実の身元が紐付け。",
     "攻撃者による個人情報流出のリスクが発生。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "SF 小説を読むとき Muse に宇宙船の 3D モデルを作ってもらったら読書体験が最高になりました (個人の感想)",
+   "url": "https://qiita.com/Ryo-Nakano/items/40ca338659ae49be344f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-13T02:07:04+09:00",
+   "title_ja": "AIでSF小説の宇宙船を3Dモデル化",
+   "summary": [
+    "SF小説の読書体験を向上させる試み。",
+    "Museを用いて宇宙船を3Dモデル化。",
+    "読書体験を深めるAI活用の事例。"
    ],
    "summarized": true
   },
@@ -751,6 +1059,20 @@
   {
    "source": "Qiita 人気記事",
    "category": "開発",
+   "title": "プロンプトを毎回書くのをやめて、AIの仕事を「設計」してみた",
+   "url": "https://qiita.com/himorish/items/36dd54a38e006baea2fc?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-13T00:00:45+09:00",
+   "title_ja": "プロンプトを設計するAI活用術",
+   "summary": [
+    "都度のプロンプト入力を廃止する手法。",
+    "AIの業務フローを設計するアプローチ。",
+    "Cisco Systems Japan Advent Calendar記事。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
    "title": "Actions ログの Secret scanning が GA！マスキングとの違いと、アラートが出たときの初動",
    "url": "https://qiita.com/shahin0809/items/8a37b7d038e5a888cca7?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
    "published": "2026-12-12T23:28:33+09:00",
@@ -759,6 +1081,20 @@
     "GitHub ActionsログのSecret scanningが正式リリース。",
     "マスキング機能との違いや検知時の初動対応を解説。",
     "DevOps環境におけるセキュリティ強化の最新情報。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Zenn トレンド",
+   "category": "開発",
+   "title": "[CTI] 脅威インテリジェンスの教科書を読んだ",
+   "url": "https://zenn.dev/anri99103/articles/736d6a116beb52",
+   "published": "2026-12-12T23:11:11+09:00",
+   "title_ja": "脅威インテリジェンスの教科書を読んだ",
+   "summary": [
+    "脅威インテリジェンスの概念やモデルを網羅。",
+    "フレームワークを詳細に解説した専門書。",
+    "実務と紐付けながら学習するのに最適。"
    ],
    "summarized": true
   },
@@ -931,6 +1267,20 @@
    "summarized": true
   },
   {
+   "source": "Zenn トレンド",
+   "category": "開発",
+   "title": "劣モジュラ最適化の紹介！",
+   "url": "https://zenn.dev/jiro3141/articles/ecbaf9e25efb51",
+   "published": "2026-12-12T18:58:56+09:00",
+   "title_ja": "劣モジュラ最適化の基礎知識",
+   "summary": [
+    "満足度が逓減する性質を扱う最適化手法。",
+    "組合せ最適化において重要な概念。",
+    "関数の定義と最適化の仕組みを解説。"
+   ],
+   "summarized": true
+  },
+  {
    "source": "The Hacker News",
    "category": "セキュリティ",
    "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
@@ -1053,6 +1403,20 @@
     "英国・スイス市場との比較分析",
     "ユーロ圏株のパフォーマンスに注目",
     "市場優位性を取り戻せるかが焦点"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "AIバックエンドネットワークの世界(MRC*SRv6)をCMLで試してみる",
+   "url": "https://qiita.com/smorisug/items/e8138404cad40eb71276?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-12T12:56:20+09:00",
+   "title_ja": "AIバックエンドネットワークの検証",
+   "summary": [
+    "MRCおよびSRv6技術の検証。",
+    "CMLを用いたネットワーク構成の試行。",
+    "AI基盤を支えるネットワーク技術の解説。"
    ],
    "summarized": true
   },
@@ -2747,6 +3111,20 @@
     "サウスウエスト航空の株価が急騰",
     "市場の反応による株価の上昇",
     "今後の動向が注目される"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Zenn トレンド",
+   "category": "開発",
+   "title": "なぜ私はRustを止めてScala(Native)を選んだのか",
+   "url": "https://zenn.dev/sunfaded/articles/why-i-stopped-rust-for-scala-native",
+   "published": "2026-12-11T21:45:19+09:00",
+   "title_ja": "RustからScala Nativeへ移行した理由",
+   "summary": [
+    "Rustの代替としてScala Nativeを選択。",
+    "AIエージェントを活用する開発スタイルに最適。",
+    "小規模チームや個人開発者向けの視点。"
    ],
    "summarized": true
   },
@@ -18846,244 +19224,6 @@
     "AWS Contextの一般提供に伴う機能検証レポート。",
     "Glueの用語集やドキュメントからオントロジーを生成可能。",
     "エージェントがデータ間のつながりを理解するための基盤。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Qiita 人気記事",
-   "category": "開発",
-   "title": "非エンジニアがDifyでAIチャットボットを作ってみた話",
-   "url": "https://qiita.com/sayaka46/items/e2759047f02b24a3d65a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-   "published": "2026-12-06T17:36:12+09:00",
-   "title_ja": "非エンジニアによるDifyでのボット作成",
-   "summary": [
-    "ノーコードツールDifyでチャットボット作成。",
-    "人事部門での採用問い合わせ対応を自動化。",
-    "非エンジニアでも可能なAI活用事例。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Qiita 人気記事",
-   "category": "開発",
-   "title": "ブラウザのデータ保存、どれが安全なのか？ IndexedDB など7 種の保存先を「XSS耐性・容量・暗号化・リスク」で比較してみた（ LocalStorage・IndexedDB・Cookie・chrome.storage・OPFS など）",
-   "url": "https://qiita.com/songchong/items/b535cffe00b67e9cf65f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-   "published": "2026-12-06T17:10:12+09:00",
-   "title_ja": "ブラウザデータ保存先7種のセキュリティ比較",
-   "summary": [
-    "LocalStorageやIndexedDB等の保存先を比較。",
-    "XSS耐性・容量・暗号化・リスクの観点で検証。",
-    "Webアプリ開発時の適切な保存先選定ガイド。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Qiita 人気記事",
-   "category": "開発",
-   "title": "委託先 1 社への侵入が「1.8 億件の漏えい」に見える仕組み — KARTE の影響を 81 件の発表から調べた",
-   "url": "https://qiita.com/songchong/items/266ec70bc8f698aeaab9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-   "published": "2026-12-06T17:10:07+09:00",
-   "title_ja": "委託先侵入による大規模漏洩の仕組み",
-   "summary": [
-    "KARTEへの不正アクセスに伴う影響範囲の公表事例。",
-    "本体と利用企業でカウントが重複し、被害数が大きく見える。",
-    "サプライチェーンにおける情報漏洩の構造を解説。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Qiita 人気記事",
-   "category": "開発",
-   "title": "Microsoft Copilot が作るHTMLに、ちょっとした工夫を加えてみることにハマっている件",
-   "url": "https://qiita.com/yuyanz/items/8072ab2500b0eef8d3d9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-   "published": "2026-12-06T16:42:46+09:00",
-   "title_ja": "Microsoft CopilotによるHTML生成の活用",
-   "summary": [
-    "Copilotで調査結果をHTML化し可読性を向上させる手法。",
-    "単なる出力だけでなく、機能を追加する工夫を実践。",
-    "情報整理の効率化に役立つ開発者向けTips。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ITmedia AI+",
-   "category": "AI",
-   "title": "英MI6長官、AIの「再帰的自己改善」が目前に迫っていると警告 開発企業に3つの要請",
-   "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003754/",
-   "published": "2026-12-06T15:38:32+09:00",
-   "title_ja": "英MI6長官、AIの「再帰的自己改善」リスクに警告",
-   "summary": [
-    "AIの再帰的自己改善が目前に迫り、サイバー混乱の恐れがあると警告。",
-    "開発企業に対し、第三者評価や防御側への優先提供などを要請。",
-    "AI開発における人間の監督維持と安全性の確保が急務。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Car Watch",
-   "category": "車",
-   "title": "日産、エスピノーサCEOが擬装した新モデル初披露 「ニスモフェスティバル2026」に登場",
-   "url": "https://car.watch.impress.co.jp/docs/news/2162274.html",
-   "published": "2026-12-06T15:32:57+09:00",
-   "title_ja": "日産、新型モデルを初披露",
-   "summary": [
-    "ニスモフェスティバル2026で新車を公開。",
-    "エスピノーサCEOが登壇し車両を披露。",
-    "擬装状態でファンイベントに登場。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Qiita 人気記事",
-   "category": "開発",
-   "title": "e2eのexplore機能を使い、工夫してみた〜AIエージェント時代のE2E自動テストフレームワーク〜",
-   "url": "https://qiita.com/55ymzn/items/be957cc224cb50df84a4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-   "published": "2026-12-06T15:06:20+09:00",
-   "title_ja": "AIエージェント時代のE2Eテストフレームワーク",
-   "summary": [
-    "E2Eテストにおけるexplore機能の活用事例。",
-    "AIエージェントを活用した自動テストの効率化。",
-    "最新フレームワークによるテスト自動化の進化。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Qiita 人気記事",
-   "category": "開発",
-   "title": "それと貴様はひとつC#/.NET に対して大きな誤解をしている",
-   "url": "https://qiita.com/ymd65536/items/fe6633f3eb9912b5fdb0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-   "published": "2026-12-06T14:13:00+09:00",
-   "title_ja": "C#/.NETのFile-based apps活用",
-   "summary": [
-    "プロジェクトファイルなしでC#を実行可能。",
-    "標準入力からソースコードを直接渡せる。",
-    "NuGetやASP.NET Coreの利用も容易。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Zenn トレンド",
-   "category": "開発",
-   "title": "発表当日の朝30分で丸ごと作り直せる ― AIネイティブなスライド・動画資料づくり",
-   "url": "https://zenn.dev/nttdata_tech/articles/0e5de22811c1a3",
-   "published": "2026-12-06T12:00:06+09:00",
-   "title_ja": "AIを活用した30分での資料・動画作成術",
-   "summary": [
-    "イベント当日の急な言語変更要求にAIを活用して対応。",
-    "Claude Codeを使い、30分でタイ語版の動画を完成させた。",
-    "AIネイティブな資料作成による迅速な現場対応事例。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ケータイ Watch",
-   "category": "ガジェット",
-   "title": "「d払い」でUSJの貸切ナイトに500組1000人を招待、1000円以上の決済で抽選",
-   "url": "https://k-tai.watch.impress.co.jp/docs/news/2161963.html",
-   "published": "2026-12-06T12:00:00+09:00",
-   "title_ja": "d払いでUSJ貸切イベント招待",
-   "summary": [
-    "d払いでUSJ貸切イベント招待キャンペーン開始。",
-    "1000円以上の決済で抽選対象。",
-    "実施期間は2026年12月1日から2027年1月4日。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Qiita 人気記事",
-   "category": "開発",
-   "title": "手動診断でしか見つからない脆弱性の話",
-   "url": "https://qiita.com/OedoSheeran/items/a1de3ee9ed1821d26ca3?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-   "published": "2026-12-06T11:27:19+09:00",
-   "title_ja": "手動診断でしか見つからない脆弱性の重要性",
-   "summary": [
-    "自動スキャンと手動診断の役割分担について解説。",
-    "ツールでは検知困難な論理的脆弱性の発見が手動の強み。",
-    "セキュリティ診断における専門家の価値。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Zenn トレンド",
-   "category": "開発",
-   "title": "履歴学習を実現するニューラルかな漢字変換モデル「nagamochi-v1」",
-   "url": "https://zenn.dev/azookey/articles/1f566c7167b6e4",
-   "published": "2026-12-06T11:01:28+09:00",
-   "title_ja": "ニューラルかな漢字変換モデル「nagamochi-v1」公開",
-   "summary": [
-    "azooKey向けに新モデル「nagamochi-v1」を構築。",
-    "従来のzenzシリーズとは異なるアーキテクチャを採用。",
-    "履歴学習の精度を大幅に改善し、変換効率を向上。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Car Watch",
-   "category": "車",
-   "title": "日産、フォーミュラE「GEN4」新マシンとカラーリングを初公開 最高出力800HP＆常時4WD化でチャンピオン獲得を目指す",
-   "url": "https://car.watch.impress.co.jp/docs/news/2162231.html",
-   "published": "2026-12-06T11:00:00+09:00",
-   "title_ja": "日産フォーミュラE新マシンGEN4公開",
-   "summary": [
-    "第4世代マシンGEN4を日本初公開。",
-    "最高出力800HPと常時4WDを採用。",
-    "チャンピオン獲得を目指す新仕様。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Car Watch",
-   "category": "車",
-   "title": "スバル、太田市の群馬製作所本工場で「レヴォーグ レイバック X-BREAKプロトタイプ」初公開",
-   "url": "https://car.watch.impress.co.jp/docs/news/2162287.html",
-   "published": "2026-12-06T10:51:26+09:00",
-   "title_ja": "スバル、レヴォーグ新モデル公開",
-   "summary": [
-    "群馬製作所にてファンミーティングを開催。",
-    "10年ぶりの大規模イベントを実施。",
-    "X-BREAKプロトタイプを初公開。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Qiita 人気記事",
-   "category": "開発",
-   "title": "【DuckDB】推しが全国区になったので、私のユースケースを元に布教したい",
-   "url": "https://qiita.com/ryu-ki/items/97f03634e128345a23c2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-   "published": "2026-12-06T10:16:41+09:00",
-   "title_ja": "AWS分析基盤の要となるDuckDBの活用",
-   "summary": [
-    "re:Invent 2026でAWS分析サービスの中心に採用。",
-    "Athena、EMR、Redshiftでの利用が可能に。",
-    "高速な分析エンジンとしてのDuckDBの布教。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Car Watch",
-   "category": "車",
-   "title": "最新高圧洗浄機を試せる「ケルヒャー超体感まつり、ドロンコカー救出大作戦」初開催 家族みんなで性能を味わってみた",
-   "url": "https://car.watch.impress.co.jp/docs/news/2162272.html",
-   "published": "2026-12-06T10:15:00+09:00",
-   "title_ja": "ケルヒャー高圧洗浄機の体験イベント開催",
-   "summary": [
-    "カインズ一部店舗で体験イベントを実施。",
-    "高圧洗浄機シリーズの性能を実演。",
-    "ドロンコカー救出をテーマにした企画。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ケータイ Watch",
-   "category": "ガジェット",
-   "title": "TikTokの「ペアレンタルコントロール」が刷新、教師向けガイドの公開も",
-   "url": "https://k-tai.watch.impress.co.jp/docs/news/2161654.html",
-   "published": "2026-12-06T10:00:00+09:00",
-   "title_ja": "TikTokのペアレンタルコントロール刷新",
-   "summary": [
-    "保護者向け機能のデザインを改善",
-    "関心項目へのアクセスを簡略化",
-    "教師向けガイドの公開も実施"
    ],
    "summarized": true
   },
