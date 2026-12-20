@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T08:13:56+09:00",
- "count": 2054,
+ "generated_at": "2026-12-20T23:38:04+09:00",
+ "count": 2078,
  "sources": [
   {
    "name": "Publickey",
@@ -133,6 +133,622 @@
  ],
  "items": [
   {
+   "source": "Publickey",
+   "category": "国内IT",
+   "title": "IPA、年末年始の長期休暇期間におけるセキュリティ対策について「対応方針や手順をあらかじめ定めるよう準備を」、企業の経営者らに警鐘",
+   "url": "https://www.publickey1.jp/blog/26/ipa_2.html",
+   "published": "2026-12-21T00:29:42+09:00",
+   "title_ja": "IPA、年末年始のセキュリティ対策を喚起",
+   "summary": [
+    "年末年始の長期休暇に向けた対策を公表",
+    "企業経営者へ万全な準備と体制整備を要請",
+    "インシデント発生時の対応方針策定を推奨"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Investing.com 株式市場",
+   "category": "株式",
+   "title": "中国製AIハッキングツールが猛威、世界の金融システムに新たな脅威",
+   "url": "https://jp.investing.com/news/stock-market-news/article-1795101",
+   "published": "2026-12-20T23:08:58+09:00",
+   "title_ja": "中国製AIハッキングツールの脅威",
+   "summary": [
+    "AIを活用した攻撃ツールの台頭。",
+    "世界の金融システムへのリスク。",
+    "セキュリティ対策の重要性が増大。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Investing.com 株式市場",
+   "category": "株式",
+   "title": "ウォール街の2027年見通しは強気すぎるのか？",
+   "url": "https://jp.investing.com/news/stock-market-news/article-1795123",
+   "published": "2026-12-20T23:01:42+09:00",
+   "title_ja": "2027年のウォール街見通し",
+   "summary": [
+    "市場の強気予測に対する懸念。",
+    "経済見通しの妥当性を検証。",
+    "投資戦略の再考が必要な局面。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Investing.com 株式市場",
+   "category": "株式",
+   "title": "【今週のAI株】アンソロピックとマイクロソフトに「買い」、アップルにも強気評価",
+   "url": "https://jp.investing.com/news/stock-market-news/article-1795090",
+   "published": "2026-12-20T23:01:16+09:00",
+   "title_ja": "AI関連株の評価と動向",
+   "summary": [
+    "アンソロピックとMSに買い評価。",
+    "アップル株も強気の判断。",
+    "AI銘柄への注目度が継続。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ダイヤモンド・オンライン",
+   "category": "経済",
+   "title": "「ネットは恐ろしい」真空ジェシカ・ガク、無名時代に匿名掲示板に書き込まれた内容に驚愕 - ニュースな本",
+   "url": "https://diamond.jp/articles/-/405689",
+   "published": "2026-12-20T17:00:00+09:00",
+   "title_ja": "真空ジェシカ・ガクが語るネットの反応",
+   "summary": [
+    "無名時代の匿名掲示板での書き込み。",
+    "誹謗中傷の中にあった意外な言葉。",
+    "芸人としての期待と不安の回想。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Investing.com 株式市場",
+   "category": "株式",
+   "title": "株価6倍に急伸の「セキュリティ企業」見抜いたAI投資ツール、今なら55%オフ",
+   "url": "https://jp.investing.com/news/stock-market-news/article-1793903",
+   "published": "2026-12-20T16:15:15+09:00",
+   "title_ja": "AI投資ツールによる銘柄選定",
+   "summary": [
+    "セキュリティ企業の急伸を予測。",
+    "AIを活用した投資判断の有効性。",
+    "ツール利用料の割引キャンペーン。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "東洋経済オンライン",
+   "category": "経済",
+   "title": "ルビオ国務長官のアテネ演説が映す｢トランプ後｣の保守主義､宗教色を薄めた米国の新たな潮流の行方 | 政治・経済・投資 | 東洋経済オンライン",
+   "url": "https://toyokeizai.net/articles/-/967756?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "published": "2026-12-20T16:00:00+09:00",
+   "title_ja": "ルビオ国務長官演説と米保守主義の行方",
+   "summary": [
+    "ルビオ国務長官のアテネ演説を分析。",
+    "宗教色を薄めた新たな保守主義の潮流。",
+    "トランプ後の米国政治の行方を考察。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "AWS ブログ",
+   "category": "クラウド",
+   "title": "Amazon OpenSearch Service 最適化エンジンの内部構造",
+   "url": "https://aws.amazon.com/jp/blogs/news/inside-the-amazon-opensearch-service-optimized-engine/",
+   "published": "2026-12-20T15:18:11+09:00",
+   "title_ja": "Amazon OpenSearchの最適化エンジン構造",
+   "summary": [
+    "ParquetとLuceneを併用し分析と検索を両立。",
+    "インデックス作成からクエリ実行までを解説。",
+    "S3 Tablesへのデータ連携フローも網羅。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "みんなでおしゃべりクソ野郎になろう 〜 Speaking能力アゲアゲ会のご紹介",
+   "url": "https://qiita.com/rmrf/items/20c6cb5f457bd52b9a46?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-20T14:53:45+09:00",
+   "title_ja": "エンジニアのSpeaking能力向上会",
+   "summary": [
+    "コーディングAI導入後の生産性向上を報告",
+    "社内でのアウトプット促進の取り組み",
+    "エンジニアの対話能力強化を目指す活動"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "AWS ブログ",
+   "category": "クラウド",
+   "title": "カスタムエージェントスキルで Amazon EMR と Amazon MWAA のデバッグ時間を短縮する",
+   "url": "https://aws.amazon.com/jp/blogs/news/reduce-amazon-emr-and-amazon-mwaa-debugging-time-with-custom-agent-skills/",
+   "published": "2026-12-20T14:07:23+09:00",
+   "title_ja": "カスタムスキルでEMR等のデバッグを短縮",
+   "summary": [
+    "AWS Ops Agentのカスタムスキルを活用。",
+    "障害パターンを決定木として記述し分析。",
+    "根本原因分析の時間を約25%短縮した事例。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "Reactで作ったシンプルな学習記録アプリをTypeScript, TailwindCSSを入れて改修した",
+   "url": "https://qiita.com/taki-umi/items/b1ae1dbb16afa9f3a093?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-20T13:43:38+09:00",
+   "title_ja": "学習記録アプリをTypeScript等で改修",
+   "summary": [
+    "個人開発した学習記録アプリを改修。",
+    "TypeScriptとTailwindCSSを導入。",
+    "既存機能の整理と新機能の追加を実施。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "AWS ブログ",
+   "category": "クラウド",
+   "title": "【開催報告】Girls Meet STEM in AWS で実践女子学園中学校の皆さんをお迎えしました",
+   "url": "https://aws.amazon.com/jp/blogs/news/girls-meet-stem-jissen-jhs-2026/",
+   "published": "2026-12-20T13:00:41+09:00",
+   "title_ja": "AWSが実践女子学園の中学生を招待",
+   "summary": [
+    "AWSがGirls Meet STEMを開催。",
+    "実践女子学園中学校の生徒をオフィスに招待。",
+    "ソリューションアーキテクトが交流。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "東洋経済オンライン",
+   "category": "経済",
+   "title": "AIはブランディングにも使える! 業務効率アップだけじゃない？ 中小企業がAIを使う知られざる理由 | ライフ | 東洋経済オンライン",
+   "url": "https://toyokeizai.net/articles/-/967427?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "published": "2026-12-20T12:00:00+09:00",
+   "title_ja": "中小企業におけるAIブランディング戦略",
+   "summary": [
+    "AIは業務効率化以上の価値を提供。",
+    "自社の魅力を言語化し発信をサポート。",
+    "ブランド価値を高める強力なパートナー。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Investing.com 株式市場",
+   "category": "株式",
+   "title": "【年末セール開始】InvestingProが55％オフ、月額1200円未満で利用可能に",
+   "url": "https://jp.investing.com/news/stock-market-news/article-1793520",
+   "published": "2026-12-20T11:43:30+09:00",
+   "title_ja": "InvestingProのセール",
+   "summary": [
+    "年末セールで55%オフを実施。",
+    "月額1200円未満で利用可能。",
+    "投資分析ツールをお得に導入。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "その無茶ぶり、RがGISで解決します！",
+   "url": "https://qiita.com/kenkenvw/items/788a8ab0a2b964b8cb1f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-20T11:39:49+09:00",
+   "title_ja": "R言語とGISによる空間分析",
+   "summary": [
+    "Rのパッケージを用いた空間分析手法",
+    "農業分野における衛星画像解析の事例",
+    "GISを活用した課題解決の紹介"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "東洋経済オンライン",
+   "category": "経済",
+   "title": "米オラクル最新決算､クラウドインフラ事業が絶好調 前倒し納入が進み､資金の手当ても完了 | 政治・経済・投資 | 東洋経済オンライン",
+   "url": "https://toyokeizai.net/articles/-/967724?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "published": "2026-12-20T11:30:00+09:00",
+   "title_ja": "米オラクル決算、クラウド事業が好調",
+   "summary": [
+    "2026年9〜11月期決算を発表。",
+    "総売上は前年比38%増の220億ドル。",
+    "クラウドインフラ事業が絶好調。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "東洋経済オンライン",
+   "category": "経済",
+   "title": "〈ルポ〉日本の支援で建った石炭火力のそばで家が海に消える…バングラデシュで起きている異変と住民の危機 | 政治・経済・投資 | 東洋経済オンライン",
+   "url": "https://toyokeizai.net/articles/-/967970?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "published": "2026-12-20T11:00:00+09:00",
+   "title_ja": "バングラデシュの石炭火力と環境問題",
+   "summary": [
+    "日本支援の発電所建設地で起きる異変。",
+    "海岸浸食や住民の生活への影響を調査。",
+    "化石燃料依存と支援のあり方を問う。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ダイヤモンド・オンライン",
+   "category": "経済",
+   "title": "M-1最終決戦の敗北よりショック…真空ジェシカ・ガクが人生で一番落ち込んだ出来事 - ニュースな本",
+   "url": "https://diamond.jp/articles/-/405688",
+   "published": "2026-12-20T11:00:00+09:00",
+   "title_ja": "真空ジェシカ・ガクの運動神経と人生",
+   "summary": [
+    "運動音痴が抱える学生時代の苦悩。",
+    "恋愛や仕事への影響を綴る。",
+    "運動神経の悪さから見た世の中。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ダイヤモンド・オンライン",
+   "category": "経済",
+   "title": "「持ち家」と「賃貸」結局どっちがいい？→ホリエモンの答えにぐうの音も出ない〈2026年1位〉 - DOL人気記事ランキング",
+   "url": "https://diamond.jp/articles/-/405402",
+   "published": "2026-12-20T11:00:00+09:00",
+   "title_ja": "持ち家か賃貸か、ホリエモンの見解",
+   "summary": [
+    "家を買うのが当たり前の常識を疑う。",
+    "負動産化するリスクを指摘。",
+    "資産価値と金の使い方についての提言。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ザイ・オンライン",
+   "category": "株式",
+   "title": "｢JCBカード｣でグアムの｢ショッピングモールシャトル｣が無料に！｢JCBプラザ ラウンジ・グアム｣でグッズがもらえるキャンペーンも2027年3月31日まで開催！ - クレジットカードおすすめ最新ニュース[2026年]",
+   "url": "https://diamond.jp/zai/articles/-/1077070",
+   "published": "2026-12-20T11:00:00+09:00",
+   "title_ja": "JCBカードのグアム特典",
+   "summary": [
+    "シャトルバスの無料乗車特典。",
+    "利用額に応じたトートバッグ配布。",
+    "2027年3月末までの期間限定。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Investing.com 株式市場",
+   "category": "株式",
+   "title": "パランティア株が最高値に迫る、米金融大手が相次ぎ強気評価",
+   "url": "https://jp.investing.com/news/stock-market-news/article-93CH-1794576",
+   "published": "2026-12-20T10:49:03+09:00",
+   "title_ja": "パランティア株の最高値更新",
+   "summary": [
+    "株価が最高値圏に接近。",
+    "米金融大手による強気評価。",
+    "市場の期待値が上昇中。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Investing.com 株式市場",
+   "category": "株式",
+   "title": "ウォール街、2026年の急落後に中国株式市場の回復を予測",
+   "url": "https://jp.investing.com/news/stock-market-news/article-1795045",
+   "published": "2026-12-20T10:45:52+09:00",
+   "title_ja": "中国株式市場の回復予測",
+   "summary": [
+    "2026年の急落からの反転。",
+    "ウォール街が回復を予測。",
+    "市場動向の転換点に注目。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Investing.com 株式市場",
+   "category": "株式",
+   "title": "市場はAI需要を「悲観し過ぎ」、ハイテク株の強気派が見解",
+   "url": "https://jp.investing.com/news/stock-market-news/article-1795038",
+   "published": "2026-12-20T10:39:21+09:00",
+   "title_ja": "AI需要に対する市場の過小評価",
+   "summary": [
+    "AI需要を悲観しすぎとの見解。",
+    "ハイテク株強気派の主張。",
+    "市場心理と実需の乖離。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ダイヤモンド・オンライン",
+   "category": "経済",
+   "title": "運ばれてきた瞬間、目が釘付け…びっくりドンキーの“欲張りすぎるデザート”見た目のインパクトがすごすぎる！「天才的な組み合わせ」「もっと食べたくなる」《実食レビュー》 - 今日のリーマンめし!!",
+   "url": "https://diamond.jp/articles/-/405874",
+   "published": "2026-12-20T10:31:00+09:00",
+   "title_ja": "びっくりドンキーのデザート実食レポ",
+   "summary": [
+    "塩キャラメルプリンパフェの紹介。",
+    "ほろ苦さと甘みの絶妙な組み合わせ。",
+    "ハンバーグ専門店とは思えぬ完成度。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "東洋経済オンライン",
+   "category": "経済",
+   "title": "王ちゃんと2人で巨人の大砲になってくれ…《監督就任2年目の長嶋茂雄》が張本勲に移籍を決断させた劇的な舞台裏 | ライフ | 東洋経済オンライン",
+   "url": "https://toyokeizai.net/articles/-/966717?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "published": "2026-12-20T10:00:00+09:00",
+   "title_ja": "長嶋茂雄が張本勲を巨人に誘った舞台裏",
+   "summary": [
+    "監督就任2年目の長嶋茂雄の決断。",
+    "孤独だった張本勲の移籍劇を回顧。",
+    "運命的な出会いとチーム再建の裏側。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ダイヤモンド・オンライン",
+   "category": "経済",
+   "title": "「自分から誘うのをやめたら、誰とも会わなくなった」という人へ［見逃し配信・12月第3週］ - 書籍編集局から",
+   "url": "https://diamond.jp/articles/-/406235",
+   "published": "2026-12-20T10:00:00+09:00",
+   "title_ja": "書籍オンラインの人気記事ランキング",
+   "summary": [
+    "12月第3週の反響記事を紹介。",
+    "読者の関心が高かった記事ベスト5。",
+    "人間関係やライフスタイル関連が中心。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ダイヤモンド・オンライン",
+   "category": "経済",
+   "title": "通院や買い物で毎日着てしまう…！ワークマンの“大人かわいいアウター”羽織った瞬間からあたたかい！「ダボッと感が可愛い」「とても暖かいです」《購入レビュー》 - 明日なに着てく？",
+   "url": "https://diamond.jp/articles/-/406032",
+   "published": "2026-12-20T10:00:00+09:00",
+   "title_ja": "ワークマンの防寒アウター",
+   "summary": [
+    "高見えするボア素材のジャケット。",
+    "接触温感素材で気温7℃でも快適。",
+    "上品なデザインで日常使いに最適。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Investing.com 株式市場",
+   "category": "株式",
+   "title": "日本の「個別株オプション」取引がほぼ倍増、関連ETFの導入も検討",
+   "url": "https://jp.investing.com/news/stock-market-news/article-1795042",
+   "published": "2026-12-20T09:56:30+09:00",
+   "title_ja": "個別株オプション取引の拡大",
+   "summary": [
+    "取引高がほぼ倍増の急成長。",
+    "関連ETFの導入を検討中。",
+    "日本市場のデリバティブ動向。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ダイヤモンド・オンライン",
+   "category": "経済",
+   "title": "「カード類がスッキリする」ノースフェイスの“ぺたんこミニ財布”カードが15枚も入って天才すぎ！「厚みもなく使いやすい」「診察券を入れてます」《購入レビュー》 - これ、買ってよかった！",
+   "url": "https://diamond.jp/articles/-/405862",
+   "published": "2026-12-20T09:31:00+09:00",
+   "title_ja": "ノースフェイスのミニ財布",
+   "summary": [
+    "コンパクトながらカード15枚収納。",
+    "小銭やお札も入る高い収納力。",
+    "キャッシュレス派に最適な設計。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "窓の杜",
+   "category": "Windows",
+   "title": "Google、ローカルAI向け推論ランタイムを強化、NPUによる大幅な省電力化、GPUによる1.6倍の高速化など／「Gemma 4」で利用可能、NVIDIAのGPU、Apple/Intelの内蔵NPUに対応",
+   "url": "https://forest.watch.impress.co.jp/docs/news/2166280.html",
+   "published": "2026-12-20T09:30:00+09:00",
+   "title_ja": "Google、ローカルAI推論を強化",
+   "summary": [
+    "オンデバイス推論ランタイムを機能強化",
+    "NPU活用による省電力化とGPU高速化を実現",
+    "Gemma 4モデルで利用可能に"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "東洋経済オンライン",
+   "category": "経済",
+   "title": "《平将門の首塚》炎上事件の後に豪雨や地震､なぜ1000年以上たった今も｢祟り｣と恐れられるのか | キャリア・教育 | 東洋経済オンライン",
+   "url": "https://toyokeizai.net/articles/-/967579?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "published": "2026-12-20T09:30:00+09:00",
+   "title_ja": "平将門の首塚と現代に続く祟りの伝承",
+   "summary": [
+    "SNSでの不適切動画配信が物議。",
+    "平将門の人物像と歴史的背景。",
+    "なぜ今も祟りと恐れられるのかを考察。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "OpenAI SDKのリトライ重複で料金が掛け算になる問題を、呼び出し予算で止める",
+   "url": "https://qiita.com/takumi_engineer/items/fb03a1bb528ec8771d3d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-20T09:00:17+09:00",
+   "title_ja": "OpenAI APIのコスト管理実装",
+   "summary": [
+    "リトライ重複による料金増大を防ぐ実装",
+    "呼び出し回数とトークン数の予算管理",
+    "FastAPIを用いた最小構成のコード例"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "東洋経済オンライン",
+   "category": "経済",
+   "title": "本場アイルランドのパブで｢ギネスビール｣を頼んではいけない街がある…56歳が見つけた《地元愛と美食》飲み歩き紀行 | ライフ | 東洋経済オンライン",
+   "url": "https://toyokeizai.net/articles/-/967809?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "published": "2026-12-20T09:00:00+09:00",
+   "title_ja": "アイルランドのパブと地元愛の飲み歩き",
+   "summary": [
+    "ギネスビール以外の魅力を現地で探索。",
+    "都市ごとに異なる食文化と誇り。",
+    "ローカルビールや絶品料理の紀行。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ダイヤモンド・オンライン",
+   "category": "経済",
+   "title": "こんなの絶対うまいじゃん…！ロイヤルホストの“新作サイドメニュー”禁断すぎる中毒性でした《実食レビュー》 - 今日のリーマンめし!!",
+   "url": "https://diamond.jp/articles/-/405801",
+   "published": "2026-12-20T09:00:00+09:00",
+   "title_ja": "ロイヤルホストの新作ポテト",
+   "summary": [
+    "目玉焼き乗せのボリューム満点料理。",
+    "ガーリックとパプリカの風味。",
+    "中毒性の高い新感覚サイドメニュー。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ザイ・オンライン",
+   "category": "株式",
+   "title": "｢ふるさとチョイス｣で人気の｢鮭･サーモン｣の返礼品ランキング！【2026年12月版】ふるさと納税で人気の銀鮭や刺身用サーモンなどの返礼品トップ20を発表！ - ふるさと納税特産品ランキング",
+   "url": "https://diamond.jp/zai/articles/-/1077118",
+   "published": "2026-12-20T09:00:00+09:00",
+   "title_ja": "ふるさと納税の鮭・サーモン",
+   "summary": [
+    "人気の返礼品ランキングを発表。",
+    "切り身から刺身用まで網羅。",
+    "納税先選びの参考情報。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "東洋経済オンライン",
+   "category": "経済",
+   "title": "脳を健やかに保つカギは｢腎｣､目は｢肝｣が重要…夜更かし･目の酷使が続く人へ､薬膳の専門家が教える食材選びとレシピ | ライフ | 東洋経済オンライン",
+   "url": "https://toyokeizai.net/articles/-/966233?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "published": "2026-12-20T08:30:00+09:00",
+   "title_ja": "薬膳で学ぶ脳と目をいたわる食材選び",
+   "summary": [
+    "東洋医学の知恵による食材の選び方。",
+    "脳と目を守るための食事とレシピ。",
+    "夜更かしや酷使が続く人へのアドバイス。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ダイヤモンド・オンライン",
+   "category": "経済",
+   "title": "なぜ「50円安い卵」を買いに走る人は、老後にお金が残らないのか？ 納得のワケ - 勝間流 お金の増やし方",
+   "url": "https://diamond.jp/articles/-/405794",
+   "published": "2026-12-20T08:25:00+09:00",
+   "title_ja": "勝間和代流・お金を増やす仕組み",
+   "summary": [
+    "節約ではなく仕組み化を推奨。",
+    "インデックス投資の活用を解説。",
+    "種銭作りから取り崩しまでを網羅。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "窓の杜",
+   "category": "Windows",
+   "title": "【50％還元は本日最終日】『ちいかわ』『あしたのジョー』『魔女と傭兵』などが実質半額！Amazon「マンガ年末7DAYS祭」／『みいちゃんと山田さん』『ドリフターズ』『図書館の大魔術師』など3,000冊以上【Book Watch/セール情報】",
+   "url": "https://forest.watch.impress.co.jp/docs/bookwatch/sale/2166335.html",
+   "published": "2026-12-20T08:21:52+09:00",
+   "title_ja": "Amazonマンガ年末7DAYS祭",
+   "summary": [
+    "Amazonでマンガ作品のセールを実施中",
+    "対象作品が実質半額となるキャンペーン",
+    "本日が還元キャンペーンの最終日"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ダイヤモンド・オンライン",
+   "category": "経済",
+   "title": "【一粒万倍日より爆開運！】12月21日に2027年未年の大金運に乗る人がこっそりしていること - 旬のカレンダー",
+   "url": "https://diamond.jp/articles/-/405684",
+   "published": "2026-12-20T08:20:00+09:00",
+   "title_ja": "12月21日の金運アップ術",
+   "summary": [
+    "己巳の日と大安が重なる吉日。",
+    "2027年の運気を見据えた行動。",
+    "Dr.コパによる金運アップ術。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "窓の杜",
+   "category": "Windows",
+   "title": "「1Password」の情報流出、発端は開発者が応募した偽の採用面接。AIが用いられた形跡も／不正コードは稼働開始から24分でサービスをロールバック、保管庫は無事【やじうまの杜】",
+   "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2166281.html",
+   "published": "2026-12-20T08:18:00+09:00",
+   "title_ja": "1Passwordの情報流出と対策",
+   "summary": [
+    "偽の採用面接を悪用した情報流出が発生",
+    "AIを用いた攻撃の痕跡を確認",
+    "迅速なロールバックで保管庫は無事"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ITmedia AI+",
+   "category": "AI",
+   "title": "Google DeepMindのAI安全性研究責任者が退社 「AI版チェルノブイリ」を警告、開発の減速訴え",
+   "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
+   "published": "2026-12-20T08:17:45+09:00",
+   "title_ja": "DeepMind安全性研究責任者が退社",
+   "summary": [
+    "AI安全性研究の責任者が退社を発表",
+    "AI開発の高速化と安全性監視の乖離を指摘",
+    "AIリスク低減のため開発ペース減速を訴求"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "東洋経済オンライン",
+   "category": "経済",
+   "title": "《｢頭のいい子に育ってほしい｣と願う親へ》クリスマス前に知りたい､東大合格生を育てた教師の｢勉強以外｣の工夫 | キャリア・教育 | 東洋経済オンライン",
+   "url": "https://toyokeizai.net/articles/-/963308?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "published": "2026-12-20T08:15:00+09:00",
+   "title_ja": "東大合格生を育てた教師の勉強以外の工夫",
+   "summary": [
+    "知的好奇心を引き出す読み方スキル。",
+    "家庭で整えるべき知的な環境。",
+    "クリスマスに最適な本の選び方。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ダイヤモンド・オンライン",
+   "category": "経済",
+   "title": "「感じのいい人」が、会話の中でひっそり使っている言葉 - 小学生でもできる言語化",
+   "url": "https://diamond.jp/articles/-/405461",
+   "published": "2026-12-20T08:15:00+09:00",
+   "title_ja": "感じのいい人が使う言葉",
+   "summary": [
+    "周囲に安心感を与える会話術。",
+    "言語化スキルによる人間関係構築。",
+    "大人にも刺さるコミュニケーション。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ダイヤモンド・オンライン",
+   "category": "経済",
+   "title": "「ぜんぶ自分でやっちゃう人」が損している納得の理由・ベスト1 - ビジネス教養としてのアイドル",
+   "url": "https://diamond.jp/articles/-/405512",
+   "published": "2026-12-20T08:10:00+09:00",
+   "title_ja": "仕事を抱え込む人の落とし穴",
+   "summary": [
+    "自分でやる方が早いという誤解。",
+    "抱え込みによる限界と損失。",
+    "任せることの重要性を説く。"
+   ],
+   "summarized": true
+  },
+  {
    "source": "東洋経済オンライン",
    "category": "経済",
    "title": "三菱商事･中西社長｢磨いて稼ぎ､そのキャッシュで次の産業を創る｣､後任に求める｢先を読む力｣とは | ビジネス | 東洋経済オンライン",
@@ -227,6 +843,62 @@
     "相続で噴出する過去の不満や不公平感",
     "争いの原因は金銭以外の感情も多い",
     "専門家が語る相続の落とし穴"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "@IT",
+   "category": "国内IT",
+   "title": "AIでホスティングがまさかの復活？ 「AIインフラ」から考えるITインフラ“次の一手”",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/20/news003.html",
+   "published": "2026-12-20T08:00:00+09:00",
+   "title_ja": "AIインフラ構築に向けた次の一手",
+   "summary": [
+    "AI普及に伴うITインフラの変化を分析",
+    "AIインフラ整備における課題を整理",
+    "調査結果から企業がとるべき戦略を考察"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ITmedia ビジネスオンライン",
+   "category": "経済",
+   "title": "ボーナス支給の翌日に辞める部下 「もらい逃げ」と嘆く上司――「すれ違い」のウラで企業が陥る“3つの誤解”",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/20/news002.html",
+   "published": "2026-12-20T08:00:00+09:00",
+   "title_ja": "ボーナス後の退職と企業の誤解",
+   "summary": [
+    "退職を「もらい逃げ」と嘆く弊害。",
+    "社員の定着を促す評価の伝え方。",
+    "企業が陥る賞与に関する3つの誤解。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "AXはDXの次ではない｜CWBJメンバーの「AXエバンジェリスト講座2026」受講記",
+   "url": "https://qiita.com/makinono/items/174f0e9e3d780c0dd692?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-20T07:57:48+09:00",
+   "title_ja": "AXエバンジェリスト講座の受講記",
+   "summary": [
+    "AX（AI Transformation）の概念を学習",
+    "DXの次を見据えたAI活用スキルの習得",
+    "コミュニティメンバーによる受講体験"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "自作言語 Palanの紹介",
+   "url": "https://qiita.com/tosyama/items/562ae3ac590a9738e2fd?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-20T07:55:52+09:00",
+   "title_ja": "自作プログラミング言語Palan紹介",
+   "summary": [
+    "シンプルで安全な言語を目指した開発",
+    "AIを活用した言語開発の容易さを解説",
+    "Ubuntu環境で動作する独自言語の紹介"
    ],
    "summarized": true
   },
@@ -455,6 +1127,20 @@
    "summarized": true
   },
   {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "Copilot で業務の「効率」だけでなく「質」を上げられた、私の使い方と感謝を伝えたい",
+   "url": "https://qiita.com/ikageso17g/items/8fd415b01ad4ed2f727f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-20T07:08:03+09:00",
+   "title_ja": "Copilotで業務の質を向上させる",
+   "summary": [
+    "Copilot活用による業務効率と質の向上",
+    "個人の具体的な活用事例と感謝の記録",
+    "技術論を超えたAI活用のマインドセット"
+   ],
+   "summarized": true
+  },
+  {
    "source": "ダイヤモンド・オンライン",
    "category": "経済",
    "title": "「アキレスと亀のパラドックス」から抜け出すたった1つの方法 - 地頭スイッチ",
@@ -465,6 +1151,20 @@
     "地頭はセンスではなくスイッチ",
     "AI時代に重要性を増す地頭力",
     "パラドックスから抜け出す思考法"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Zenn トレンド",
+   "category": "開発",
+   "title": "Authorization: Bearer を書くのをやめて、DPoPを使おう",
+   "url": "https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer",
+   "published": "2026-12-20T07:00:07+09:00",
+   "title_ja": "BearerトークンからDPoPへの移行",
+   "summary": [
+    "Bearerトークンの脆弱性を指摘",
+    "盗難リスク低減のためDPoPの利用を推奨",
+    "現代的な認可フローへのアップデートを提言"
    ],
    "summarized": true
   },
@@ -493,6 +1193,34 @@
     "理解不能な怪異が日常を蝕む物語",
     "目的や対処法が不明な怪異の恐怖",
     "凸凹バディが挑む怪異譚の第4話"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ケータイ Watch",
+   "category": "ガジェット",
+   "title": "ソフトバンクとLDHのAIダンス練習アプリが進化、振付ごとの改善点をAIが提案",
+   "url": "https://k-tai.watch.impress.co.jp/docs/news/2165100.html",
+   "published": "2026-12-20T07:00:00+09:00",
+   "title_ja": "AIダンス練習アプリが大型アップデート",
+   "summary": [
+    "ソフトバンクとLDHのアプリが進化。",
+    "振付動画を用いた練習機能を追加。",
+    "お手本との動きの一致度をグラフで可視化。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ケータイ Watch",
+   "category": "ガジェット",
+   "title": "Pontaパス会員限定、「じゃらんnet」の宿泊予約で全額還元が当たる 上限10万ポイント",
+   "url": "https://k-tai.watch.impress.co.jp/docs/news/2164929.html",
+   "published": "2026-12-20T07:00:00+09:00",
+   "title_ja": "Pontaパス会員向けじゃらん全額還元",
+   "summary": [
+    "じゃらんnet予約で全額還元キャンペーン。",
+    "Pontaパス会員が抽選対象。",
+    "上限10万ポイントで2027年3月まで実施。"
    ],
    "summarized": true
   },
@@ -597,6 +1325,20 @@
   {
    "source": "Qiita 人気記事",
    "category": "開発",
+   "title": "Issue status と Project の Status、同期する？ しない？ Sync with issue status の使い分けと Repository boards 運用",
+   "url": "https://qiita.com/shahin0809/items/4327ce02f7a1b675d1af?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-20T03:28:53+09:00",
+   "title_ja": "GitHub IssueとProjectの同期運用",
+   "summary": [
+    "IssueとProjectのステータス管理手法",
+    "同期の是非と運用ルールを考察",
+    "DevOps効率化のためのTips"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
    "title": "「えっ？正規表現でメール検証...本当に大丈夫ですか？」脆弱性を攻撃してみよう！ - ReDoS攻撃編",
    "url": "https://qiita.com/tamura__246/items/95114ac9a66185aeaec3?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
    "published": "2026-12-20T01:29:33+09:00",
@@ -681,6 +1423,34 @@
   {
    "source": "Zenn トレンド",
    "category": "開発",
+   "title": "RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40",
+   "url": "https://zenn.dev/bpf/articles/c226ce9dea6851",
+   "published": "2026-12-19T22:37:16+09:00",
+   "title_ja": "RTX 3060でローカルAIを実測",
+   "summary": [
+    "VRAM 12GB環境でのAIモデル動作を検証",
+    "Sync-Strataを用いた推論速度を測定",
+    "家庭用PCでの大規模モデル実行の可能性"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "パスワードをハッシュ化して保存する理由とsaltの役割",
+   "url": "https://qiita.com/keikeigo/items/dd54c1c5524ef3a9f979?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-19T21:15:22+09:00",
+   "title_ja": "パスワードハッシュ化とsaltの役割",
+   "summary": [
+    "認証機能におけるパスワード保存の仕組み",
+    "ハッシュ化によるデータ保護の解説",
+    "セキュリティ向上のためのsaltの重要性"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Zenn トレンド",
+   "category": "開発",
    "title": "Ceph から学ぶストレージ入門",
    "url": "https://zenn.dev/r4ynode/articles/ceph-storage-intro",
    "published": "2026-12-19T21:00:05+09:00",
@@ -759,6 +1529,20 @@
     "主要9サイトの掲載自治体数を比較",
     "各サイトのサービス内容を網羅",
     "人気返礼品ランキングを公開"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Zenn トレンド",
+   "category": "開発",
+   "title": "複数プロジェクトを並行で回すときに意識していたこと",
+   "url": "https://zenn.dev/edash_tech_blog/articles/5f6726b16ffd0c",
+   "published": "2026-12-19T20:41:33+09:00",
+   "title_ja": "複数プロジェクト並行運用の知見",
+   "summary": [
+    "スクラム開発における並行運用の工夫",
+    "GitHubによる設計管理とTypeSpecの活用",
+    "開発プロセス効率化の備忘録"
    ],
    "summarized": true
   },
@@ -987,6 +1771,20 @@
    "summarized": true
   },
   {
+   "source": "Zenn トレンド",
+   "category": "開発",
+   "title": "ロボット未経験の機械学習エンジニアが、Claude Codeと実機を用いて車載コネクタを「カチッ」と差し込むまでの3日間（前編）",
+   "url": "https://zenn.dev/exwzd/articles/20261219_claude_code_ur5e_connector_part1",
+   "published": "2026-12-19T17:19:55+09:00",
+   "title_ja": "Claude Codeでロボット制御に挑戦",
+   "summary": [
+    "AIエージェントを用いたロボット制御の実践",
+    "車載コネクタの自動挿入タスクに挑戦",
+    "未経験者が試行錯誤した3日間の体験記"
+   ],
+   "summarized": true
+  },
+  {
    "source": "Investing.com 株式市場",
    "category": "株式",
    "title": "テスラの「自動運転ソフト」、欧州で年間2200億円の売上高も＝ゴールドマン",
@@ -1137,6 +1935,34 @@
     "「子ども部屋おじさん」への賛否両論。",
     "親への入金なしで生活する実態。",
     "経済合理性を重視する当事者の主張。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Zenn トレンド",
+   "category": "開発",
+   "title": "デジタル庁「AI駆動開発実践ガイドブック」（DS-930）を整理する",
+   "url": "https://zenn.dev/gekal/articles/digital-agency-ai-driven-development-guidebook",
+   "published": "2026-12-19T13:40:12+09:00",
+   "title_ja": "デジタル庁「AI駆動開発ガイド」整理",
+   "summary": [
+    "政府のAIコーディングエージェント活用指針",
+    "品質保証や権限設定の考え方を解説",
+    "政府案件以外にも役立つ知見を網羅"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Zenn トレンド",
+   "category": "開発",
+   "title": "Raspberry Pi Pico の動かし方",
+   "url": "https://zenn.dev/megeton/articles/c534f700abf98d",
+   "published": "2026-12-19T13:32:55+09:00",
+   "title_ja": "Raspberry Pi Picoの導入手順",
+   "summary": [
+    "macOS環境での開発環境構築手順",
+    "Arduino IDEへのボード追加方法",
+    "初回接続時のBOOTSEL操作の注意点"
    ],
    "summarized": true
   },
@@ -28139,496 +28965,6 @@
     "オフロード系ホイールに新サイズ追加。",
     "18インチと20インチを新たに設定。",
     "MIDブランドの製品ラインナップ拡充。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Qiita 人気記事",
-   "category": "開発",
-   "title": "GH-300（GitHub Copilot）合格体験記",
-   "url": "https://qiita.com/shahin0809/items/d9e25f8342ecf3c2817d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-   "published": "2026-12-13T23:16:27+09:00",
-   "title_ja": "GitHub Copilot認定試験合格体験記",
-   "summary": [
-    "GH-300試験の合格に向けた体験談",
-    "DevOps環境でのCopilot活用",
-    "最新アップデートの検証結果"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "AWS ブログ",
-   "category": "クラウド",
-   "title": "Amazon MWAA で DuckDB 分析パイプラインをオーケストレーションする",
-   "url": "https://aws.amazon.com/jp/blogs/news/orchestrate-duckdb-analytics-pipelines-with-amazon-mwaa/",
-   "published": "2026-12-13T23:10:01+09:00",
-   "title_ja": "MWAAでDuckDB分析パイプラインを構築",
-   "summary": [
-    "Amazon MWAA上でDuckDBを実行。",
-    "S3のデータをIceberg形式へ変換。",
-    "SQL中心のワークロードに適した構成。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "AWS ブログ",
-   "category": "クラウド",
-   "title": "AWS Billing and Cost Management のデータハブ (プレビュー) を使って、AWS Ops Agent for FinOps にリソースレベルのコストを質問する",
-   "url": "https://aws.amazon.com/jp/blogs/news/aws-cloud-financial-management-ask-aws-finops-agent-resource-level-cost-questions-with-aws-billing-and-cost-management-data-hub-preview/",
-   "published": "2026-12-13T22:04:01+09:00",
-   "title_ja": "AWSデータハブでリソースコストを照会",
-   "summary": [
-    "Billingデータハブのプレビュー機能。",
-    "FinOpsエージェントへのコスト質問が可能。",
-    "リソース単位での詳細なコスト分析。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Zenn トレンド",
-   "category": "開発",
-   "title": "リグレッションテストほぼ自動化したやで (^_^)v",
-   "url": "https://zenn.dev/kauche/articles/8bf74bb1e73085",
-   "published": "2026-12-13T19:28:48+09:00",
-   "title_ja": "Claude Codeを活用したリグレッションテスト自動化",
-   "summary": [
-    "AIエージェントによるテスト自動化を実現",
-    "人の工数は1回あたり30分以下に短縮",
-    "リードタイムは3〜4時間で完了"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Qiita 人気記事",
-   "category": "開発",
-   "title": "Entra ID は1テナントが基本 ー テナント設計のベストプラクティス（One Entra ID）",
-   "url": "https://qiita.com/katohiro_fi/items/30fd5a300aa1e9e2d3d0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-   "published": "2026-12-13T19:27:12+09:00",
-   "title_ja": "Entra IDテナント設計のベストプラクティス",
-   "summary": [
-    "Entra IDは1テナント運用が基本。",
-    "グループ会社間でもUX向上のため統合を推奨。",
-    "マルチテナント構成の設計指針を解説。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Qiita 人気記事",
-   "category": "開発",
-   "title": "ネットワークエンジニア向けの無料ツール集「確認さん」を作った",
-   "url": "https://qiita.com/kakunin_san/items/a720865a5255105cf4ca?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-   "published": "2026-12-13T17:08:22+09:00",
-   "title_ja": "ネットワーク運用を効率化する無料ツール集",
-   "summary": [
-    "IP確認やDNS伝播など日常的な作業を支援。",
-    "スマホでも使いやすいUIで設計。",
-    "運用者のちょっとした確認作業を効率化。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "東洋経済オンライン",
-   "category": "経済",
-   "title": "発表！ヤバい会社大賞2026､銅メダルはタイムズカー､銀メダルはあのメガバンク､圧巻の金メダルは…？ | ビジネス | 東洋経済オンライン",
-   "url": "https://toyokeizai.net/articles/-/967211?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published": "2026-12-13T16:00:00+09:00",
-   "title_ja": "ヤバい会社大賞2026の発表",
-   "summary": [
-    "情報漏洩や不祥事企業をまとめた特集。",
-    "サイバー攻撃時代の企業セキュリティを問う。",
-    "東洋経済オンラインによる調査記事。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "The Hacker News",
-   "category": "セキュリティ",
-   "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-   "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
-   "published": "2026-12-13T15:14:43+09:00",
-   "title_ja": "チベット組織を狙うフィッシング攻撃",
-   "summary": [
-    "洪水被害を装ったスピアフィッシング。",
-    "StormBambooによるSliver配布活動。",
-    "200以上の組織が標的となったサイバー攻撃。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Investing.com 株式市場",
-   "category": "株式",
-   "title": "インドの株式市場、8,140億ドルの反発が2027年に重大な試練に直面",
-   "url": "https://jp.investing.com/news/stock-market-news/article-1788398",
-   "published": "2026-12-13T13:32:18+09:00",
-   "title_ja": "インド株式市場が2027年に試練へ",
-   "summary": [
-    "インド市場の反発が転換点を迎える",
-    "8140億ドル規模の市場動向に注目",
-    "2027年に重大な試練が到来"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Zenn トレンド",
-   "category": "開発",
-   "title": "Antigravityのスウォーム開発環境にLeanの形式検証を導入する",
-   "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-lean-spec-check",
-   "published": "2026-12-13T12:33:01+09:00",
-   "title_ja": "AIスウォーム開発環境への形式検証導入",
-   "summary": [
-    "AIエージェント群による開発手法の解説",
-    "Leanを用いた形式検証の導入事例",
-    "開発の信頼性向上を目指す取り組み"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "東洋経済オンライン",
-   "category": "経済",
-   "title": "110番に電話をかけて｢少林寺じゃー！｣と叫ぶだけ…大人には意味不明な《迷惑動画》が中学生を駆り立てるワケ | ライフ | 東洋経済オンライン",
-   "url": "https://toyokeizai.net/articles/-/966799?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published": "2026-12-13T12:00:00+09:00",
-   "title_ja": "迷惑動画を拡散する中学生の心理",
-   "summary": [
-    "SNSの再生数を狙った迷惑行為の流行。",
-    "模倣と拡散による過激化のメカニズム。",
-    "大人には理解しがたい若年層の行動心理。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Investing.com 株式市場",
-   "category": "株式",
-   "title": "AIガバナンスが直面する5つの緊急課題",
-   "url": "https://jp.investing.com/news/stock-market-news/article-1788392",
-   "published": "2026-12-13T11:34:46+09:00",
-   "title_ja": "AIガバナンスの5つの緊急課題",
-   "summary": [
-    "AI導入におけるガバナンスの重要性",
-    "現在直面している5つの課題を整理",
-    "組織的なAI管理体制の構築に向け"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "東洋経済オンライン",
-   "category": "経済",
-   "title": "セールスフォースの四半期売上高が1.8兆円に拡大 スラックは協業ツールから｢エージェントのインフラ｣へ | 政治・経済・投資 | 東洋経済オンライン",
-   "url": "https://toyokeizai.net/articles/-/966923?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published": "2026-12-13T11:30:00+09:00",
-   "title_ja": "セールスフォース決算とSlackの進化",
-   "summary": [
-    "四半期売上高が1.8兆円に拡大。",
-    "Slackをエージェントのインフラへ転換。",
-    "AI活用によるプラットフォーム戦略。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Zenn トレンド",
-   "category": "開発",
-   "title": "情報漏洩の多くは「認可」の書き忘れ？ ── Azure や AWS に任せたら防げるかを調べてみた",
-   "url": "https://zenn.dev/zundamon_it/articles/forgotten-authz-azure-aws",
-   "published": "2026-12-13T11:19:27+09:00",
-   "title_ja": "認可の不備による情報漏洩リスクと対策",
-   "summary": [
-    "ログイン認証だけでは不十分な認可の重要性",
-    "クラウド環境でも認可設定のミスが漏洩源",
-    "データアクセス制御の設計を見直す必要性"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ケータイ Watch",
-   "category": "ガジェット",
-   "title": "HUAWEI、修理作業費や往復宅配料をキャンペーンで無料に",
-   "url": "https://k-tai.watch.impress.co.jp/docs/news/2164179.html",
-   "published": "2026-12-13T11:00:00+09:00",
-   "title_ja": "HUAWEI、修理費無料キャンペーン",
-   "summary": [
-    "サポート強化月間として修理費を無料化。",
-    "クリーニングサービスも対象。",
-    "2026年1月10日までの期間限定。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ダイヤモンド・オンライン",
-   "category": "経済",
-   "title": "「誰のおかげで食べていけると思っているの」小島慶子が夫に言い放って気づいた、自分の残念な本性〈2026年8位〉 - DOL人気記事ランキング",
-   "url": "https://diamond.jp/articles/-/405390",
-   "published": "2026-12-13T11:00:00+09:00",
-   "title_ja": "夫婦の価値観と稼ぐことの葛藤",
-   "summary": [
-    "専業主夫の夫に対する本音と葛藤。",
-    "稼ぐ人が偉いという価値観との向き合い方。",
-    "小島慶子による夫婦関係のエッセイ。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ザイ・オンライン",
-   "category": "株式",
-   "title": "「JALカード」が、最大5万マイルや京都のスイートルーム宿泊券が当たるキャンペーンを開催！ 合計5万円を利用すると抽選に参加できる「冬フェス」を紹介！ - クレジットカードおすすめ最新ニュース[2026年]",
-   "url": "https://diamond.jp/zai/articles/-/1076723",
-   "published": "2026-12-13T11:00:00+09:00",
-   "title_ja": "JALカードの冬フェスキャンペーン",
-   "summary": [
-    "最大5万マイル等が当たる抽選を実施",
-    "合計5万円以上の利用が参加条件",
-    "宿泊券など豪華景品が当たる機会"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ダイヤモンド・オンライン",
-   "category": "経済",
-   "title": "【スターバックス】紙袋みたいなデザインが可愛すぎる！2026年に買って大正解だった「おしゃれバッグ」5選 - これ、買ってよかった！",
-   "url": "https://diamond.jp/articles/-/405205",
-   "published": "2026-12-13T10:31:00+09:00",
-   "title_ja": "スターバックスのおしゃれバッグ5選",
-   "summary": [
-    "2026年購入のスタババッグを紹介。",
-    "紙袋風デザインなど人気の5選。",
-    "実用性とデザイン性を兼ねた製品。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ケータイ Watch",
-   "category": "ガジェット",
-   "title": "ソフトバンク、イギリスなどで国際ローミングサービスを拡充",
-   "url": "https://k-tai.watch.impress.co.jp/docs/news/2163641.html",
-   "published": "2026-12-13T10:00:00+09:00",
-   "title_ja": "ソフトバンク、国際ローミングを拡充",
-   "summary": [
-    "国際ローミング対象国・地域を追加。",
-    "イギリスやインドなど9カ国が対象。",
-    "海外利用の利便性を向上。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "東洋経済オンライン",
-   "category": "経済",
-   "title": "豊臣秀長が52歳で死ななければ｢朝鮮出兵｣｢秀次事件｣はどうなっていたか？《豊臣家の良心の死》が変えた日本の未来 | キャリア・教育 | 東洋経済オンライン",
-   "url": "https://toyokeizai.net/articles/-/966949?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published": "2026-12-13T10:00:00+09:00",
-   "title_ja": "豊臣秀長が存命だった場合の歴史考察",
-   "summary": [
-    "豊臣秀長の死が歴史に与えた影響を解説。",
-    "朝鮮出兵や秀次事件の可能性を考察。",
-    "歴史のifを紐解くキャリア・教育記事。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ダイヤモンド・オンライン",
-   "category": "経済",
-   "title": "「老後はひとりで気楽に暮らしたい」と思っている人に知ってほしいこと［見逃し配信・12月第2週］ - 書籍編集局から",
-   "url": "https://diamond.jp/articles/-/405643",
-   "published": "2026-12-13T10:00:00+09:00",
-   "title_ja": "書籍オンライン人気記事BEST5",
-   "summary": [
-    "書籍オンラインの週間人気記事を紹介",
-    "読者の反響が大きかった記事を抽出",
-    "先週の注目トピックを振り返る"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ダイヤモンド・オンライン",
-   "category": "経済",
-   "title": "「毎日のように着てる」「全色揃えました」GUの“ふんわりカーディガン”羽織るだけでポカポカなんです！「一目惚れしました」《購入レビュー》 - 明日なに着てく？",
-   "url": "https://diamond.jp/articles/-/405158",
-   "published": "2026-12-13T10:00:00+09:00",
-   "title_ja": "GUのニットガウンの製品レビュー",
-   "summary": [
-    "スーパーオーバーサイズニットガウンを紹介",
-    "ゆったりとしたシルエットで体型をカバー",
-    "ふんわりとした肌ざわりが特徴"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Investing.com 株式市場",
-   "category": "株式",
-   "title": "SKハイニックス・レバレッジETFの崩壊、アジア全域で規制強化を促す",
-   "url": "https://jp.investing.com/news/stock-market-news/article-1788387",
-   "published": "2026-12-13T09:56:57+09:00",
-   "title_ja": "SKハイニックスETF崩壊と規制強化",
-   "summary": [
-    "レバレッジETFの崩壊が市場に影響",
-    "アジア全域で金融規制の強化を誘発",
-    "投資商品への監視体制が見直しへ"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Zenn トレンド",
-   "category": "開発",
-   "title": "Snowflake App Runtimeでアプリを作る時のつまずきポイント",
-   "url": "https://zenn.dev/finatext/articles/snowflake-app-runtime-pit-traps",
-   "published": "2026-12-13T09:45:44+09:00",
-   "title_ja": "Snowflake App Runtime開発の注意点",
-   "summary": [
-    "Snowflake上でWebアプリを構築する手法",
-    "データ基盤内でのアプリ開発の利点",
-    "実装時のつまずきポイントを共有"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ダイヤモンド・オンライン",
-   "category": "経済",
-   "title": "カードが25枚も入った！しまむらの「手ぶらで持てるミニ財布」お会計がスムーズになって天才…！《購入レビュー》 - これ、買ってよかった！",
-   "url": "https://diamond.jp/articles/-/404844",
-   "published": "2026-12-13T09:31:00+09:00",
-   "title_ja": "しまむらのミニ財布の製品レビュー",
-   "summary": [
-    "リボン付きフラグメントケースを紹介",
-    "カード25枚収納可能な高い収納力",
-    "デザイン性と使い勝手を両立"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Zenn トレンド",
-   "category": "開発",
-   "title": "【一発合格】AWS Microcredentialsの全冠に向けた勉強法と受験のコツ",
-   "url": "https://zenn.dev/hrtki/articles/aws-microcredentials-strategy",
-   "published": "2026-12-13T09:30:35+09:00",
-   "title_ja": "AWS Microcredentials全冠に向けた学習法",
-   "summary": [
-    "全10種の資格取得に向けた対策とコツ",
-    "実務経験を活かした効率的な学習法",
-    "試験の難易度や合格体験を共有"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Qiita 人気記事",
-   "category": "開発",
-   "title": "DuckDBで「神奈川の真ん中」問題に終止符を打つ",
-   "url": "https://qiita.com/nkmr_RL/items/3dc45261e0ee640ec2ff?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-   "published": "2026-12-13T09:30:05+09:00",
-   "title_ja": "DuckDBで神奈川の真ん中を特定",
-   "summary": [
-    "DuckDBを用いた地理空間データの分析。",
-    "神奈川県の中心市区町村を特定する試み。",
-    "MIERUNE Advent Calendar記事。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Zenn トレンド",
-   "category": "開発",
-   "title": "LLMとVLAの推論を解剖する ― Token生成からAction生成へ",
-   "url": "https://zenn.dev/nttdata_tech/articles/2bb03e9ae0b0c6",
-   "published": "2026-12-13T09:00:07+09:00",
-   "title_ja": "LLMとVLAの推論メカニズムを解剖",
-   "summary": [
-    "生成AIの物理世界への応用技術を解説",
-    "VLAモデルによる動作指令生成の仕組み",
-    "LLMからAction生成への推論プロセス"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ケータイ Watch",
-   "category": "ガジェット",
-   "title": "NTTら、福島県只見町で「IOWN」を活用した遠隔診療の実証を開始",
-   "url": "https://k-tai.watch.impress.co.jp/docs/news/2163760.html",
-   "published": "2026-12-13T09:00:00+09:00",
-   "title_ja": "IOWN活用による遠隔診療の実証開始",
-   "summary": [
-    "福島県只見町でIOWN APNを活用した遠隔診療を開始。",
-    "医療コンテナと診療所を接続し遠隔診断を実施。",
-    "次世代通信技術による地域医療の課題解決へ。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "東洋経済オンライン",
-   "category": "経済",
-   "title": "｢新規客が増えない…｣と嘆く企業PRに朗報→中小企業の新規開拓は｢既存のお客様から｣と言い切れる奥深い理由 | ライフ | 東洋経済オンライン",
-   "url": "https://toyokeizai.net/articles/-/964313?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published": "2026-12-13T09:00:00+09:00",
-   "title_ja": "新規開拓は既存顧客から",
-   "summary": [
-    "新規開拓のみが成長戦略ではない。",
-    "既存顧客への価値再伝達が重要。",
-    "ブランドを育てる言葉の力。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ダイヤモンド・オンライン",
-   "category": "経済",
-   "title": "2泊分の荷物が入った…！ノースフェイスの“大容量トートバッグ”がオシャレで使いやすい！「ひと目で購入しました」「たくさん入って便利」《購入レビュー》 - これ、買ってよかった！",
-   "url": "https://diamond.jp/articles/-/405256",
-   "published": "2026-12-13T09:00:00+09:00",
-   "title_ja": "ノースフェイスのトートが便利",
-   "summary": [
-    "大容量で旅行にも最適。",
-    "ロゴデザインがオシャレ。",
-    "使い勝手の良さをレビュー。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Investing.com 株式市場",
-   "category": "株式",
-   "title": "「ドットコム・ドル」はAIドルに何を教えるか",
-   "url": "https://jp.investing.com/news/stock-market-news/article-1788382",
-   "published": "2026-12-13T08:56:19+09:00",
-   "title_ja": "ドットコム・ドルがAIに教えること",
-   "summary": [
-    "過去のドットコムバブルの教訓。",
-    "AI市場への影響と示唆。",
-    "歴史から学ぶ技術革新の波。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "東洋経済オンライン",
-   "category": "経済",
-   "title": "32歳で卵巣に病が見つかった女性の人生を変えた｢薬膳｣…専門家として伝える最強養生食《五行粥》レシピと体が整う理由 | ライフ | 東洋経済オンライン",
-   "url": "https://toyokeizai.net/articles/-/966232?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published": "2026-12-13T08:30:00+09:00",
-   "title_ja": "薬膳で整える最強の養生食",
-   "summary": [
-    "病を機に薬膳と出会う。",
-    "五行粥のレシピを紹介。",
-    "食事で体を整える重要性。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ダイヤモンド・オンライン",
-   "category": "経済",
-   "title": "【有名経営者が絶賛!!】“ハロプロ村”から出たJuice=JuiceとOCHA NORMAの偉大さ - ビジネス教養としてのアイドル",
-   "url": "https://diamond.jp/articles/-/405287",
-   "published": "2026-12-13T08:20:00+09:00",
-   "title_ja": "ビジネス教養としてのアイドル",
-   "summary": [
-    "ハロプロの近年の動きに注目。",
-    "ファンコミュニティの拡大。",
-    "ビジネス視点での分析。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ダイヤモンド・オンライン",
-   "category": "経済",
-   "title": "年末の繁忙期を乗り切るために世界一流がよく使う言葉とは？【世界一流の口癖＃19】 - その仕事、スケールするの？",
-   "url": "https://diamond.jp/articles/-/403493",
-   "published": "2026-12-13T08:15:00+09:00",
-   "title_ja": "世界一流が使う繁忙期の言葉",
-   "summary": [
-    "外資系ITの思考法を紹介。",
-    "短い言葉に宿る強さ。",
-    "繁忙期を乗り切る思考法。"
    ],
    "summarized": true
   },
