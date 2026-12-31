@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-31T10:10:34+09:00",
- "count": 1444,
+ "generated_at": "2027-01-01T01:30:04+09:00",
+ "count": 1337,
  "sources": [
   {
    "name": "Publickey",
@@ -133,6 +133,832 @@
  ],
  "items": [
   {
+   "source": "BleepingComputer",
+   "category": "セキュリティ",
+   "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+   "published": "2027-01-01T01:14:11+09:00",
+   "title_ja": "Anthropicへのサイバー攻撃は未遂に終わる",
+   "summary": [
+    "GoogleのGeminiコード盗難と同時期の攻撃",
+    "Anthropicは攻撃を検知し被害を回避",
+    "AIモデルの知的財産を狙う攻撃の増加"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Investing.com 株式市場",
+   "category": "株式",
+   "title": "2027年の株主総会シーズン、早期アクティビズムとAI議決権行使が焦点に",
+   "url": "https://jp.investing.com/news/stock-market-news/article-1801428",
+   "published": "2027-01-01T01:00:07+09:00",
+   "title_ja": "2027年株主総会、AI議決権行使が焦点",
+   "summary": [
+    "2027年の株主総会シーズンが到来",
+    "早期アクティビズムの動向に注目",
+    "AI活用による議決権行使が主要テーマ"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Investing.com 株式市場",
+   "category": "株式",
+   "title": "Bullish株が本日5%超上昇、暗号資産市場の安定化が追い風に",
+   "url": "https://jp.investing.com/news/stock-market-news/article-93CH-1801427",
+   "published": "2027-01-01T00:59:29+09:00",
+   "title_ja": "暗号資産市場の安定でBullish株が上昇",
+   "summary": [
+    "Bullish株が本日5%超の上昇を記録",
+    "暗号資産市場の安定化が追い風に",
+    "市場環境の改善が株価を押し上げ"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Investing.com 株式市場",
+   "category": "株式",
+   "title": "ハイパーリキッド・ストラテジーズ株が本日急騰した理由",
+   "url": "https://jp.investing.com/news/stock-market-news/article-93CH-1801426",
+   "published": "2027-01-01T00:57:32+09:00",
+   "title_ja": "ハイパーリキッド・ストラテジーズ株が急騰",
+   "summary": [
+    "ハイパーリキッド・ストラテジーズ株が急騰",
+    "市場の注目を集める要因が重なる",
+    "急騰の背景にある市場動向を解説"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Investing.com 株式市場",
+   "category": "株式",
+   "title": "BPとコノコフィリップス、米西海岸の石油業界ロビー団体に復帰へ",
+   "url": "https://jp.investing.com/news/stock-market-news/article-1801423",
+   "published": "2027-01-01T00:49:54+09:00",
+   "title_ja": "BPとコノコフィリップスがロビー団体に復帰",
+   "summary": [
+    "BPとコノコフィリップスが業界団体へ復帰",
+    "米西海岸の石油業界ロビー活動を強化",
+    "エネルギー企業の政策関与が再燃"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "セキュリティ",
+   "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+   "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+   "published": "2027-01-01T00:49:47+09:00",
+   "title_ja": "Vail Resortsのデータ侵害で890万人分が流出",
+   "summary": [
+    "Inceptionグループによるデータ公開",
+    "約890万件のメールアドレスが流出",
+    "大規模な個人情報漏洩事故が発生"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Investing.com 株式市場",
+   "category": "株式",
+   "title": "Shopifyの株価が本日下落した理由とは",
+   "url": "https://jp.investing.com/news/stock-market-news/article-93CH-1801420",
+   "published": "2027-01-01T00:45:29+09:00",
+   "title_ja": "Shopifyの株価が本日下落した理由",
+   "summary": [
+    "Shopifyの株価が本日下落",
+    "市場の売り圧力が強まった背景",
+    "株価変動の要因を分析"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Investing.com 株式市場",
+   "category": "株式",
+   "title": "CoreWeaveの株価が本日下落している理由",
+   "url": "https://jp.investing.com/news/stock-market-news/article-93CH-1801418",
+   "published": "2027-01-01T00:43:30+09:00",
+   "title_ja": "CoreWeaveの株価が本日下落した理由",
+   "summary": [
+    "CoreWeaveの株価が本日下落",
+    "インフラ関連銘柄の市場動向",
+    "下落の背景にある要因を解説"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "AWS ブログ",
+   "category": "クラウド",
+   "title": "研究者でもない私が、AI エージェントを使って論文を書いた理由と方法",
+   "url": "https://aws.amazon.com/jp/blogs/news/writing-a-paper-with-ai-agents/",
+   "published": "2027-01-01T00:28:21+09:00",
+   "title_ja": "AIエージェントを活用した論文執筆の試み",
+   "summary": [
+    "非研究者がAIエージェントを駆使して論文執筆",
+    "arXivにプレプリント論文を公開した事例",
+    "AIを活用した研究活動の新たなアプローチ"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "AWS ブログ",
+   "category": "クラウド",
+   "title": "業務アプリケーション生成における人と LLM の境界――仕様が決めていない判断を、LLM はどう埋めるのか（論文解説）",
+   "url": "https://aws.amazon.com/jp/blogs/news/human-llm-boundaries-paper/",
+   "published": "2027-01-01T00:23:47+09:00",
+   "title_ja": "業務アプリ生成における人とLLMの境界線",
+   "summary": [
+    "業務アプリ開発でのLLM活用に関する論文解説",
+    "仕様未定義の判断をLLMがどう補完するか",
+    "人とAIの役割分担と意思決定の境界を考察"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "セキュリティ",
+   "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+   "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+   "published": "2027-01-01T00:17:26+09:00",
+   "title_ja": "ZeroTierがゼロデイ攻撃による侵害を公表",
+   "summary": [
+    "Legacy Centralプラットフォームへの不正アクセス",
+    "ゼロデイ脆弱性を悪用した内部ネットワーク侵害",
+    "ユーザーに対しネットワークの再構築を推奨"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Car Watch",
+   "category": "車",
+   "title": "スバル、「インプレッサ」日本仕様車の生産を2027年夏ごろに終了",
+   "url": "https://car.watch.impress.co.jp/docs/news/2167800.html",
+   "published": "2027-01-01T00:00:00+09:00",
+   "title_ja": "スバル「インプレッサ」日本仕様の生産終了",
+   "summary": [
+    "スバルが日本仕様車の生産終了を発表。",
+    "2027年夏ごろの終了を予定。",
+    "今後のラインナップ変更に注目。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Investing.com 株式市場",
+   "category": "株式",
+   "title": "IONQの株価が本日下落している理由とは",
+   "url": "https://jp.investing.com/news/stock-market-news/article-93CH-1801401",
+   "published": "2026-12-31T23:58:21+09:00",
+   "title_ja": "IONQの株価が本日下落した理由",
+   "summary": [
+    "量子コンピューティング銘柄IONQが下落",
+    "市場の期待値と株価の乖離",
+    "本日下落した背景要因を整理"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Investing.com 株式市場",
+   "category": "株式",
+   "title": "ブルーム・エナジー株が本日下落している理由とは",
+   "url": "https://jp.investing.com/news/stock-market-news/article-93CH-1801400",
+   "published": "2026-12-31T23:55:57+09:00",
+   "title_ja": "ブルーム・エナジー株が本日下落した理由",
+   "summary": [
+    "ブルーム・エナジーの株価が本日下落",
+    "エネルギー関連銘柄の市場動向",
+    "下落の背景にある要因を分析"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Investing.com 株式市場",
+   "category": "株式",
+   "title": "GE Aerospaceの株価が本日下落している理由とは",
+   "url": "https://jp.investing.com/news/stock-market-news/article-93CH-1801393",
+   "published": "2026-12-31T23:46:02+09:00",
+   "title_ja": "GE Aerospaceの株価が本日下落した理由",
+   "summary": [
+    "GE Aerospaceの株価が本日下落",
+    "航空宇宙セクターの市場動向",
+    "下落の背景にある要因を解説"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "セキュリティ",
+   "title": "Zoho confirms data breach after hackers compromise employee accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+   "published": "2026-12-31T23:45:30+09:00",
+   "title_ja": "Zohoが従業員アカウント侵害による漏洩を公表",
+   "summary": [
+    "ソーシャルエンジニアリングによる不正アクセス",
+    "従業員アカウント経由で顧客情報が流出",
+    "セキュリティ対策の再徹底が求められる"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Investing.com 株式市場",
+   "category": "株式",
+   "title": "アップロビン株が本日下落している理由とは",
+   "url": "https://jp.investing.com/news/stock-market-news/article-93CH-1801390",
+   "published": "2026-12-31T23:43:20+09:00",
+   "title_ja": "アップロビン株が本日下落した理由",
+   "summary": [
+    "アップロビンの株価が本日下落",
+    "テック関連銘柄の市場動向",
+    "下落の背景にある要因を分析"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "セキュリティ",
+   "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+   "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+   "published": "2026-12-31T20:54:01+09:00",
+   "title_ja": "GitHubがCI/CDワークフローの脆弱性を修正",
+   "summary": [
+    "Actionsワークフローを侵害する脆弱性を修正",
+    "攻撃者によるワークフロー悪用の可能性を排除",
+    "GitHubが迅速なセキュリティ対応を実施"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Zenn トレンド",
+   "category": "開発",
+   "title": "AIエージェントの記憶基盤の設計と実装｜Agent Architecture（2/4）",
+   "url": "https://zenn.dev/y8dectir/articles/c14aa08333c8fe",
+   "published": "2026-12-31T19:02:05+09:00",
+   "title_ja": "AIエージェントの記憶基盤の設計と実装",
+   "summary": [
+    "AIエージェントの記憶基盤の設計手法。",
+    "過去の知見を抽出し再利用する仕組み。",
+    "手法探索における記憶の管理と実装。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Zenn トレンド",
+   "category": "開発",
+   "title": "自己改善型AIエージェントの設計思想と全体像｜Agent Architecture（1/4）",
+   "url": "https://zenn.dev/y8dectir/articles/61e0756987b143",
+   "published": "2026-12-31T19:01:53+09:00",
+   "title_ja": "自己改善型AIエージェントの設計思想",
+   "summary": [
+    "実行履歴から改善案を生成する仕組み。",
+    "知見をWiki化し次セッションで活用。",
+    "金融取引手法探索を例にした設計思想。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "東洋経済オンライン",
+   "category": "経済",
+   "title": "【佐藤優×会田弘継】世界を根底で動かす思想・宗教／「トランプに信仰などない」の大間違い／プーチンは「神になれる」…政治を結び付くロシア正教／アメリカ人の多くが抱える“カルヴァン主義的不安” | ビジネス | 東洋経済オンライン",
+   "url": "https://toyokeizai.net/articles/-/968758?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "published": "2026-12-31T19:00:00+09:00",
+   "title_ja": "世界秩序を読み解く内在論理の重要性",
+   "summary": [
+    "激動の世界情勢を読み解く視点を解説。",
+    "各国の指導者の思想や宗教観を分析。",
+    "政治と宗教の結びつきを考察。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "セキュリティ",
+   "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+   "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+   "published": "2026-12-31T17:51:31+09:00",
+   "title_ja": "Anthropicもサイバー攻撃を受けるも阻止",
+   "summary": [
+    "GoogleのGeminiコード盗難と同様の攻撃を検知",
+    "Anthropicは攻撃を阻止し被害は発生せず",
+    "AI企業を標的とした攻撃の活発化"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "セキュリティ",
+   "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+   "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+   "published": "2026-12-31T17:48:35+09:00",
+   "title_ja": "CISAが8つの悪用済み脆弱性をカタログに追加",
+   "summary": [
+    "Trellix、VMware、PaperCutの脆弱性を追加",
+    "既に悪用が確認されている深刻な脆弱性",
+    "組織への迅速なパッチ適用と対策を要請"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Zenn トレンド",
+   "category": "開発",
+   "title": "詳解 筑波大学学園祭を支えた生配信インフラの全貌",
+   "url": "https://zenn.dev/sohosai/articles/9701b483ebd0e0",
+   "published": "2026-12-31T17:38:19+09:00",
+   "title_ja": "筑波大学学園祭の生配信インフラ全貌",
+   "summary": [
+    "学園祭の生配信を支えた技術基盤。",
+    "実行委員会による配信インフラの構築。",
+    "大規模イベントにおける配信の全貌。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "セキュリティ",
+   "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+   "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+   "published": "2026-12-31T17:34:19+09:00",
+   "title_ja": "Androidが耐量子暗号TLS保護を導入",
+   "summary": [
+    "Android 12以降で耐量子暗号を導入",
+    "将来の量子コンピュータ脅威への対策",
+    "ハイブリッド鍵交換方式によるTLS 1.3強化"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Zenn トレンド",
+   "category": "開発",
+   "title": "IT備品の交換・貸与を「iPadで受け取るだけ」にした話（Slackワークフロー × Notion × AWS Lambda）",
+   "url": "https://zenn.dev/walnut_963/articles/16ddb36e146045",
+   "published": "2026-12-31T17:30:48+09:00",
+   "title_ja": "IT備品管理を自動化するワークフロー",
+   "summary": [
+    "Slack、Notion、Lambdaで自動化。",
+    "iPadでの受け取りによる貸与管理。",
+    "月平均22件の依頼を効率的に処理。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Zenn トレンド",
+   "category": "開発",
+   "title": "2026年、オンプレミスLLMは実務で使えるまでに進化した",
+   "url": "https://zenn.dev/neoai/articles/2832d92c146f4b",
+   "published": "2026-12-31T17:23:38+09:00",
+   "title_ja": "実務で使えるオンプレミスLLMの進化",
+   "summary": [
+    "2026年のオンプレミスLLMの進化。",
+    "コストとセキュリティ課題への対応。",
+    "中型モデルによる実務適用の振り返り。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "BleepingComputer",
+   "category": "セキュリティ",
+   "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+   "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+   "published": "2026-12-31T17:15:23+09:00",
+   "title_ja": "Vimの脆弱性によりOSコマンド実行の恐れ",
+   "summary": [
+    "Vimで細工されたファイルを開くと危険",
+    "LinuxやmacOSで任意のコマンド実行が可能",
+    "エディタのセキュリティアップデートを推奨"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ザイ・オンライン",
+   "category": "株式",
+   "title": "増配を開示した銘柄を利回り順に紹介[2026年12月]配当利回り6.8％の「長栄」、同6.1％で”3期連続”増配予想の「フィードフォースグループ」などに注目！ - 配当【増配・減配】最新ニュース！",
+   "url": "https://diamond.jp/zai/articles/-/1077731",
+   "published": "2026-12-31T17:05:00+09:00",
+   "title_ja": "2026年12月の注目増配銘柄",
+   "summary": [
+    "増配を発表した銘柄を利回り順に紹介。",
+    "長栄やフィードフォース等の銘柄に注目。",
+    "配当利回りや増配予想の詳細を公開。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ザイ・オンライン",
+   "category": "株式",
+   "title": "｢ふるさと納税｣の“駆け込み寄付”には、ふるなびの｢ポイント｣の返礼品がおすすめ！ 有効期限が“無期限”の｢ポイント｣の人気返礼品を発表！【2026年12月版】 - ふるさと納税特産品ランキング",
+   "url": "https://diamond.jp/zai/articles/-/1077580",
+   "published": "2026-12-31T17:00:00+09:00",
+   "title_ja": "ふるさと納税の駆け込み寄付とポイント",
+   "summary": [
+    "ふるなびのポイント返礼品を推奨。",
+    "有効期限が無期限で積み立てが可能。",
+    "年末の駆け込み寄付に便利な活用法。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Zenn トレンド",
+   "category": "開発",
+   "title": "mise が便利だからみんなで使おう",
+   "url": "https://zenn.dev/kariya_mitsuru/articles/14191a1da5b253",
+   "published": "2026-12-31T16:42:46+09:00",
+   "title_ja": "開発環境管理ツール「mise」の活用",
+   "summary": [
+    "Rust製の環境管理ツール「mise」。",
+    "バージョン管理とタスク実行を統合。",
+    "開発ツールの導入・更新を効率化。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ダイヤモンド・オンライン",
+   "category": "経済",
+   "title": "気温8℃の散歩も快適だった！無印良品の「あったか防風パンツ」ほかのパンツの出番がなくなりそう…！《購入レビュー》 - 明日なに着てく？",
+   "url": "https://diamond.jp/articles/-/406763",
+   "published": "2026-12-31T16:31:00+09:00",
+   "title_ja": "無印良品の防風パンツのレビュー",
+   "summary": [
+    "防風裏起毛パンツの機能性を評価。",
+    "冷えを解消する起毛素材の快適さ。",
+    "ゆったりとしたシルエットで実用的。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ダイヤモンド・オンライン",
+   "category": "経済",
+   "title": "想像の3倍贅沢だった…！むさしの森珈琲の「盛りだくさんセット」旨み大爆発でスプーンが止まらない！《実食レビュー》 - 今日のリーマンめし!!",
+   "url": "https://diamond.jp/articles/-/406251",
+   "published": "2026-12-31T16:00:00+09:00",
+   "title_ja": "むさしの森珈琲の季節限定メニュー実食",
+   "summary": [
+    "ずわい蟹のビスク風ドリアをレビュー。",
+    "蟹の香りと贅沢な具材が特徴。",
+    "ご褒美ランチに最適な一品。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ザイ・オンライン",
+   "category": "株式",
+   "title": "【ダイナースクラブカードおすすめ比較(2026年版)】ダイナースクラブカードの16種類のメリットや特典、年会費を比較して、おすすめのカードを詳しく紹介！ - クレジットカード比較",
+   "url": "https://diamond.jp/zai/articles/-/186097",
+   "published": "2026-12-31T15:22:00+09:00",
+   "title_ja": "ダイナースクラブカード16種類の比較",
+   "summary": [
+    "ダイナースクラブカード16種を比較",
+    "年会費や特典、ポイント還元を網羅",
+    "ライフスタイルに合わせたカード選定"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ケータイ Watch",
+   "category": "ガジェット",
+   "title": "[藤岡雅宣の「モバイル技術百景」] スマホへの詐欺電話はなぜ防げない？ 番号偽装やSIM悪用の6経路とiPhone／Android別対策を解説",
+   "url": "https://k-tai.watch.impress.co.jp/docs/column/fujioka/2168593.html",
+   "published": "2026-12-31T13:44:53+09:00",
+   "title_ja": "スマホ詐欺の現状と対策",
+   "summary": [
+    "特殊詐欺の被害額が大幅に増加。",
+    "ニセ警察詐欺の多くがスマホへの電話。",
+    "番号偽装やSIM悪用への対策が急務。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "AIに禁止した言葉がまた出る問題、自作のチェックツールで7割消えた",
+   "url": "https://qiita.com/nogataka/items/c0e892ba919e4d59c3a1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-31T13:34:43+09:00",
+   "title_ja": "AIの禁止ワードを自作ツールで排除",
+   "summary": [
+    "AI出力の禁止語句を制御する手法。",
+    "自作チェックツールによる精度向上。",
+    "文書作成時のルール適用と自動化。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Zenn トレンド",
+   "category": "開発",
+   "title": "大学生エンジニアが2026年を振り返った",
+   "url": "https://zenn.dev/takapom/articles/d223cdb10e5c00",
+   "published": "2026-12-31T13:23:24+09:00",
+   "title_ja": "大学生エンジニアの2026年振り返り",
+   "summary": [
+    "エンジニア活動開始から約1年半の記録。",
+    "学生エンジニアとしての成長と挑戦。",
+    "就活を控える学生へのモチベーション。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "JVN iPedia",
+   "category": "脆弱性",
+   "title": "TrellixのEndpoint Security (HX) Serverにおけるスプーフィングによる認証回避に関する脆弱性",
+   "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050154.html",
+   "published": "2026-12-31T12:13:00+09:00",
+   "title_ja": "Trellix HXの認証回避の脆弱性について",
+   "summary": [
+    "HX 10.0.5における認証バイパスの脆弱性",
+    "ホストヘッダーインジェクションを悪用",
+    "保護された情報への不正アクセスリスク"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "JVN iPedia",
+   "category": "脆弱性",
+   "title": "TrellixのEndpoint Security (HX) Serverにおける代替パスまたはチャネルを使用した認証回避に関する脆弱性",
+   "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050153.html",
+   "published": "2026-12-31T12:13:00+09:00",
+   "title_ja": "Trellix HXの認可制御回避の脆弱性",
+   "summary": [
+    "HX Console 10.0.5の認可制御を回避",
+    "細工されたデータで任意のファイルをアップロード",
+    "リモートからの攻撃によるシステム侵害の恐れ"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "JVN iPedia",
+   "category": "脆弱性",
+   "title": "TrellixのEndpoint Security (HX) Serverにおけるサーバサイドのリクエストフォージェリの脆弱性",
+   "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050152.html",
+   "published": "2026-12-31T12:13:00+09:00",
+   "title_ja": "Trellix HXの脆弱性による任意コマンド実行",
+   "summary": [
+    "Trellix HX Console 10.0.5に脆弱性。",
+    "PDF生成エンドポイントの不備を悪用。",
+    "認証なしで任意のコマンド実行が可能。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "JVN iPedia",
+   "category": "脆弱性",
+   "title": "アップルのHomeView Software等の複数製品における情報漏えいに関する脆弱性",
+   "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050151.html",
+   "published": "2026-12-31T12:13:00+09:00",
+   "title_ja": "Apple製品における機密情報漏えいの脆弱性",
+   "summary": [
+    "HomeViewやiOS等で機密情報漏えいを確認。",
+    "機密のカーネル状態が漏洩する可能性。",
+    "最新版へのアップデートで修正済み。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "JVN iPedia",
+   "category": "脆弱性",
+   "title": "マイクロソフトのMicrosoft Windows 10 1607等の複数製品におけるNULL ポインタデリファレンスに関する脆弱性",
+   "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050150.html",
+   "published": "2026-12-31T12:13:00+09:00",
+   "title_ja": "WindowsのRMCASTにおけるDoS脆弱性",
+   "summary": [
+    "Windows 10 1607等のRMCASTに不具合。",
+    "NULLポインタ参照による脆弱性が存在。",
+    "ネットワーク経由のDoS攻撃の恐れ。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "JVN iPedia",
+   "category": "脆弱性",
+   "title": "マイクロソフトのAzure File Syncにおける重要なリソースに対する不適切なパーミッションの割り当てに関する脆弱性",
+   "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050149.html",
+   "published": "2026-12-31T12:13:00+09:00",
+   "title_ja": "Azure File Syncの権限昇格の脆弱性",
+   "summary": [
+    "リソースへの不適切な権限割り当てを確認。",
+    "認可された攻撃者による権限昇格が可能。",
+    "ローカル環境でのセキュリティリスク。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "JVN iPedia",
+   "category": "脆弱性",
+   "title": "マイクロソフトのAzure Front Doorにおける重要なリソースに対する不適切なパーミッションの割り当てに関する脆弱性",
+   "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050148.html",
+   "published": "2026-12-31T12:13:00+09:00",
+   "title_ja": "Azure Front Doorの権限昇格の脆弱性",
+   "summary": [
+    "重要リソースの権限設定に不備を確認。",
+    "不正な攻撃者による権限昇格の恐れ。",
+    "ネットワーク経由での悪用が可能。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "JVN iPedia",
+   "category": "脆弱性",
+   "title": "アップルのmacOS等の複数製品における境界外読み取りに関する脆弱性",
+   "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050147.html",
+   "published": "2026-12-31T12:13:00+09:00",
+   "title_ja": "macOS等の境界外読み取りの脆弱性",
+   "summary": [
+    "SafariおよびmacOSに脆弱性を確認。",
+    "メモリ保護の不備によりポインタ認証を回避。",
+    "最新版へのアップデートで修正済み。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "JVN iPedia",
+   "category": "脆弱性",
+   "title": "アップルのHomeView Software等の複数製品における権限管理に関する脆弱性",
+   "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050146.html",
+   "published": "2026-12-31T12:13:00+09:00",
+   "title_ja": "Apple製品における権限管理の脆弱性",
+   "summary": [
+    "HomeViewやiOS等の権限管理に不備。",
+    "アプリによる権限昇格の可能性。",
+    "最新版へのアップデートで修正済み。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "JVN iPedia",
+   "category": "脆弱性",
+   "title": "アップルのmacOS等の複数製品における保護メカニズムの不具合に関する脆弱性",
+   "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050145.html",
+   "published": "2026-12-31T12:13:00+09:00",
+   "title_ja": "macOS等のGatekeeper回避の脆弱性",
+   "summary": [
+    "SafariおよびmacOSの保護機能に不備。",
+    "アプリがGatekeeperを回避する恐れ。",
+    "最新版へのアップデートで修正済み。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ITmedia AI+",
+   "category": "AI",
+   "title": "ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？ 8日間の実験で検証した研究",
+   "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004461/",
+   "published": "2026-12-31T12:00:00+09:00",
+   "title_ja": "AIチャットと検索の学習効果を比較検証",
+   "summary": [
+    "AIチャットと検索エンジンの学習効果を比較。",
+    "米大学の研究チームが8日間の実験を実施。",
+    "情報収集と学習への影響を検証した報告。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "東洋経済オンライン",
+   "category": "経済",
+   "title": "｢孤独のすすめ｣は\"強者の論理\"にすぎない 貯金300円､頼れる友もいない…医師･鎌田實氏が｢孤独本ブーム｣に鳴らす警鐘 | ライフ | 東洋経済オンライン",
+   "url": "https://toyokeizai.net/articles/-/968259?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "published": "2026-12-31T12:00:00+09:00",
+   "title_ja": "医師が語る「孤独本ブーム」への警鐘",
+   "summary": [
+    "孤独を推奨する論調に医師が疑問を呈す。",
+    "強者の論理に陥るリスクを指摘。",
+    "望まない孤独を防ぐ視点の重要性。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ダイヤモンド・オンライン",
+   "category": "経済",
+   "title": "日本たばこ産業（JT）の50代後半、支社長級の年収は？【1万件の口コミ情報データ】 - ダイヤモンド・口コミ情報",
+   "url": "https://diamond.jp/articles/-/406873",
+   "published": "2026-12-31T12:00:00+09:00",
+   "title_ja": "JTの支社長級年収データ",
+   "summary": [
+    "JTの50代後半・支社長級の年収を公開。",
+    "口コミ情報に基づく給与データを紹介。",
+    "年収・給与制度に関するアンケート結果。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Zenn トレンド",
+   "category": "開発",
+   "title": "2027年に来るとされるAgent SwarmでOSSを作ってみた話",
+   "url": "https://zenn.dev/holy_fox/articles/agent-swarm-message-board",
+   "published": "2026-12-31T11:57:49+09:00",
+   "title_ja": "Agent Swarmを用いたOSS開発",
+   "summary": [
+    "複数エージェントによる分担開発。",
+    "文脈混入などの課題と解決策。",
+    "自律型エージェントによる開発手法。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "初めてのスクラム開発で一番印象に残ったのは「勇気」だった話",
+   "url": "https://qiita.com/clipnote/items/01ddadb085b38b210594?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-31T11:55:08+09:00",
+   "title_ja": "初めてのスクラム開発で学んだ「勇気」",
+   "summary": [
+    "スクラム開発初体験の振り返り記事",
+    "チーム開発において「勇気」が重要と実感",
+    "開発プロセスを通じたマインドの変化"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "セキュリティ",
+   "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+   "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+   "published": "2026-12-31T11:17:50+09:00",
+   "title_ja": "NSAとCISAが暗号アルゴリズムの移行を要請",
+   "summary": [
+    "P-256とEd25519の利用停止を推奨",
+    "AIの進歩に伴う暗号システムの脆弱性懸念",
+    "2027年末までの移行計画を前倒し"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "東洋経済オンライン",
+   "category": "経済",
+   "title": "あなたの好きな《第九》はどれ？ 大みそかに聴き比べたい､指揮者でこんなに違う｢炎･山･森･海･曙光･迅雷｣の\"名演6選\" | ライフ | 東洋経済オンライン",
+   "url": "https://toyokeizai.net/articles/-/968016?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "published": "2026-12-31T11:00:00+09:00",
+   "title_ja": "指揮者で聴き比べる名曲「第九」6選",
+   "summary": [
+    "指揮者や演奏で変わる第九の魅力を紹介。",
+    "サブスク時代に楽しむ聴き比べの提案。",
+    "名演6選を通じた多角的な鑑賞ガイド。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Investing.com 経済指標",
+   "category": "経済",
+   "title": "中国の製造業活動、12月で3カ月連続の縮小圏維持",
+   "url": "https://jp.investing.com/news/economic-indicators/article-1801166",
+   "published": "2026-12-31T10:47:38+09:00",
+   "title_ja": "中国製造業活動、3カ月連続の縮小",
+   "summary": [
+    "12月の中国製造業活動の動向。",
+    "3カ月連続で縮小圏を維持。",
+    "経済活動の停滞が継続。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ダイヤモンド・オンライン",
+   "category": "経済",
+   "title": "普通の財布に戻れないかも…！しまむらの「高見えミニ財布」お会計がスムーズになって天才！《2026年に買ってよかったもの》 - これ、買ってよかった！",
+   "url": "https://diamond.jp/articles/-/406694",
+   "published": "2026-12-31T10:31:00+09:00",
+   "title_ja": "しまむらの高見えミニ財布レビュー",
+   "summary": [
+    "2026年に買ってよかったミニ財布を紹介。",
+    "フラグメントケース等の利便性を解説。",
+    "会計がスムーズになる実用的なアイテム。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "セキュリティ",
+   "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+   "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+   "published": "2026-12-31T10:18:44+09:00",
+   "title_ja": "Zohoが従業員アカウント侵害による漏洩を確認",
+   "summary": [
+    "ソーシャルエンジニアリングによる不正アクセス",
+    "顧客情報の一部が流出したことを公表",
+    "パスワードや決済情報の流出は否定"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "The Hacker News",
+   "category": "セキュリティ",
+   "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+   "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+   "published": "2026-12-31T10:14:13+09:00",
+   "title_ja": "AI活用ハッカーがHaloPSAのAPIを悪用",
+   "summary": [
+    "AIエージェントを用いたHaloPSAへの攻撃",
+    "脆弱性公開の数週間前にAPIを悪用",
+    "ロシア語圏の攻撃者による活動を観測"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Zenn トレンド",
+   "category": "開発",
+   "title": "神の存在証明に学ぶLeanの活用と限界について",
+   "url": "https://zenn.dev/uzuraming/articles/22b705a5d94195",
+   "published": "2026-12-31T10:02:40+09:00",
+   "title_ja": "Lean言語による論理検証の可能性",
+   "summary": [
+    "論理矛盾を機械的に検証するLean。",
+    "AI駆動開発とBDDへの活用検討。",
+    "自然言語の曖昧さを数式で補完。"
+   ],
+   "summarized": true
+  },
+  {
    "source": "東洋経済オンライン",
    "category": "経済",
    "title": "コーヒー1杯420円で｢何時間いてもOK｣の《無人カフェ》がZ世代に人気…店員もフードもないのに全国75店舗に急拡大の訳（再配信） | ビジネス | 東洋経済オンライン",
@@ -171,6 +997,20 @@
     "2026年に買ってよかったバッグを紹介。",
     "高い収納力と使い勝手の良さが魅力。",
     "どんな服装にも合わせやすいデザイン。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "ITmedia AI+",
+   "category": "AI",
+   "title": "PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか Gensparkの新デバイスを試す",
+   "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004474/",
+   "published": "2026-12-31T10:00:00+09:00",
+   "title_ja": "PC作業を効率化する音声入力デバイス",
+   "summary": [
+    "5つのボタンとマイクを備えた入力デバイス。",
+    "声によるAI操作や議事録作成を支援。",
+    "Gensparkサービスと連携した試用レポート。"
    ],
    "summarized": true
   },
@@ -1015,6 +1855,20 @@
    "summarized": true
   },
   {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "【2026振り返り】エンジニア6年目、できることが増えて悩むことも増えた",
+   "url": "https://qiita.com/poku_log/items/e62e78fd32aaebaaac3d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-31T02:56:13+09:00",
+   "title_ja": "エンジニア6年目の2026年振り返り",
+   "summary": [
+    "社会人6年目のエンジニアの活動。",
+    "業務を通じた成長と悩みへの考察。",
+    "激動の一年を振り返る個人の記録。"
+   ],
+   "summarized": true
+  },
+  {
    "source": "Zenn トレンド",
    "category": "開発",
    "title": "AIでブラウザゲームを作ってみた。戦闘機の3Dモデル生成からCloudflareでの公開まで",
@@ -1039,6 +1893,34 @@
     "実際の予約情報を用いた標的型攻撃。",
     "正規メールを装いカード情報を詐取。",
     "顧客データの流出が疑われる事案。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "Aurora PostgreSQLの監査ログに顧客データを残さないために試したこと",
+   "url": "https://qiita.com/masno_soy/items/053f37ddb277a3be7ea8?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-31T01:24:57+09:00",
+   "title_ja": "Aurora監査ログの顧客データ保護",
+   "summary": [
+    "SQL本文がログに残る課題の対策。",
+    "CloudWatch Logsへの出力設定。",
+    "機密情報の流出を防ぐログ管理。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "Lambda MicroVMsの自動再開を使うときの注意点。止めたあと最初につなぐと、12台すべてでエラーになった",
+   "url": "https://qiita.com/Haradasn/items/890fbdfaca196db9a73c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-31T00:54:36+09:00",
+   "title_ja": "Lambda MicroVMs再開時の注意点",
+   "summary": [
+    "メモリ保持によるVM再開の検証。",
+    "初回接続時のエラー発生リスク。",
+    "AIエージェント運用時の注意点。"
    ],
    "summarized": true
   },
@@ -1239,6 +2121,20 @@
    "summarized": true
   },
   {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "もらった指摘が腑に落ちるまで、時間がかかるという話",
+   "url": "https://qiita.com/aogasuky/items/860bb713478c8d693e25?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-31T00:14:05+09:00",
+   "title_ja": "指摘を糧にするための解釈プロセス",
+   "summary": [
+    "業務上の指摘を咀嚼する重要性。",
+    "セキュリティ製品開発での経験談。",
+    "指摘を自身の糧にするまでの時間。"
+   ],
+   "summarized": true
+  },
+  {
    "source": "The Hacker News",
    "category": "セキュリティ",
    "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
@@ -1323,6 +2219,34 @@
    "summarized": true
   },
   {
+   "source": "Zenn トレンド",
+   "category": "開発",
+   "title": "開発環境現状確認 2026/12",
+   "url": "https://zenn.dev/smartcamp/articles/ee8b50090c294b",
+   "published": "2026-12-30T22:56:34+09:00",
+   "title_ja": "2026年末の開発環境の現状確認",
+   "summary": [
+    "ZedからNeovimへの移行。",
+    "ターミナル環境のRexへの変更。",
+    "AIを活用した設定整備の効率化。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "ループエンジニアリングのコツ。AIに点数で選ばせると、良くなった版を捨ててしまう場合がある",
+   "url": "https://qiita.com/Haradasn/items/7d912498b69c6a7b345c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-30T22:12:44+09:00",
+   "title_ja": "AIループエンジニアリングのコツ",
+   "summary": [
+    "AIによる自己改善ループの検証。",
+    "評価指標による選択の落とし穴。",
+    "自動修正プロセスにおける注意点。"
+   ],
+   "summarized": true
+  },
+  {
    "source": "BleepingComputer",
    "category": "セキュリティ",
    "title": "Webinar: Why protecting passwords is no longer enough",
@@ -1347,6 +2271,20 @@
     "GNU C Libraryの権限昇格の脆弱性。",
     "主要なLinuxディストリビューションに影響。",
     "ローカル攻撃者によるroot権限奪取が可能。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "ElixirChipの鼓動⑦ 2つのデータセンターがElixirChipで動き始める ～君は高速分散データ処理とエッジコンピューティングの未来を見る ～君は高速分散データ処理とエッジコンピューティングの未来を見る",
+   "url": "https://qiita.com/piacerex/items/681239c933d8f81a21d5?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-30T20:51:10+09:00",
+   "title_ja": "ElixirChipによる分散データ処理",
+   "summary": [
+    "データセンターでのElixirChip活用。",
+    "高速分散処理とエッジコンピューティング。",
+    "社会課題解決に向けた技術の進展。"
    ],
    "summarized": true
   },
@@ -1687,6 +2625,34 @@
    "summarized": true
   },
   {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "AIがテストを量産する時代に、どこからテストを書かせるか",
+   "url": "https://qiita.com/ito_kohhh/items/4dc248498671314e5277?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-30T15:45:09+09:00",
+   "title_ja": "AIによるテスト量産時代の品質保証のあり方",
+   "summary": [
+    "AIが実装と同時にテストコードを生成する現状",
+    "自動生成されたテストの信頼性評価が課題",
+    "AI時代のテスト設計と品質担保の考え方"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Qiita 人気記事",
+   "category": "開発",
+   "title": "【React × TypeScript】コンポーネントのpropsで特定ケースのみ付与できる真偽値のpropsを設定する",
+   "url": "https://qiita.com/nagi-0106/items/43f3aa17e35ce5cadf3f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "published": "2026-12-30T15:40:31+09:00",
+   "title_ja": "Reactで特定ケースのみpropsを付与する方法",
+   "summary": [
+    "TypeScriptでReact開発を行う際のTips",
+    "特定の条件時のみpropsを渡す実装手法",
+    "不要なprops記述を省略する構成の紹介"
+   ],
+   "summarized": true
+  },
+  {
    "source": "Investing.com 経済指標",
    "category": "経済",
    "title": "ロシアのサービスPMI、需要低迷で12月は47.6に低下",
@@ -1865,6 +2831,20 @@
     "2インチダイヤモンドウエハの開発に成功。",
     "量産化の目途が立ち販売開始を計画。",
     "ダイヤモンド半導体デバイス向け。"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "Zenn トレンド",
+   "category": "開発",
+   "title": "AI駆動開発をリードする6人と振り返る、激動の2026年",
+   "url": "https://zenn.dev/isamisushi/articles/597133d71880c6",
+   "published": "2026-12-30T13:34:18+09:00",
+   "title_ja": "AI駆動開発をリードする6人の対談",
+   "summary": [
+    "AI駆動開発が変えたエンジニアの仕事。",
+    "OSS開発の高速化と前提の変化。",
+    "激動の2026年を振り返る特別企画。"
    ],
    "summarized": true
   },
@@ -17553,2456 +18533,6 @@
    "summarized": true
   },
   {
-   "source": "The Hacker News",
-   "category": "セキュリティ",
-   "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-   "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-   "published": "2026-12-25T01:02:30+09:00",
-   "title_ja": "PaperCut製品のゼロデイ脆弱性悪用",
-   "summary": [
-    "AI生成攻撃による多段階攻撃を確認",
-    "インターネット公開サーバーが標的",
-    "未修正の脆弱性が悪用されている"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Investing.com 株式市場",
-   "category": "株式",
-   "title": "アジリティ・ロボティクス株が本日急騰した理由とは",
-   "url": "https://jp.investing.com/news/stock-market-news/article-93CH-1798762",
-   "published": "2026-12-25T00:14:55+09:00",
-   "title_ja": "アジリティ・ロボティクス株の急騰",
-   "summary": [
-    "株価急騰の背景を解説。",
-    "市場の注目を集める要因を分析。",
-    "ロボティクス関連の動向。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Investing.com 株式市場",
-   "category": "株式",
-   "title": "クリティカル・メタルズ株が本日下落した理由",
-   "url": "https://jp.investing.com/news/stock-market-news/article-93CH-1798760",
-   "published": "2026-12-25T00:12:28+09:00",
-   "title_ja": "クリティカル・メタルズ株の下落理由",
-   "summary": [
-    "株価下落の要因を整理。",
-    "市場環境や個別材料の影響。",
-    "今後の動向に注目。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Investing.com 株式市場",
-   "category": "株式",
-   "title": "X Energyの株価が本日急騰した理由とは",
-   "url": "https://jp.investing.com/news/stock-market-news/article-93CH-1798758",
-   "published": "2026-12-25T00:10:56+09:00",
-   "title_ja": "X Energyの株価急騰の理由",
-   "summary": [
-    "株価急騰の背景を解説。",
-    "市場の注目を集める要因を分析。",
-    "エネルギー関連の動向。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Investing.com 株式市場",
-   "category": "株式",
-   "title": "エヌビディア株が本日上昇している理由とは",
-   "url": "https://jp.investing.com/news/stock-market-news/article-93CH-1798757",
-   "published": "2026-12-25T00:09:06+09:00",
-   "title_ja": "エヌビディア株が本日上昇している理由",
-   "summary": [
-    "エヌビディアの株価が本日上昇。",
-    "市場動向による価格変動の発生。",
-    "投資家からの注目が集まる状況。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Investing.com 株式市場",
-   "category": "株式",
-   "title": "デル・テクノロジーズ株が本日上昇した理由とは",
-   "url": "https://jp.investing.com/news/stock-market-news/article-93CH-1798756",
-   "published": "2026-12-25T00:07:07+09:00",
-   "title_ja": "デル・テクノロジーズ株が本日上昇した理由",
-   "summary": [
-    "デル・テクノロジーズの株価が上昇。",
-    "本日の市場取引における価格推移。",
-    "株価上昇の背景にある要因の確認。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Investing.com 株式市場",
-   "category": "株式",
-   "title": "オラクル株が本日上昇している理由とは",
-   "url": "https://jp.investing.com/news/stock-market-news/article-93CH-1798755",
-   "published": "2026-12-25T00:05:41+09:00",
-   "title_ja": "オラクル株が本日上昇している理由",
-   "summary": [
-    "オラクルの株価が本日上昇傾向。",
-    "市場における価格変動の発生。",
-    "投資家動向による影響の示唆。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Investing.com 株式市場",
-   "category": "株式",
-   "title": "コインベース株が本日上昇している理由とは",
-   "url": "https://jp.investing.com/news/stock-market-news/article-93CH-1798754",
-   "published": "2026-12-25T00:04:13+09:00",
-   "title_ja": "コインベース株が本日上昇している理由",
-   "summary": [
-    "コインベースの株価が本日上昇。",
-    "市場価格の変動要因の確認。",
-    "取引動向に伴う株価の推移。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Investing.com 株式市場",
-   "category": "株式",
-   "title": "ショッピファイ株が52週高値を更新、アナリストの相次ぐ格上げが追い風",
-   "url": "https://jp.investing.com/news/stock-market-news/article-93CH-1798753",
-   "published": "2026-12-25T00:01:54+09:00",
-   "title_ja": "ショッピファイ株が52週高値を更新",
-   "summary": [
-    "ショッピファイ株が52週高値を更新。",
-    "アナリストによる格上げが追い風。",
-    "市場評価の向上による株価上昇。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ケータイ Watch",
-   "category": "ガジェット",
-   "title": "d払い、1月から全国3地域で還元キャンペーン 最大100％抽選やスタンプ企画",
-   "url": "https://k-tai.watch.impress.co.jp/docs/news/2167828.html",
-   "published": "2026-12-25T00:01:00+09:00",
-   "title_ja": "d払いの地域限定キャンペーン",
-   "summary": [
-    "1月から全国3地域で還元を実施。",
-    "最大100％還元の抽選などを予定。",
-    "スマホ決済の利用促進キャンペーン。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Investing.com 株式市場",
-   "category": "株式",
-   "title": "IREN株が本日上昇した理由とは？",
-   "url": "https://jp.investing.com/news/stock-market-news/article-93CH-1798751",
-   "published": "2026-12-25T00:00:23+09:00",
-   "title_ja": "IREN株が本日上昇した理由",
-   "summary": [
-    "IRENの株価が本日上昇。",
-    "市場取引における価格の変動。",
-    "上昇要因に関する市場の反応。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Zenn トレンド",
-   "category": "開発",
-   "title": "Go 1.28 で答えが変わる、小さな変更の詰め合わせ",
-   "url": "https://zenn.dev/mattn/articles/162d0bfd272384",
-   "published": "2026-12-25T00:00:06+09:00",
-   "title_ja": "Go 1.28でのstrconv.Unquoteの変更点",
-   "summary": [
-    "Go 1.28のリリースノートにおける修正。",
-    "strconv.Unquoteの挙動が一部変更。",
-    "エスケープ文字を含む文字列の処理が正確に。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ケータイ Watch",
-   "category": "ガジェット",
-   "title": "冬のモバイルバッテリー火災に要注意、事故の91.1％が出火――暖房・結露や大掃除の廃棄で",
-   "url": "https://k-tai.watch.impress.co.jp/docs/news/2167793.html",
-   "published": "2026-12-25T00:00:00+09:00",
-   "title_ja": "冬のモバイルバッテリー火災に注意",
-   "summary": [
-    "NITEが冬場のリチウムイオン電池火災へ注意喚起。",
-    "過去5年間の冬期事故の9割超が火災に至る。",
-    "暖房器具や結露、廃棄時の取り扱いに警戒が必要。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ケータイ Watch",
-   "category": "ガジェット",
-   "title": "[てっぱんアプリ！] うっかり消してしまった過去の通知も検索して見つけられる「Saksi」",
-   "url": "https://k-tai.watch.impress.co.jp/docs/column/teppan/2167468.html",
-   "published": "2026-12-25T00:00:00+09:00",
-   "title_ja": "通知履歴を検索できるアプリ「Saksi」",
-   "summary": [
-    "スマホの通知履歴を管理・検索できるアプリ。",
-    "誤って消去した通知も後から確認可能。",
-    "利便性を高める必携ツールとして紹介。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ケータイ Watch",
-   "category": "ガジェット",
-   "title": "[山根康宏の「言っチャイナよ」] 背面画面AIスマホ「HONOR 700」やファーウェイ新ブランド「OSTA」登場――11月の中国5Gスマホ14機種",
-   "url": "https://k-tai.watch.impress.co.jp/docs/column/china/2167318.html",
-   "published": "2026-12-25T00:00:00+09:00",
-   "title_ja": "中国市場の11月5Gスマホ動向",
-   "summary": [
-    "2026年11月に中国で5Gスマホ14機種が発表。",
-    "Huawei、Xiaomi、OPPO、HONOR、vivoが参画。",
-    "背面画面搭載モデルや新ブランドが登場。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Investing.com 株式市場",
-   "category": "株式",
-   "title": "Anthropicの株価が本日52週高値に上昇した理由",
-   "url": "https://jp.investing.com/news/stock-market-news/article-93CH-1798750",
-   "published": "2026-12-24T23:58:16+09:00",
-   "title_ja": "Anthropicの株価が52週高値に上昇",
-   "summary": [
-    "Anthropicの株価が52週高値を記録。",
-    "市場評価の高まりによる上昇。",
-    "株価上昇の背景にある要因の確認。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Publickey",
-   "category": "国内IT",
-   "title": "2026年にPublickeyでよく読まれた記事はどれ？ 年間人気記事トップ10発表！",
-   "url": "https://www.publickey1.jp/blog/26/2026publickey_10.html",
-   "published": "2026-12-24T23:12:18+09:00",
-   "title_ja": "2026年Publickey人気記事トップ10",
-   "summary": [
-    "2026年に読まれた記事の年間ランキングを発表。",
-    "Publickeyの読者から高い関心を集めたトピックを総括。",
-    "IT業界のトレンドを振り返る内容。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "The Hacker News",
-   "category": "セキュリティ",
-   "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-   "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-   "published": "2026-12-24T23:09:37+09:00",
-   "title_ja": "世界300以上の決済ページでカード情報窃取",
-   "summary": [
-    "8カ国300以上の決済ページが標的",
-    "公共料金や税金ポータルも含まれる",
-    "広範囲なカードスキミング攻撃を確認"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Qiita 人気記事",
-   "category": "開発",
-   "title": "学生諸君、Linuxを使うのだ",
-   "url": "https://qiita.com/sorai/items/d2da820de253489d45ea?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-   "published": "2026-12-24T23:07:23+09:00",
-   "title_ja": "学生生活におけるLinux活用のすすめ",
-   "summary": [
-    "Linux環境で大学生活を完結させる手法。",
-    "デュアルブートや仮想環境の活用法。",
-    "ArchLinux等を用いた学習環境の構築。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "The Hacker News",
-   "category": "セキュリティ",
-   "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-   "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-   "published": "2026-12-24T23:06:20+09:00",
-   "title_ja": "AIモデル悪用や大規模ボットネットの脅威",
-   "summary": [
-    "豪政府サイトへの攻撃や情報漏洩が発生",
-    "悪意あるAIモデルリポジトリの脅威",
-    "83カ国に及ぶボットネットを確認"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "BleepingComputer",
-   "category": "セキュリティ",
-   "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-   "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-   "published": "2026-12-24T23:00:43+09:00",
-   "title_ja": "日本KFCで最大1745万件のデータ流出",
-   "summary": [
-    "外部のクラウド分析サービスが侵害",
-    "アプリ利用者の個人情報が流出",
-    "サードパーティ経由のセキュリティ事故"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Qiita 人気記事",
-   "category": "開発",
-   "title": "GitHub Copilot Evals 入門：自作の Agent Skills を VS Code でテストする",
-   "url": "https://qiita.com/shahin0809/items/662f4ddafac261257a78?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-   "published": "2026-12-24T22:51:01+09:00",
-   "title_ja": "GitHub Copilot Evalsによるテスト",
-   "summary": [
-    "GitHub Copilot Evalsを用いたエージェントスキルのテスト。",
-    "VS Code環境で自作スキルの品質を検証する手法。",
-    "DevOpsの最新ツールを活用した開発効率化。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ダイヤモンド・オンライン",
-   "category": "経済",
-   "title": "日産がトヨタとの提携検討の裏でホンダと水面下で進めていた「協業第2弾」の中身、ジリ貧・日産を巡り勃発した“トヨタvsホンダ”の空中争奪戦 - 自動車 “最強産業”の死闘",
-   "url": "https://diamond.jp/articles/-/406913",
-   "published": "2026-12-24T22:14:00+09:00",
-   "title_ja": "日産を巡るトヨタとホンダの争奪戦",
-   "summary": [
-    "日産がトヨタとの提携を検討開始。",
-    "水面下でホンダも資本提携を打診。",
-    "経営難の日産を巡る二強の争い。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Security NEXT",
-   "category": "セキュリティ",
-   "title": "グループ共通のIDサービスに不正アクセス - 学研HD",
-   "url": "https://www.security-next.com/194699",
-   "published": "2026-12-24T22:12:40+09:00",
-   "title_ja": "学研HDの共通IDサービスで不正アクセス",
-   "summary": [
-    "グループ共通会員IDサービスが被害",
-    "不正アクセスにより個人情報が流出",
-    "現在詳細な影響範囲を調査中"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "BleepingComputer",
-   "category": "セキュリティ",
-   "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-   "published": "2026-12-24T22:02:50+09:00",
-   "title_ja": "PaperCutサーバを狙うAI支援攻撃",
-   "summary": [
-    "インターネット公開サーバが標的",
-    "AIツールを用いた複雑な脆弱性攻撃",
-    "NGおよびMFサーバ利用者は注意"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ザイ・オンライン",
-   "category": "株式",
-   "title": "「防災DX」関連銘柄を紹介！ デジタル技術で災害への備えや発災時の情報収集、被災者支援などを支援する「防災DX」は、国も注力する成長必至の重要テーマ！ - 「お宝銘柄」発掘術！",
-   "url": "https://diamond.jp/zai/articles/-/1077488",
-   "published": "2026-12-24T22:00:00+09:00",
-   "title_ja": "成長する「防災DX」関連銘柄",
-   "summary": [
-    "災害対策を支援するデジタル技術。",
-    "国が注力する成長必至のテーマ。",
-    "注目すべき関連銘柄の紹介。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Security NEXT",
-   "category": "セキュリティ",
-   "title": "通販サイトで個人情報流出の可能性、調査を実施 - シヤチハタ",
-   "url": "https://www.security-next.com/194651",
-   "published": "2026-12-24T21:55:31+09:00",
-   "title_ja": "シヤチハタ通販サイトで情報流出の疑い",
-   "summary": [
-    "公式通販サイトへの不正アクセスを確認",
-    "顧客の個人情報流出の可能性あり",
-    "現在被害状況の調査を実施中"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Security NEXT",
-   "category": "セキュリティ",
-   "title": "ファンケルの通販サイト、個人情報が流出",
-   "url": "https://www.security-next.com/194539",
-   "published": "2026-12-24T21:44:00+09:00",
-   "title_ja": "ファンケルオンラインで個人情報流出",
-   "summary": [
-    "通販サイトへの不正アクセスを確認",
-    "会員の個人情報が流出した可能性",
-    "被害状況の調査と対策を実施中"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Security NEXT",
-   "category": "セキュリティ",
-   "title": "アイリスオーヤマ通販サイト、侵害原因はレビュー機能の脆弱性",
-   "url": "https://www.security-next.com/194687",
-   "published": "2026-12-24T21:40:43+09:00",
-   "title_ja": "アイリスプラザ侵害、レビュー機能が悪用",
-   "summary": [
-    "通販サイトへのサイバー攻撃が判明",
-    "レビュー投稿機能の脆弱性を悪用",
-    "不正ファイル設置による侵害を確認"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Qiita 人気記事",
-   "category": "開発",
-   "title": "ExastroのAIアシスタントで脆弱性パッチを適用する手順：組織で決めた事前確認・本処理・事後確認を1本のジョブフローで流す",
-   "url": "https://qiita.com/Exastro-community/items/60db0df888131af78b0d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-   "published": "2026-12-24T21:36:33+09:00",
-   "title_ja": "Exastroで脆弱性パッチ適用を自動化",
-   "summary": [
-    "パッチ適用の前後確認をジョブフローで統合。",
-    "組織の確認ルールをAIエージェントで遵守。",
-    "属人化していた確認作業の標準化。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "INTERNET Watch",
-   "category": "ネットワーク",
-   "title": "GMO、不正アクセス受けた「お名前.com デスクトップクラウド」を終了、希望者には代替サービス提供",
-   "url": "https://internet.watch.impress.co.jp/docs/news/2167862.html",
-   "published": "2026-12-24T21:04:19+09:00",
-   "title_ja": "お名前.comデスクトップクラウド終了",
-   "summary": [
-    "不正アクセスを受けサービス終了を決定",
-    "FX自動売買専用VPSとして提供",
-    "希望者には代替サービスを案内"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Qiita 人気記事",
-   "category": "開発",
-   "title": "ExastroのAIアシスタントで障害時の定番対処を工程ごとに分けて登録し、サーバを足しても同じジョブフローで呼び出す手順",
-   "url": "https://qiita.com/Exastro-community/items/c9e4dd30e88936c7a18f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-   "published": "2026-12-24T20:45:57+09:00",
-   "title_ja": "Exastroで障害対処を自動化する手順",
-   "summary": [
-    "障害時の定番対処を工程ごとに登録。",
-    "サーバ追加時も同じジョブフローで対応可能。",
-    "Playbookの作り直しを減らす運用効率化。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ケータイ Watch",
-   "category": "ガジェット",
-   "title": "「水ダウ」名探偵津田が8日間で662万再生、TVerのバラエティ記録更新",
-   "url": "https://k-tai.watch.impress.co.jp/docs/news/2167789.html",
-   "published": "2026-12-24T20:43:15+09:00",
-   "title_ja": "「水ダウ」名探偵津田が662万再生",
-   "summary": [
-    "TVerで配信中の人気企画が記録を更新。",
-    "配信開始から8日間で662万再生を突破。",
-    "バラエティ番組の見逃し配信として好調。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ITmedia AI+",
-   "category": "AI",
-   "title": "確定申告の準備や旅行も「Muse」におまかせ？ 新たに7社と連携するMeta、日本市場に攻勢",
-   "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004346/",
-   "published": "2026-12-24T20:25:45+09:00",
-   "title_ja": "Meta「Muse」日本市場で攻勢",
-   "summary": [
-    "国内7社と連携し利用シーンを拡大",
-    "App Storeでランキング上位を維持",
-    "自社モデル開発への意欲を表明"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "窓の杜",
-   "category": "Windows",
-   "title": "『PythonとMCPで実装するAIエージェント基盤』などの生成AI関連書籍が読み放題に【読み放題！TechLib新着情報】",
-   "url": "https://forest.watch.impress.co.jp/docs/bookwatch/techlibnew/2167403.html",
-   "published": "2026-12-24T20:14:53+09:00",
-   "title_ja": "TechLibに生成AI関連書籍が追加",
-   "summary": [
-    "AIエージェント基盤の書籍が読み放題",
-    "技術書籍サービスに新着タイトル",
-    "クラウドやコンテナ関連も充実"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "BleepingComputer",
-   "category": "セキュリティ",
-   "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-   "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-   "published": "2026-12-24T19:50:25+09:00",
-   "title_ja": "Windows SMB脆弱性の緩和策公開",
-   "summary": [
-    "SMB署名を回避される未修正の脆弱性",
-    "ファイル操作が可能な深刻なリスク",
-    "Microsoftが緩和策を提示"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ケータイ Watch",
-   "category": "ガジェット",
-   "title": "毎年恒例、サンタさんの追跡がスタート NORADやグーグルなど",
-   "url": "https://k-tai.watch.impress.co.jp/docs/news/2167823.html",
-   "published": "2026-12-24T19:38:01+09:00",
-   "title_ja": "恒例のサンタクロース追跡が開始",
-   "summary": [
-    "GoogleやNORADがサンタ追跡サイトを公開。",
-    "クリスマスイブ恒例のWebサービス。",
-    "サンタの現在位置をリアルタイムで確認可能。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "@IT",
-   "category": "国内IT",
-   "title": "競輪の基幹システムに不正アクセス、全8場の開催順延 「KEIRIN.JP」も停止",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/24/news085.html",
-   "published": "2026-12-24T19:22:00+09:00",
-   "title_ja": "競輪基幹システムへの不正アクセスで順延",
-   "summary": [
-    "競輪の基幹システム「2022VIS」が不正アクセス被害。",
-    "顧客情報漏えいの可能性がありサイトを停止。",
-    "全8場の開催を順延する事態に発展。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Qiita 人気記事",
-   "category": "開発",
-   "title": "AIが書いたコードの説明が読めないので、「読める形」にする skill を作って比べてみた",
-   "url": "https://qiita.com/27am/items/fdef6cceff9d38c28e50?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-   "published": "2026-12-24T19:12:24+09:00",
-   "title_ja": "AI生成コードを「読める形」にする手法",
-   "summary": [
-    "AIが書いたコードの理解に苦慮する課題",
-    "説明を可読化するカスタムスキルを作成",
-    "言語やフレームワークの壁をAIで克服"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ザイ・オンライン",
-   "category": "株式",
-   "title": "フィードフォースグループ、3期連続｢増配｣を発表し、配当利回り8.0％に！ 年間配当額は2年で4倍に急増、2027年5月期は前期比25円増の｢1株あたり40円｣に！ - 配当【増配・減配】最新ニュース！",
-   "url": "https://diamond.jp/zai/articles/-/1077470",
-   "published": "2026-12-24T19:08:00+09:00",
-   "title_ja": "フィードフォースが3期連続増配",
-   "summary": [
-    "配当利回りが8.08%に上昇。",
-    "年間配当を1株40円に修正。",
-    "業績好調による株主還元強化。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "東洋経済オンライン",
-   "category": "経済",
-   "title": "【AIの超進化】数学の“超難問”証明…何がすごい？／社内に“野良AIエージェント”が氾濫する時代に／AIで今後「伸びる」「沈む」企業の差／物理空間を“AI化”する際のボトルネック／日本勢が進むべき道 | ビジネス | 東洋経済オンライン",
-   "url": "https://toyokeizai.net/articles/-/968545?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published": "2026-12-24T19:00:00+09:00",
-   "title_ja": "AIの推論能力向上と今後の課題",
-   "summary": [
-    "数学難問の証明でAIが飛躍",
-    "学習から推論・探索能力へ進化",
-    "物理空間へのAI実装が鍵"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ザイ・オンライン",
-   "category": "株式",
-   "title": "経営巡る報道相次ぐ日産！ LINEヤフーはカカクコムへ買収再提案/日経平均反発【今日の注目株＆日本株市場見通し】「デイリーZAi」12月24日号 - 今日の注目株&相場見通し",
-   "url": "https://diamond.jp/zai/articles/-/1077476",
-   "published": "2026-12-24T19:00:00+09:00",
-   "title_ja": "日産報道と日本株市場の動向",
-   "summary": [
-    "日産の経営を巡る報道が相次ぐ。",
-    "LINEヤフーの買収再提案。",
-    "日経平均は3日ぶりに反発。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "BleepingComputer",
-   "category": "セキュリティ",
-   "title": "MongoDB warns of critical flaw enabling admin password resets",
-   "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-   "published": "2026-12-24T18:49:51+09:00",
-   "title_ja": "MongoDB Ops Managerに深刻な脆弱性",
-   "summary": [
-    "管理者パスワードリセットの脆弱性",
-    "フル管理者権限を奪取されるリスク",
-    "早急なパッチ適用を推奨"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ケータイ Watch",
-   "category": "ガジェット",
-   "title": "電子チケットの「LivePocket」、委託先への不正アクセスで約1040万件のメアドが漏えいの恐れ",
-   "url": "https://k-tai.watch.impress.co.jp/docs/news/2167805.html",
-   "published": "2026-12-24T18:43:21+09:00",
-   "title_ja": "LivePocketで約1040万件のメアド漏洩",
-   "summary": [
-    "メール配信委託先への不正アクセスが発生。",
-    "約1040万件のメールアドレス漏洩の恐れ。",
-    "対象者へ順次通知を実施中。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "The Hacker News",
-   "category": "セキュリティ",
-   "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-   "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-   "published": "2026-12-24T18:24:19+09:00",
-   "title_ja": "Hugging FaceでAI攻撃テストの悪用を確認",
-   "summary": [
-    "AIインフラ標的の攻撃キャンペーンを検知",
-    "40以上のリポジトリで悪意あるコード配布",
-    "モデルファイルやSafeTensorsを悪用"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "The Hacker News",
-   "category": "セキュリティ",
-   "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-   "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-   "published": "2026-12-24T18:24:16+09:00",
-   "title_ja": "Trellix HXでCVSS 10.0の脆弱性悪用",
-   "summary": [
-    "Trellix HXアプライアンスで脆弱性悪用",
-    "認証回避やコマンド実行の深刻な欠陥",
-    "欧州当局が注意喚起と対策を推奨"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ケータイ Watch",
-   "category": "ガジェット",
-   "title": "気象庁、アップル子会社のiTunesとマイクロソフトに天気予報の業務許可",
-   "url": "https://k-tai.watch.impress.co.jp/docs/news/2167794.html",
-   "published": "2026-12-24T18:23:28+09:00",
-   "title_ja": "AppleとMSに天気予報業務を許可",
-   "summary": [
-    "気象庁がApple子会社とMicrosoftを許可。",
-    "予報業務許可事業者として正式に登録。",
-    "両社が独自の天気予報を提供可能に。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ダイヤモンド・オンライン",
-   "category": "経済",
-   "title": "「今回はゲットできた！」「なんて可愛いの〜」紀ノ国屋で即完売した“幻のエコバッグ”が今年も登場！オーロラみたいに輝いてステキすぎる…！《購入レビュー》 - これ、買ってよかった！",
-   "url": "https://diamond.jp/articles/-/406885",
-   "published": "2026-12-24T18:21:00+09:00",
-   "title_ja": "紀ノ国屋の「シャイニーバッグ」",
-   "summary": [
-    "キラキラ輝く生地の限定バッグ。",
-    "紀ノ国屋ロゴ入りの華やかな意匠。",
-    "即完売するほどの人気商品。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "PC Watch",
-   "category": "ガジェット",
-   "title": "LG、Core Ultra 7 355またはRyzen AI 7 450の軽量薄型16/17型ノートPC",
-   "url": "https://pc.watch.impress.co.jp/docs/news/2167821.html",
-   "published": "2026-12-24T18:18:14+09:00",
-   "title_ja": "LG gram Pro新モデルが発売へ",
-   "summary": [
-    "Core Ultra 7やRyzen AI 7搭載モデル。",
-    "16型および17型の軽量ノートPC。",
-    "2027年1月中旬より順次発売予定。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "PC Watch",
-   "category": "ガジェット",
-   "title": "Nextorage、モバイルモニターや半固体バッテリなどアクセサリ5製品",
-   "url": "https://pc.watch.impress.co.jp/docs/news/2167780.html",
-   "published": "2026-12-24T18:17:55+09:00",
-   "title_ja": "Nextorageがアクセサリ5製品を発売",
-   "summary": [
-    "モバイルモニターや充電器などを展開。",
-    "ブランド「N/U」から4カテゴリで発売。",
-    "12月24日より順次販売を開始。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ダイヤモンド・オンライン",
-   "category": "経済",
-   "title": "家族分の処方薬がまるっと入った！しまむら×サンリオの“大人かわいいポーチ”ミニ財布もついて1100円はコスパ凄すぎ…！《購入レビュー》 - これ、買ってよかった！",
-   "url": "https://diamond.jp/articles/-/406574",
-   "published": "2026-12-24T18:06:00+09:00",
-   "title_ja": "しまむら×サンリオのポーチセット",
-   "summary": [
-    "バニティなど3点セットで1100円。",
-    "メイクや薬の収納に便利な構成。",
-    "高いコストパフォーマンスを実現。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "PC Watch",
-   "category": "ガジェット",
-   "title": "サンワサプライ、最大風速40m/sでノズルが4種類付属の電動エアダスター",
-   "url": "https://pc.watch.impress.co.jp/docs/news/2167817.html",
-   "published": "2026-12-24T18:02:07+09:00",
-   "title_ja": "サンワサプライの電動エアダスター",
-   "summary": [
-    "最大風速40m/sのAC電源式モデル。",
-    "4種類のノズルが付属し清掃に最適。",
-    "直販価格5,980円で販売開始。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "窓の杜",
-   "category": "Windows",
-   "title": "未導入フォントを一時的に有効化できるフォント管理ツール「tuna-fonts」v0.6.1 ほか【ダイジェストニュース】",
-   "url": "https://forest.watch.impress.co.jp/docs/digest/2167816.html",
-   "published": "2026-12-24T18:01:54+09:00",
-   "title_ja": "フォント管理ツール「tuna-fonts」",
-   "summary": [
-    "未導入フォントの一時有効化ツール",
-    "v0.6.1へのアップデート",
-    "ダイジェストニュースとして紹介"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "@IT",
-   "category": "国内IT",
-   "title": "「ExcelとCSVでデータ連携」をまだなくせないのはなぜ？ 調査で見えたその原因",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/24/news051.html",
-   "published": "2026-12-24T18:00:00+09:00",
-   "title_ja": "Excel・CSV連携から抜け出せない原因",
-   "summary": [
-    "データ連携の自動化が進まない製造業の現状。",
-    "手作業が残る背景には業務システムの運用形式が影響。",
-    "スリーシェイクの調査から原因を分析。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ダイヤモンド・オンライン",
-   "category": "経済",
-   "title": "アルティウスリンクの40代後半、マネージャー級の年収は？【1万件の口コミ情報データ】 - ダイヤモンド・口コミ情報",
-   "url": "https://diamond.jp/articles/-/406755",
-   "published": "2026-12-24T18:00:00+09:00",
-   "title_ja": "アルティウスリンクの年収データ",
-   "summary": [
-    "40代後半マネージャー級の年収。",
-    "口コミ情報に基づく給与データ。",
-    "アンケートによる実態調査。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "窓の杜",
-   "category": "Windows",
-   "title": "日本語入力「Mozkey」v1.4.0が公開 ～候補ウィンドウ刷新、配色プリセットは26種類／3度の更新で完成度が高まる。打鍵音の再生やローマ字テーブルのプリセット切り替えも",
-   "url": "https://forest.watch.impress.co.jp/docs/news/2167774.html",
-   "published": "2026-12-24T17:57:00+09:00",
-   "title_ja": "日本語入力「Mozkey」v1.4.0公開",
-   "summary": [
-    "候補ウィンドウの刷新と配色追加",
-    "打鍵音再生など機能が充実",
-    "Windows/macOS版を無償公開"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ダイヤモンド・オンライン",
-   "category": "経済",
-   "title": "カードが取り出しやすくて感動…！ダイソーの“ぺたんこ財布”スムーズにお会計できて嬉しい！《2026年に買ってよかった逸品 3選》 - これ、買ってよかった！",
-   "url": "https://diamond.jp/articles/-/406743",
-   "published": "2026-12-24T17:46:00+09:00",
-   "title_ja": "ダイソーの「ぺたんこ財布」",
-   "summary": [
-    "スムーズな会計を実現する財布。",
-    "L型や3つ折りなど形状の多様性。",
-    "使い勝手の良さが評価される逸品。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ザイ・オンライン",
-   "category": "株式",
-   "title": "アールプランナー---新宿ショールームを大幅拡張、首都圏の事業拡大へ大型拠点に刷新 - 最新株式ニュース",
-   "url": "https://diamond.jp/zai/articles/-/1077477",
-   "published": "2026-12-24T17:41:24+09:00",
-   "title_ja": "アールプランナー、新宿に大型拠点開設",
-   "summary": [
-    "新宿ショールームを大幅に拡張・改装。",
-    "2027年春に大型拠点へリニューアル。",
-    "首都圏でのシェア拡大を加速させる。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ITmedia AI+",
-   "category": "AI",
-   "title": "ルネサスがアトムとヒューマノイド向け半導体を開発へ、半導体工場での活用も",
-   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/24/news082.html",
-   "published": "2026-12-24T17:30:00+09:00",
-   "title_ja": "ルネサスとアトム、ヒューマノイド協業",
-   "summary": [
-    "ヒューマノイド向け半導体を共同開発",
-    "半導体製造現場での活用を目指す",
-    "基本合意書を締結し協業を開始"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "AWS What's New",
-   "category": "クラウド",
-   "title": "Amazon RDS now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
-   "published": "2026-12-24T17:30:00+09:00",
-   "title_ja": "Amazon RDSがSQL Server最新更新に対応",
-   "summary": [
-    "最新の累積更新およびGDRをサポート",
-    "SQL Server 2017から2025まで対応",
-    "セキュリティと機能改善を適用可能"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ダイヤモンド・オンライン",
-   "category": "経済",
-   "title": "「あまりにも美味しくて」「しばらく口に入れていたい」ロイヤルホストの“期間限定スイーツ”想像以上に絶品だった！「好きなものがつめつめ」「トップクラスに美味しい」《実食レビュー》 - 今日のリーマンめし!!",
-   "url": "https://diamond.jp/articles/-/406065",
-   "published": "2026-12-24T17:21:00+09:00",
-   "title_ja": "ロイヤルホストの冬限定パフェ",
-   "summary": [
-    "ショコラ仕立てのブリュレパフェ。",
-    "多層的な食感と美しい見た目。",
-    "ファミレスの枠を超える品質。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ダイヤモンド・オンライン",
-   "category": "経済",
-   "title": "「週一で食べてる」「大盛りにして正解」もう普通の牛丼に戻れないよ…2026年に松屋で食べてよかった「感動メニュー」5選 - 今日のリーマンめし!!",
-   "url": "https://diamond.jp/articles/-/405746",
-   "published": "2026-12-24T17:06:00+09:00",
-   "title_ja": "松屋の2026年おすすめメニュー",
-   "summary": [
-    "ブラウンソースハンバーグが人気。",
-    "うな丼など満足度の高いメニュー。",
-    "リピーター続出の絶品5選。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Security NEXT",
-   "category": "セキュリティ",
-   "title": "電子マネー「majica」関連サーバに不正アクセス - ドンキ親会社",
-   "url": "https://www.security-next.com/194602",
-   "published": "2026-12-24T17:01:42+09:00",
-   "title_ja": "ドンキ「majica」関連サーバへ不正アクセス",
-   "summary": [
-    "電子マネーサービス関連サーバが攻撃対象",
-    "パン・パシフィック・インターナショナルが公表",
-    "詳細な被害状況を調査中"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ケータイ Watch",
-   "category": "ガジェット",
-   "title": "KDDIがベトナムでオンライン専用プラン「dayup」を提供開始、日本人も使える“ベトナム版povo”",
-   "url": "https://k-tai.watch.impress.co.jp/docs/news/2167356.html",
-   "published": "2026-12-24T17:00:00+09:00",
-   "title_ja": "KDDIがベトナムで新プラン提供開始",
-   "summary": [
-    "KDDIがベトナムでモバイルブランドを開始。",
-    "現地通信事業者と共同で「dayup」を提供。",
-    "日本人も利用可能なオンライン専用プラン。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ダイヤモンド・オンライン",
-   "category": "経済",
-   "title": "丸紅の大本社長肝いり「戦略プラットフォーム型事業」が失速した理由・Switch2、稼ぎ時の年末商戦なのに拡販できない？・ホンダ・マツダ・SUBARUは「欧州撤退か生産委託」しか道がない!? - ダイヤモンド編集部厳選 必読！今日のニュース3本",
-   "url": "https://diamond.jp/articles/-/406896",
-   "published": "2026-12-24T17:00:00+09:00",
-   "title_ja": "丸紅の戦略事業失速と市場動向",
-   "summary": [
-    "丸紅の戦略事業が中間決算で失速。",
-    "Switch2の年末商戦販売に懸念。",
-    "自動車メーカーの欧州戦略に課題。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ダイヤモンド・オンライン",
-   "category": "経済",
-   "title": "巻き返しの「鎌倉学園」「逗子開成」、「日本女子大附属」4つ目の入試回、波乱必至の横浜山手女子4校！神奈川男女別学校【首都圏中学入試2027】 - 新時代「受験」展望と検証",
-   "url": "https://diamond.jp/articles/-/405829",
-   "published": "2026-12-24T17:00:00+09:00",
-   "title_ja": "2027年神奈川県中学入試の展望",
-   "summary": [
-    "入試内容変更による影響を分析。",
-    "男女別学校の動向を重点解説。",
-    "過去の入試結果に基づく予測。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ザイ・オンライン",
-   "category": "株式",
-   "title": "エヌビディアの株価は一時半値に！ AI時代に生き残る企業の条件とは？ 企業の「ブランド力」と「エコシステム」に注目！ - 成長する米国＆世界に投資する最強のFIRE計画（プロジェクト）",
-   "url": "https://diamond.jp/zai/articles/-/1077445",
-   "published": "2026-12-24T17:00:00+09:00",
-   "title_ja": "AI時代に勝ち残る企業の条件とは",
-   "summary": [
-    "AIサービスのコモディティ化を懸念。",
-    "模倣困難なブランド力とエコシステム。",
-    "AI時代の強みを持つ企業への注目。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ザイ・オンライン",
-   "category": "株式",
-   "title": "AI・半導体関連株が買い戻される - 最新株式ニュース",
-   "url": "https://diamond.jp/zai/articles/-/1077475",
-   "published": "2026-12-24T16:51:25+09:00",
-   "title_ja": "AI・半導体関連株が買い戻される",
-   "summary": [
-    "米国市場の流れを受け東京市場も反発。",
-    "AI・半導体関連銘柄が上昇を牽引。",
-    "日経平均は一時61,000円台を回復。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "窓の杜",
-   "category": "Windows",
-   "title": "スクリーンショット共有サービス「Gyazo」、デスクトップアプリ（Windows/Mac）が改善／アップロードの進捗確認・キャンセルなど、細かい使い勝手をブラッシュアップ",
-   "url": "https://forest.watch.impress.co.jp/docs/news/2167673.html",
-   "published": "2026-12-24T16:50:00+09:00",
-   "title_ja": "Gyazoデスクトップアプリ改善",
-   "summary": [
-    "アップロード状況の確認が可能に",
-    "キャプチャーのキャンセル機能追加",
-    "細かい使い勝手をブラッシュアップ"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Car Watch",
-   "category": "車",
-   "title": "ランクルBASE、SCION BY TOYOTAのコンセプトモデル「SxS Concept」を東京オートサロン2027で日本初公開",
-   "url": "https://car.watch.impress.co.jp/docs/news/2167767.html",
-   "published": "2026-12-24T16:39:56+09:00",
-   "title_ja": "ランクルBASEが東京オートサロン出展",
-   "summary": [
-    "東京オートサロン2027への出展を発表。",
-    "コンセプトモデル「SxS Concept」を公開。",
-    "2027年1月15日より開催。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ケータイ Watch",
-   "category": "ガジェット",
-   "title": "「メルカリモバイル」サービス終了へ",
-   "url": "https://k-tai.watch.impress.co.jp/docs/news/2167771.html",
-   "published": "2026-12-24T16:34:50+09:00",
-   "title_ja": "「メルカリモバイル」サービス終了へ",
-   "summary": [
-    "MVNOサービスを2027年6月末で終了。",
-    "新規契約の受付は既に停止済み。",
-    "既存ユーザー向けの終了告知。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ケータイ Watch",
-   "category": "ガジェット",
-   "title": "楽天銀行、1年もの円定期預金の特別金利を年1.90％に引き上げ",
-   "url": "https://k-tai.watch.impress.co.jp/docs/news/2167697.html",
-   "published": "2026-12-24T16:34:48+09:00",
-   "title_ja": "楽天銀行が円定期預金金利を1.90%へ",
-   "summary": [
-    "冬のボーナスキャンペーンの金利を引き上げ。",
-    "1年もの円定期預金が年1.90%に。",
-    "2027年2月19日までの預け入れが対象。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ザイ・オンライン",
-   "category": "株式",
-   "title": "（まとめ）日経平均は418円高の60,615円で反発 米中貿易戦争の休戦延長が材料視されるも後場は伸び悩み - 市況概況 - 株式レポート",
-   "url": "https://diamond.jp/zai/articles/-/1077489",
-   "published": "2026-12-24T16:28:00+09:00",
-   "title_ja": "日経平均は418円高で反発",
-   "summary": [
-    "米中貿易戦争の休戦延長が好感。",
-    "寄り付き後に高値を更新する展開。",
-    "後場は戻り待ちの売りで伸び悩み。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Car Watch",
-   "category": "車",
-   "title": "HKS、ドラッグレース車両「HKS DRAG R33 GT-R」を新東名 NEOPASA駿河湾沼津（下り）に展示",
-   "url": "https://car.watch.impress.co.jp/docs/news/2167757.html",
-   "published": "2026-12-24T16:18:18+09:00",
-   "title_ja": "HKSのドラッグレース車両を展示",
-   "summary": [
-    "新東名NEOPASA駿河湾沼津で展示",
-    "車両はHKS DRAG R33 GT-R",
-    "2026年12月23日から3月末まで予定"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ザイ・オンライン",
-   "category": "株式",
-   "title": "学情---「Ｒｅ就活エージェント」の26年10月期決定数は前期比120.0％ - 最新株式ニュース",
-   "url": "https://diamond.jp/zai/articles/-/1077473",
-   "published": "2026-12-24T16:16:15+09:00",
-   "title_ja": "学情の転職支援、決定数が前期比増",
-   "summary": [
-    "「Re就活エージェント」の事業進捗。",
-    "26年10月期の決定数は前期比120%。",
-    "ヤングキャリア層の支援を継続。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Zenn トレンド",
-   "category": "開発",
-   "title": "育児を手助けする AI エージェントを作成してみた",
-   "url": "https://zenn.dev/yutakon/articles/2cf328e57dd785",
-   "published": "2026-12-24T16:08:37+09:00",
-   "title_ja": "育児と家事を支援するAIエージェント作成",
-   "summary": [
-    "育児や家事の合間に自分の時間を作るためのツール。",
-    "育児記録やカレンダー、家事情報を統合して判断。",
-    "AIエージェントによるタスク管理の自動化。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ケータイ Watch",
-   "category": "ガジェット",
-   "title": "エリクソン、6G契約は2032年に5億9000万件の予測 日本など先行導入の見込み",
-   "url": "https://k-tai.watch.impress.co.jp/docs/news/2167712.html",
-   "published": "2026-12-24T16:03:22+09:00",
-   "title_ja": "エリクソン、6G契約は2032年に5億件超",
-   "summary": [
-    "最新のモビリティレポート日本語版を公開。",
-    "2032年までに6G契約が5.9億件に達する予測。",
-    "日本などでの先行導入を見込む。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "窓の杜",
-   "category": "Windows",
-   "title": "あなたの『Amazon Kindle Paperwhite』は最新モデルへの買い替え時？ 歴代モデル徹底比較【山口真弘のおすすめ読書タブレット比較】",
-   "url": "https://forest.watch.impress.co.jp/docs/bookwatch/tabletrecom/2166698.html",
-   "published": "2026-12-24T16:02:00+09:00",
-   "title_ja": "Kindle Paperwhite歴代比較",
-   "summary": [
-    "電子書籍端末の歴史を振り返る",
-    "ハイエンドモデルとしての位置づけ",
-    "最新モデルへの買い替えを検討"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "東洋経済オンライン",
-   "category": "経済",
-   "title": "｢働いて､働いて…｣宣言から1年余､高市首相はなぜ\"正式会見\"を避けたのか？ ｢12分会見｣に透ける官邸\"内向き志向\"の是非 | 政治・経済・投資 | 東洋経済オンライン",
-   "url": "https://toyokeizai.net/articles/-/968511?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published": "2026-12-24T16:00:00+09:00",
-   "title_ja": "高市首相の会見姿勢を問う",
-   "summary": [
-    "臨時国会後の会見時間を検証",
-    "官邸の内向き志向を指摘",
-    "正式会見を避ける姿勢への疑問"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ザイ・オンライン",
-   "category": "株式",
-   "title": "日産自、エスコン、河西工など - 最新株式ニュース",
-   "url": "https://diamond.jp/zai/articles/-/1077471",
-   "published": "2026-12-24T15:58:52+09:00",
-   "title_ja": "日産自、トヨタとエンジン提携交渉",
-   "summary": [
-    "トヨタとエンジン分野での提携を交渉。",
-    "HV向けシステムの供給を視野に入れる。",
-    "ホンダとの統合協議再開の報道も。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ケータイ Watch",
-   "category": "ガジェット",
-   "title": "iPhone「古いiOSでは広告表示だけで感染する」恐れあり、その手法を整理する",
-   "url": "https://k-tai.watch.impress.co.jp/docs/news/2167704.html",
-   "published": "2026-12-24T15:53:23+09:00",
-   "title_ja": "古いiOSの脆弱性を突く広告攻撃に注意",
-   "summary": [
-    "古いiOSで広告表示のみで感染する手口を確認。",
-    "リンクタップ不要の脆弱性が悪用される。",
-    "セキュリティ企業が攻撃手法を公開。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Car Watch",
-   "category": "車",
-   "title": "ダイハツ、東京オートサロン2027出展概要 「わたしにダイハツメイ博」をテーマに“感謝とおもろさ・元気さ”を表現",
-   "url": "https://car.watch.impress.co.jp/docs/news/2167729.html",
-   "published": "2026-12-24T15:51:30+09:00",
-   "title_ja": "ダイハツ、東京オートサロン2027出展",
-   "summary": [
-    "幕張メッセで2027年1月開催",
-    "トヨタ自動車と共同で北ホールに出展",
-    "感謝とおもろさ・元気さを表現"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "PC Watch",
-   "category": "ガジェット",
-   "title": "Thunderbolt 5対応で4Kよりも横に広い！39.7型湾曲ウルトラワイドモニター",
-   "url": "https://pc.watch.impress.co.jp/docs/news/2167752.html",
-   "published": "2026-12-24T15:49:10+09:00",
-   "title_ja": "Thunderbolt 5対応の湾曲モニター",
-   "summary": [
-    "39.7型5K2Kのウルトラワイド液晶。",
-    "Thunderbolt 5接続に対応。",
-    "2027年2月下旬発売予定で予約開始。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Security NEXT",
-   "category": "セキュリティ",
-   "title": "IBMの認証基盤に脆弱性 - 64件が「クリティカル」相当",
-   "url": "https://www.security-next.com/194667",
-   "published": "2026-12-24T15:33:28+09:00",
-   "title_ja": "IBM認証基盤に深刻な脆弱性",
-   "summary": [
-    "IBM Verify Identity Access等で脆弱性確認",
-    "複数の深刻な脆弱性に対処済み",
-    "該当製品利用者は早急なアップデートを推奨"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "The Hacker News",
-   "category": "セキュリティ",
-   "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-   "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-   "published": "2026-12-24T15:32:03+09:00",
-   "title_ja": "Windows SMBに未修正の脆弱性",
-   "summary": [
-    "SMB署名を回避可能な未修正の欠陥",
-    "通信の改ざんやファイル削除の恐れ",
-    "認証なしでセッション操作が可能"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ケータイ Watch",
-   "category": "ガジェット",
-   "title": "ソラコム、グループの契約回線数が1100万に",
-   "url": "https://k-tai.watch.impress.co.jp/docs/news/2167691.html",
-   "published": "2026-12-24T15:24:53+09:00",
-   "title_ja": "ソラコムの契約回線数が1100万突破",
-   "summary": [
-    "グループ全体の契約回線数が1100万に到達。",
-    "今年1月に900万、7月に1000万を達成。",
-    "IoT回線需要の拡大が継続。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ザイ・オンライン",
-   "category": "株式",
-   "title": "システム ディ---学校法人関西学院に『規程管理システム』を導入、大規模学校法人へ展開 - 最新株式ニュース",
-   "url": "https://diamond.jp/zai/articles/-/1077469",
-   "published": "2026-12-24T15:17:10+09:00",
-   "title_ja": "システムディ、関西学院に規程管理導入",
-   "summary": [
-    "学校法人関西学院へ規程管理システム導入。",
-    "約900本の規程管理を効率化。",
-    "修正反映の迅速化と編集負担を軽減。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ザイ・オンライン",
-   "category": "株式",
-   "title": "稀元素---大幅続伸、レアアース関連株への関心高まり - 最新株式ニュース",
-   "url": "https://diamond.jp/zai/articles/-/1077468",
-   "published": "2026-12-24T15:11:38+09:00",
-   "title_ja": "レアアース輸出制限検討で関連株上昇",
-   "summary": [
-    "中国の輸出制限検討が材料視される。",
-    "代替材料開発の稀元素などが注目。",
-    "レアアース関連銘柄への関心が高まる。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "窓の杜",
-   "category": "Windows",
-   "title": "自薦もできた「Chrome ウェブストア」の［おすすめ］バッジ廃止、編集チームが選ぶ方式に／ユーザーデータの申告もより明確化。旧API「v1」は2027年6月30日で終了",
-   "url": "https://forest.watch.impress.co.jp/docs/news/2167640.html",
-   "published": "2026-12-24T15:01:00+09:00",
-   "title_ja": "Chromeウェブストアの仕様変更",
-   "summary": [
-    "おすすめバッジを廃止し編集選定方式へ移行",
-    "ユーザーデータ申告の明確化を実施",
-    "旧API「v1」は2027年6月末で終了"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "The Hacker News",
-   "category": "セキュリティ",
-   "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-   "published": "2026-12-24T14:48:28+09:00",
-   "title_ja": "Quantum CatDVのゼロデイ脆弱性悪用",
-   "summary": [
-    "CISAがKEVカタログに脆弱性を追加",
-    "管理者アカウント作成等の深刻な欠陥",
-    "実際の攻撃で悪用が確認済み"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ダイヤモンド・オンライン",
-   "category": "経済",
-   "title": "だから星乃珈琲店は大炎上した…公式SNSに投稿した「謝罪文」がもっと燃えたワケ - 情報戦の裏側",
-   "url": "https://diamond.jp/articles/-/406866",
-   "published": "2026-12-24T14:45:00+09:00",
-   "title_ja": "星乃珈琲店炎上と謝罪文の教訓",
-   "summary": [
-    "SNS投稿がきっかけの炎上事例。",
-    "不適切な謝罪文が反発を招く要因。",
-    "企業が取るべき対応の境界線。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ザイ・オンライン",
-   "category": "株式",
-   "title": "出来高変化率ランキング（14時台）～エスコン、ボードルアなどがランクイン - 最新株式ニュース",
-   "url": "https://diamond.jp/zai/articles/-/1077467",
-   "published": "2026-12-24T14:44:26+09:00",
-   "title_ja": "出来高変化率ランキングに注目銘柄",
-   "summary": [
-    "直近5日平均と当日の出来高を比較。",
-    "市場参加者の関心傾向を可視化。",
-    "ボードルアなどが上位にランクイン。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ザイ・オンライン",
-   "category": "株式",
-   "title": "ノースサンド---大幅反発、22日には国内証券が目標株価引き上げ - 最新株式ニュース",
-   "url": "https://diamond.jp/zai/articles/-/1077466",
-   "published": "2026-12-24T14:43:31+09:00",
-   "title_ja": "ノースサンド、目標株価引き上げ",
-   "summary": [
-    "証券会社が目標株価を5900円へ修正。",
-    "コンサルタント採用が好調に推移。",
-    "通期の採用計画超過の可能性が高い。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Car Watch",
-   "category": "車",
-   "title": "小糸製作所、JAXAと月面探査用有人与圧ローバー向けLiDARの試作に着手 2030年代前半の月面探査ミッション投入を目指す",
-   "url": "https://car.watch.impress.co.jp/docs/news/2167680.html",
-   "published": "2026-12-24T14:40:21+09:00",
-   "title_ja": "小糸製作所、月面探査用LiDAR開発",
-   "summary": [
-    "JAXAと有人与圧ローバー向け契約",
-    "LiDARの試作開発に着手",
-    "2030年代前半のミッション投入目指す"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ザイ・オンライン",
-   "category": "株式",
-   "title": "河西工---大幅反発、日産の株価上昇が刺激に - 最新株式ニュース",
-   "url": "https://diamond.jp/zai/articles/-/1077465",
-   "published": "2026-12-24T14:30:08+09:00",
-   "title_ja": "河西工、日産の提携報道で反発",
-   "summary": [
-    "日産が筆頭株主で売上の過半を占める。",
-    "日産の提携交渉による業績期待が波及。",
-    "部品メーカーとしてプラス効果を意識。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ザイ・オンライン",
-   "category": "株式",
-   "title": "YEデジタル---反発、第3四半期減益率拡大も目先の悪材料出尽くし感 - 最新株式ニュース",
-   "url": "https://diamond.jp/zai/articles/-/1077464",
-   "published": "2026-12-24T14:27:53+09:00",
-   "title_ja": "YEデジタル、減益も悪材料出尽くし",
-   "summary": [
-    "第3四半期は前年同期比で減益。",
-    "下方修正済みのため想定内の反応。",
-    "目先の悪材料出尽くし感が広がる。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ザイ・オンライン",
-   "category": "株式",
-   "title": "高千穂交---海外先端セキュリティの目利きと技術力に強み、サイバー・サブスク伸長で上期最高益 - 最新株式ニュース",
-   "url": "https://diamond.jp/zai/articles/-/1077463",
-   "published": "2026-12-24T14:26:21+09:00",
-   "title_ja": "高千穂交易、セキュリティ事業が好調",
-   "summary": [
-    "海外先端機器の導入・保守を行う技術商社。",
-    "入退室管理やサイバー対策が伸長。",
-    "上期最高益を達成する技術力と目利き。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "窓の杜",
-   "category": "Windows",
-   "title": "ファイル暗号化アプリ「アタッシェケース」に姉妹作、暗号化仮想ドライブを作るアプリが登場／その名も「アタッシェケースドライブ」、Windows/macOSで相互利用が可能",
-   "url": "https://forest.watch.impress.co.jp/docs/news/2167572.html",
-   "published": "2026-12-24T14:15:00+09:00",
-   "title_ja": "暗号化仮想ドライブ作成アプリが登場",
-   "summary": [
-    "アタッシェケースの姉妹作が登場",
-    "PC上に鍵付きの仮想ドライブを作成可能",
-    "WindowsとmacOS間での相互利用に対応"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ザイ・オンライン",
-   "category": "株式",
-   "title": "パイオラックス---グローブボックス用エアダンパーで世界シェアNo.1、PBR0.5倍台かつ配当利回り6％超 - 最新株式ニュース",
-   "url": "https://diamond.jp/zai/articles/-/1077462",
-   "published": "2026-12-24T14:06:46+09:00",
-   "title_ja": "パイオラックス、自動車部品で強み",
-   "summary": [
-    "ファスナーや開閉機構部品のメーカー。",
-    "グローブボックス用ダンパーで世界首位。",
-    "金属と樹脂の両方を扱う事業基盤。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Car Watch",
-   "category": "車",
-   "title": "トヨタ、「セリカ」のWRC参戦車を東京オートサロン2027で世界初公開",
-   "url": "https://car.watch.impress.co.jp/docs/news/2167695.html",
-   "published": "2026-12-24T14:04:34+09:00",
-   "title_ja": "トヨタ、新型ラリー車を世界初公開",
-   "summary": [
-    "東京オートサロン2027で公開",
-    "GR Celica Rally1を発表",
-    "2027年WRC参戦車両"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ザイ・オンライン",
-   "category": "株式",
-   "title": "ＮＲＩ---反発、AX時代の中心銘柄と評価して国内証券が買い推奨 - 最新株式ニュース",
-   "url": "https://diamond.jp/zai/articles/-/1077461",
-   "published": "2026-12-24T14:03:30+09:00",
-   "title_ja": "NRI、AX時代の中心銘柄として推奨",
-   "summary": [
-    "証券会社が新規に買い推奨を付与。",
-    "AI組み込みサービスで利益成長を見込む。",
-    "他のSIerを上回る成長性に期待。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ザイ・オンライン",
-   "category": "株式",
-   "title": "ｅｓｔｉｅ---ストップ高、26年12月期通期業績予想を上方修正 - 最新株式ニュース",
-   "url": "https://diamond.jp/zai/articles/-/1077460",
-   "published": "2026-12-24T13:56:36+09:00",
-   "title_ja": "ｅｓｔｉｅ、業績予想を上方修正",
-   "summary": [
-    "26年12月期の営業利益予想を増額。",
-    "純利益は赤字から黒字へ転換見込み。",
-    "AI活用による事業成長が寄与。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ザイ・オンライン",
-   "category": "株式",
-   "title": "イノバセル---底堅い、細胞治療製品ICEF15の米国患者スクリーニングを開始 - 最新株式ニュース",
-   "url": "https://diamond.jp/zai/articles/-/1077459",
-   "published": "2026-12-24T13:54:22+09:00",
-   "title_ja": "イノバセル、細胞治療の試験進展",
-   "summary": [
-    "細胞治療製品の米国試験を開始。",
-    "患者スクリーニングを順次実施。",
-    "全症例の組入れ完了を目指す。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ケータイ Watch",
-   "category": "ガジェット",
-   "title": "Back Market、スマホなどの買取額に1500円上乗せ 1台1万5000円以上で",
-   "url": "https://k-tai.watch.impress.co.jp/docs/news/2167635.html",
-   "published": "2026-12-24T13:50:37+09:00",
-   "title_ja": "Back Marketで買取額上乗せを実施",
-   "summary": [
-    "スマホ買取で1500円の上乗せキャンペーン。",
-    "1台1万5000円以上の買取が対象。",
-    "2027年1月11日までの期間限定。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Qiita 人気記事",
-   "category": "開発",
-   "title": "エージェント Skills の供給網攻撃：入れる前に確認する項目",
-   "url": "https://qiita.com/shahin0809/items/42973bdf4a589a425672?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-   "published": "2026-12-24T13:50:01+09:00",
-   "title_ja": "AIエージェントのスキル供給網攻撃対策",
-   "summary": [
-    "AIエージェントが利用するスキルの安全性確保が重要。",
-    "外部から導入するスキルに対する検証項目の策定。",
-    "DevOps環境におけるセキュリティリスクの低減。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ITmedia ビジネスオンライン",
-   "category": "経済",
-   "title": "ソフトバンク、聴覚障害のある社員に「スマートグラス」配布 “わずか2カ月”で実装できたワケ",
-   "url": "https://www.itmedia.co.jp/business/articles/2612/24/news053.html",
-   "published": "2026-12-24T13:50:00+09:00",
-   "title_ja": "ソフトバンクのスマートグラス導入",
-   "summary": [
-    "聴覚障害社員向けに端末を配布。",
-    "独自アプリを2カ月で開発・実装。",
-    "セキュリティの壁を突破。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ケータイ Watch",
-   "category": "ガジェット",
-   "title": "グーグル、Gemini連続投入の舞台裏を公開 「Neon」が「Carbon」より優れる場面も",
-   "url": "https://k-tai.watch.impress.co.jp/docs/news/2167667.html",
-   "published": "2026-12-24T13:49:28+09:00",
-   "title_ja": "GoogleがGemini開発の舞台裏を公開",
-   "summary": [
-    "AIモデル開発手法や検証体制を公開。",
-    "10万人超のエンジニアによる実戦投入。",
-    "AIエージェントの安全設計を解説。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Car Watch",
-   "category": "車",
-   "title": "ビーウィズ、新店舗「調音施工スタジオ熊本」オープン",
-   "url": "https://car.watch.impress.co.jp/docs/news/2167671.html",
-   "published": "2026-12-24T13:33:45+09:00",
-   "title_ja": "ビーウィズ、熊本に新スタジオ開設",
-   "summary": [
-    "調音施工スタジオ熊本がオープン",
-    "走行音静粛化プログラムの認定店",
-    "ネットワーク拡大の一環"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "PC Watch",
-   "category": "ガジェット",
-   "title": "Windows 11の軽量化は続く。性能/メモリの次の改善は2027年1月に",
-   "url": "https://pc.watch.impress.co.jp/docs/news/2167654.html",
-   "published": "2026-12-24T13:06:29+09:00",
-   "title_ja": "Windows 11の性能改善が継続",
-   "summary": [
-    "性能とメモリ使用量の最適化を継続。",
-    "2027年1月のInsiderビルドで実施。",
-    "さらなる軽量化に向けた取り組み。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "窓の杜",
-   "category": "Windows",
-   "title": "ハードウェアモニター「HWiNFO64 8.70」、データを配信するローカルWebサーバーを搭載／他のデバイスからもセンサーを監視。コマンドやAIエージェント連携にも期待",
-   "url": "https://forest.watch.impress.co.jp/docs/news/2167528.html",
-   "published": "2026-12-24T13:05:00+09:00",
-   "title_ja": "HWiNFO64がREST APIに対応",
-   "summary": [
-    "センサー情報を配信するWebサーバーを搭載",
-    "HTTP/HTTPS経由でデータ取得が可能",
-    "外部デバイスやAIエージェント連携に期待"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ケータイ Watch",
-   "category": "ガジェット",
-   "title": "povo、年末年始トッピングを提供 「歳末SALE」「福袋」「povoガチャ おみくじ」など",
-   "url": "https://k-tai.watch.impress.co.jp/docs/news/2167646.html",
-   "published": "2026-12-24T13:01:52+09:00",
-   "title_ja": "povoが年末年始の限定トッピング提供",
-   "summary": [
-    "期間限定で年末年始向けトッピングを提供。",
-    "セールや福袋、ガチャ企画などを実施。",
-    "2027年1月5日までの期間限定。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Qiita 人気記事",
-   "category": "開発",
-   "title": "GeminiはExcelやPowerPointをそのまま読めるのか？PDFに変換した場合と比べてみた",
-   "url": "https://qiita.com/y-miyake/items/c147793e293dfc984f54?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-   "published": "2026-12-24T13:01:41+09:00",
-   "title_ja": "GeminiでExcel・PPTを直接読み込む検証",
-   "summary": [
-    "PDF変換なしでOfficeファイルを直接読み込み。",
-    "Gemini APIアップデートによる機能向上。",
-    "前処理を省略したLLM活用の可能性。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "@IT",
-   "category": "国内IT",
-   "title": "Windows 11とWindows Server 2025で「アプリを検索できない」問題 原因と回避策は？",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/24/news044.html",
-   "published": "2026-12-24T13:00:00+09:00",
-   "title_ja": "Win11・Server 2025のアプリ検索不具合",
-   "summary": [
-    "特定の条件下でアプリが検索できなくなる問題。",
-    "発生条件と管理者がとるべき暫定回避策を解説。",
-    "対象OSはWindows 11およびServer 2025。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ダイヤモンド・オンライン",
-   "category": "経済",
-   "title": "第一三共の50代後半、リードアソシエ級の年収は？【1万件の口コミ情報データ】 - ダイヤモンド・口コミ情報",
-   "url": "https://diamond.jp/articles/-/404133",
-   "published": "2026-12-24T13:00:00+09:00",
-   "title_ja": "第一三共の年収データ",
-   "summary": [
-    "50代後半リードアソシエ級の年収。",
-    "口コミ情報に基づく給与データ。",
-    "アンケートによる実態調査。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Car Watch",
-   "category": "車",
-   "title": "スズキの軽乗用EV「e SKY」に日本製鉄のハイテン 従来からエプロンサイドメンバーを15％、フロントバンパーメンバーを21％軽量化",
-   "url": "https://car.watch.impress.co.jp/docs/news/2167653.html",
-   "published": "2026-12-24T12:57:35+09:00",
-   "title_ja": "スズキ新型EVに日本製鉄のハイテン",
-   "summary": [
-    "新型軽EV「e SKY」に採用",
-    "高張力鋼板で車体を軽量化",
-    "衝突安全性能と軽量化を両立"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Car Watch",
-   "category": "車",
-   "title": "ホシノインパル、「エルグランド」「フェアレディZ」「キックス」の新作エアロ装着車を東京オートサロン2027で初披露",
-   "url": "https://car.watch.impress.co.jp/docs/news/2167645.html",
-   "published": "2026-12-24T12:51:29+09:00",
-   "title_ja": "ホシノインパル、新作エアロを披露",
-   "summary": [
-    "東京オートサロン2027に出展",
-    "エルグランド等の新作エアロ装着車",
-    "3モデルのカスタムカーを初披露"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "@IT",
-   "category": "国内IT",
-   "title": "暗号が破られる日は想定より早い？ Microsoftが「耐量子暗号」への移行を加速",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/24/news046.html",
-   "published": "2026-12-24T12:45:00+09:00",
-   "title_ja": "Microsoftが耐量子暗号への移行を加速",
-   "summary": [
-    "耐量子暗号への移行目標を2027年末に前倒し。",
-    "量子コンピュータの進化とAIによる攻撃リスクに対応。",
-    "製品・サービスのセキュリティ強化を急ぐ。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ケータイ Watch",
-   "category": "ガジェット",
-   "title": "ドコモSMTBネット銀行、iOS 18.7.7未満でアプリの提供終了 24日から",
-   "url": "https://k-tai.watch.impress.co.jp/docs/news/2167477.html",
-   "published": "2026-12-24T12:33:50+09:00",
-   "title_ja": "ドコモSMTBネット銀行がアプリ対応終了",
-   "summary": [
-    "古いiOS環境でのアプリ提供を順次終了。",
-    "iOS 18.7.7未満の端末が対象。",
-    "終了後はインストール済みアプリも利用不可。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ITmedia ビジネスオンライン",
-   "category": "経済",
-   "title": "ホンダ、AI人材に「最大月15万円」の手当、1000人育成へ 担当者「仕事は半減するくらい効率化している」",
-   "url": "https://www.itmedia.co.jp/business/articles/2612/24/news016.html",
-   "published": "2026-12-24T12:33:00+09:00",
-   "title_ja": "ホンダのAI人材育成と手当制度",
-   "summary": [
-    "2028年までにAI人材1000人へ。",
-    "認定ランクに応じ月15万円の手当。",
-    "業務効率化による成果を創出。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Qiita 人気記事",
-   "category": "開発",
-   "title": "AWS Greenlight for Agentsの公式サンプルを動かして、作られたポリシーを読んでみた",
-   "url": "https://qiita.com/ohina/items/e491fd22dd3509cb9504?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-   "published": "2026-12-24T12:32:34+09:00",
-   "title_ja": "AWS Greenlight for Agentsの検証",
-   "summary": [
-    "AIエージェントのセキュリティ設定を検証。",
-    "公式サンプルを通じたポリシー作成の確認。",
-    "エージェントへの指示とリスク管理の重要性。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Car Watch",
-   "category": "車",
-   "title": "12月25日夜から日本海側を中心に大雪のおそれ NEXCO東日本は関越道、上信越道、磐越道の山間部や北陸道での走行に注意喚起",
-   "url": "https://car.watch.impress.co.jp/docs/news/2167632.html",
-   "published": "2026-12-24T12:28:16+09:00",
-   "title_ja": "大雪予報に伴う高速道路の注意喚起",
-   "summary": [
-    "12月25日夜から日本海側で大雪",
-    "通行止めの可能性があるため注意",
-    "出発前に最新の交通情報を確認"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "AWS ブログ",
-   "category": "クラウド",
-   "title": "【寄稿】展示会まで約 2 か月、PM が頼ったのは「伴走」だった：AWS の実案件の経験が浅い 2 名と Kiro で PoC を仕上げるまで",
-   "url": "https://aws.amazon.com/jp/blogs/news/ntt-technocross-kiro-poc-in-two-months/",
-   "published": "2026-12-24T12:27:43+09:00",
-   "title_ja": "Kiroを活用したAWS案件のPoC推進事例",
-   "summary": [
-    "経験の浅いメンバーによる開発を伴走支援",
-    "LLM利用料の可視化PoCを期日内に完了",
-    "AIツールを用いた設計と再現性の検証"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Qiita 人気記事",
-   "category": "開発",
-   "title": "設計の重要性、むしろ高まっていませんか？",
-   "url": "https://qiita.com/IshitaTakeshi/items/a40f5fc35e5761c85942?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-   "published": "2026-12-24T12:23:28+09:00",
-   "title_ja": "AI時代における設計の重要性",
-   "summary": [
-    "AIエージェントによる開発が普及。",
-    "自動化が進むからこそ古典的な設計技法が重要。",
-    "AI時代の開発における設計の再評価。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ケータイ Watch",
-   "category": "ガジェット",
-   "title": "PayPay、「こどもNISA」のつみたて購入で10％ポイント付与 27年1月～",
-   "url": "https://k-tai.watch.impress.co.jp/docs/news/2167617.html",
-   "published": "2026-12-24T12:22:53+09:00",
-   "title_ja": "PayPay、こどもNISAでポイント付与",
-   "summary": [
-    "12歳〜17歳対象のつみたてキャンペーン。",
-    "2027年1月より10%のポイントを付与。",
-    "こどもNISAの利用促進を目的とする。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ITmedia AI+",
-   "category": "AI",
-   "title": "OpenAIの限定公開モデル「Ada」、コーディング性能向上で高度な動画制作まで 作例が続々",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004370/",
-   "published": "2026-12-24T12:21:42+09:00",
-   "title_ja": "OpenAI、高性能モデル「Ada」公開",
-   "summary": [
-    "限定プログラムで新モデルを提供",
-    "コーディング性能と動画制作能力が向上",
-    "高度な生成AIの作例を公開"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Zenn トレンド",
-   "category": "開発",
-   "title": "チームビルディングとしての雑談のすすめ",
-   "url": "https://zenn.dev/gonsee/articles/28b252377563f5",
-   "published": "2026-12-24T12:21:08+09:00",
-   "title_ja": "チームビルディングとしての雑談の効用",
-   "summary": [
-    "定例会議での雑談がチームの活性化に寄与。",
-    "業務外の話題共有がメンバー間の相互理解を深める。",
-    "プロジェクト横断的なコミュニケーションの場として機能。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "窓の杜",
-   "category": "Windows",
-   "title": "【私の推しツール】【私の推しツール】1枚のイラストを、声で話せるキャラクターへ変換！",
-   "url": "https://forest.watch.impress.co.jp/docs/serial/30threctool/2164521.html",
-   "published": "2026-12-24T12:20:00+09:00",
-   "title_ja": "イラストを話せるキャラへ変換",
-   "summary": [
-    "窓の杜30周年記念企画の紹介",
-    "1枚のイラストを音声付きキャラへ変換",
-    "推しツール＆技術書レビュー大賞の告知"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ITmedia AI+",
-   "category": "AI",
-   "title": "「AIに質問するだけのエンジニアに価値はない」 KDDI傘下、新卒向けAI研修資料を公開",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004369/",
-   "published": "2026-12-24T12:17:01+09:00",
-   "title_ja": "KDDIアイレット、AI研修資料を公開",
-   "summary": [
-    "新卒向けAI研修資料をブログで公開",
-    "AIへの依存を戒める内容を提示",
-    "エンジニアの価値を再定義"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Security NEXT",
-   "category": "セキュリティ",
-   "title": "Adobe、「AEM」など4製品にセキュ更新 - 深刻な脆弱性を修正",
-   "url": "https://www.security-next.com/194660",
-   "published": "2026-12-24T12:16:40+09:00",
-   "title_ja": "Adobe製品のセキュリティアップデート",
-   "summary": [
-    "AEMやPhotoshopなど4製品を修正",
-    "深刻な脆弱性が含まれるため早急な対応を",
-    "最新版へのアップデートを推奨"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "JVN iPedia",
-   "category": "脆弱性",
-   "title": "キーエンス製Safety Device ConfiguratorにおけるXML外部エンティティ参照（XXE）の不適切な制限の脆弱性",
-   "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049701.html",
-   "published": "2026-12-24T12:10:00+09:00",
-   "title_ja": "キーエンス製ソフトにXXE脆弱性",
-   "summary": [
-    "Safety Device Configuratorに欠陥",
-    "XML外部エンティティ参照の不適切制限",
-    "最新版へのアップデートを推奨"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "JVN iPedia",
-   "category": "脆弱性",
-   "title": "スマートフォンアプリ「ASTEMPO SMART plus」における認証情報の不十分な保護の脆弱性",
-   "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-000209.html",
-   "published": "2026-12-24T12:09:00+09:00",
-   "title_ja": "スマホアプリで認証情報の保護不備",
-   "summary": [
-    "ASTEMPO SMART plusに脆弱性",
-    "認証情報の保護が不十分な状態",
-    "開発者による修正版の適用を推奨"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "窓の杜",
-   "category": "Windows",
-   "title": "Ryzen 5 5500GT搭載でメモリ16GBのミニタワーPCが1位。N150搭載の10.1型2in1タブレットも4位にラインクイン【マウスコンピューター売れ筋PCランキング［デスクトップ/ノート総合編 2026/12/24版］】",
-   "url": "https://forest.watch.impress.co.jp/docs/serial/moupcran/2166892.html",
-   "published": "2026-12-24T12:08:00+09:00",
-   "title_ja": "マウスコンピューター売れ筋PC",
-   "summary": [
-    "Ryzen 5 5500GT搭載機が1位",
-    "10.1型2in1タブレットもランクイン",
-    "構成や価格は随時変動するため要確認"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Car Watch",
-   "category": "車",
-   "title": "トムス、「挑戦は、ここから始まる」をテーマにスペシャルカーを東京オートサロン2027で公開",
-   "url": "https://car.watch.impress.co.jp/docs/news/2167610.html",
-   "published": "2026-12-24T12:06:08+09:00",
-   "title_ja": "トムス、オートサロンで特別車公開",
-   "summary": [
-    "東京オートサロン2027に出展",
-    "テーマは「挑戦は、ここから始まる」",
-    "スペシャルカー1台を公開予定"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ITmedia AI+",
-   "category": "AI",
-   "title": "住友ゴムはなぜ米AI新興を買ったのか タイヤから「車両全体の故障予知」へ",
-   "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004280/",
-   "published": "2026-12-24T12:04:00+09:00",
-   "title_ja": "住友ゴム、米AI新興買収の狙い",
-   "summary": [
-    "タイヤ製造から故障予知へ事業拡大",
-    "IT活用による海外ブランディング強化",
-    "技術力とAIの融合による差別化"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ケータイ Watch",
-   "category": "ガジェット",
-   "title": "クリスマス限定「povoガチャ」、350円で「データ使い放題（25時間）」が最大5回分当たる",
-   "url": "https://k-tai.watch.impress.co.jp/docs/news/2167602.html",
-   "published": "2026-12-24T12:02:43+09:00",
-   "title_ja": "povo、クリスマス限定ガチャを開始",
-   "summary": [
-    "データ使い放題が当たるガチャを販売。",
-    "1回350円で最大5回分が当選。",
-    "12月25日までの期間限定販売。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "東洋経済オンライン",
-   "category": "経済",
-   "title": "初めての登校日にUFOに誘拐された…4分の3を超える子どもたちに《偽の記憶》を刷りこませた驚くべき\"実験の手口\" | ライフ | 東洋経済オンライン",
-   "url": "https://toyokeizai.net/articles/-/966931?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published": "2026-12-24T12:00:00+09:00",
-   "title_ja": "偽の記憶が形成されるメカニズム",
-   "summary": [
-    "記憶の曖昧さと偽記憶の刷り込み",
-    "実験で示された記憶の脆弱性",
-    "脳の仕組みと外部情報の関与"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Qiita 人気記事",
-   "category": "開発",
-   "title": "犬図鑑がバズったと思ったら勝手にミームコインにされて謎の勧誘が殺到した話",
-   "url": "https://qiita.com/moroi/items/80ac748dc1f41cb03dbe?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-   "published": "2026-12-24T11:59:58+09:00",
-   "title_ja": "個人開発アプリがミームコインに悪用された話",
-   "summary": [
-    "公開した犬図鑑アプリが海外で予期せぬ反響を呼ぶ。",
-    "無断でミームコインの題材にされ勧誘が殺到。",
-    "個人開発における予期せぬセキュリティ・社会的リスク。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "JVN iPedia",
-   "category": "脆弱性",
-   "title": "クアンタムのCatDV Serverにおける重要な機能に対する認証の欠如に関する脆弱性",
-   "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049700.html",
-   "published": "2026-12-24T11:55:00+09:00",
-   "title_ja": "Quantum CatDVの認証欠如脆弱性",
-   "summary": [
-    "管理者アカウントを不正作成可能",
-    "リモートからの認証済みアクセスを許容",
-    "実際の攻撃で悪用が確認済み"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "JVN iPedia",
-   "category": "脆弱性",
-   "title": "クアンタムのCatDV ServerにおけるSQL インジェクションの脆弱性",
-   "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049699.html",
-   "published": "2026-12-24T11:55:00+09:00",
-   "title_ja": "Quantum CatDVのSQLインジェクション",
-   "summary": [
-    "認証済みユーザーによる攻撃が可能",
-    "機密性や完全性が低下するリスク",
-    "実際の攻撃で悪用が確認済み"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "JVN iPedia",
-   "category": "脆弱性",
-   "title": "マイクロソフトのSQL Server 2017等の複数製品における認可に関する脆弱性",
-   "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049698.html",
-   "published": "2026-12-24T11:55:00+09:00",
-   "title_ja": "SQL Serverの認可に関する脆弱性",
-   "summary": [
-    "SQL Serverに不適切な認可の脆弱性。",
-    "権限を持つ攻撃者が情報を開示する恐れ。",
-    "ネットワーク経由での悪用に注意が必要。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "JVN iPedia",
-   "category": "脆弱性",
-   "title": "マイクロソフトのSQL Server 2017等の複数製品におけるヒープベースのバッファオーバーフローの脆弱性",
-   "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049697.html",
-   "published": "2026-12-24T11:55:00+09:00",
-   "title_ja": "SQL Serverのバッファオーバーフロー",
-   "summary": [
-    "ヒープベースのバッファオーバーフロー。",
-    "認証済み攻撃者が権限昇格を行う可能性。",
-    "ネットワーク経由の攻撃リスクが存在。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "JVN iPedia",
-   "category": "脆弱性",
-   "title": "マイクロソフトのMicrosoft Teams SDKにおけるデジタル署名の検証に関する脆弱性",
-   "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049696.html",
-   "published": "2026-12-24T11:55:00+09:00",
-   "title_ja": "Teams SDKの署名検証の脆弱性",
-   "summary": [
-    "暗号署名の検証が不適切な脆弱性。",
-    "攻撃者がネットワーク上でなりすまし可能。",
-    "Teams SDK利用環境での対策が必要。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "JVN iPedia",
-   "category": "脆弱性",
-   "title": "マイクロソフトのMicrosoft Windows 11 24h2等の複数製品におけるスタックベースのバッファオーバーフローの脆弱性",
-   "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049695.html",
-   "published": "2026-12-24T11:55:00+09:00",
-   "title_ja": "Windows Hyper-Vの脆弱性",
-   "summary": [
-    "スタックベースのバッファオーバーフロー。",
-    "認証済み攻撃者がローカルで権限昇格。",
-    "Windows 11 24h2等の複数製品が対象。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "JVN iPedia",
-   "category": "脆弱性",
-   "title": "MongoDB Inc.のMongoDBにおけるコードインジェクションの脆弱性",
-   "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049694.html",
-   "published": "2026-12-24T11:54:00+09:00",
-   "title_ja": "MongoDBのコードインジェクション",
-   "summary": [
-    "集約フレームワークに脆弱性が存在。",
-    "内部クエリ処理時に定数値が誤処理。",
-    "認証済みユーザーが意図せぬ値を閲覧。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "JVN iPedia",
-   "category": "脆弱性",
-   "title": "マイクロソフトのMicrosoft Authentication Library (MSAL)におけるクロスサイトスクリプティングの脆弱性",
-   "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049693.html",
-   "published": "2026-12-24T11:54:00+09:00",
-   "title_ja": "MSALのクロスサイトスクリプティング",
-   "summary": [
-    "MSAL for JSにXSSの脆弱性。",
-    "入力の無害化が不適切でなりすまし可能。",
-    "ネットワーク経由の攻撃リスクに注意。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Security NEXT",
-   "category": "セキュリティ",
-   "title": "「CatDV Server」などの脆弱性悪用に注意喚起 - 米当局",
-   "url": "https://www.security-next.com/194644",
-   "published": "2026-12-24T11:42:01+09:00",
-   "title_ja": "米当局が4件の脆弱性悪用に注意喚起",
-   "summary": [
-    "CatDV Server等で悪用を確認",
-    "CISAが緊急の対策を呼びかけ",
-    "システムへの影響範囲を調査すること"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "INTERNET Watch",
-   "category": "ネットワーク",
-   "title": "「お名前.com レンタルサーバー」不正アクセスによりサービス一時停止。20日に復旧した直後",
-   "url": "https://internet.watch.impress.co.jp/docs/news/2167606.html",
-   "published": "2026-12-24T11:42:00+09:00",
-   "title_ja": "お名前.comレンタルサーバー停止",
-   "summary": [
-    "不正アクセス確認によりサービスを一時停止",
-    "復旧直後の再停止となる事態",
-    "セキュリティ対応を優先"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "INTERNET Watch",
-   "category": "ネットワーク",
-   "title": "英警察、現場で好評だったAIによる供述書作成ツールの採用を見送り。その理由とは【やじうまWatch】",
-   "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2167590.html",
-   "published": "2026-12-24T11:41:50+09:00",
-   "title_ja": "英警察がAI供述書作成ツールを見送り",
-   "summary": [
-    "作成時間短縮よりも修正時間が超過",
-    "現場での運用効率が課題となり採用中止",
-    "AI活用の難しさが浮き彫りに"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "INTERNET Watch",
-   "category": "ネットワーク",
-   "title": "国立国会図書館、地図上でクリックした地点の地図資料を串刺し検索できる新機能を公開【やじうまWatch】",
-   "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2167588.html",
-   "published": "2026-12-24T11:40:34+09:00",
-   "title_ja": "国会図書館の地図串刺し検索機能",
-   "summary": [
-    "地図上の地点から資料を検索可能",
-    "クリックした場所に関連する地図を抽出",
-    "国立国会図書館の新機能として公開"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Zenn トレンド",
-   "category": "開発",
-   "title": "社内でローカルLLMを構築して使ってみた話",
-   "url": "https://zenn.dev/genda_jp/articles/fbf3d38427d8cc",
-   "published": "2026-12-24T11:39:11+09:00",
-   "title_ja": "社内検証用ローカルLLM環境の構築事例",
-   "summary": [
-    "社内でのLLM活用検討に伴いローカル環境を構築。",
-    "検証用ハードウェアとしてGMKtec EVO-X2を採用。",
-    "今後のデータ活用を見据えた技術検証の取り組み。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Security NEXT",
-   "category": "セキュリティ",
-   "title": "サントリーでシステム侵害 - 個人情報が流出、出荷にも一時影響",
-   "url": "https://www.security-next.com/194656",
-   "published": "2026-12-24T11:38:26+09:00",
-   "title_ja": "サントリーでシステム侵害と出荷影響",
-   "summary": [
-    "出荷管理システムを含むサーバが被害",
-    "不正アクセスにより個人情報が流出",
-    "出荷業務にも一時的な影響が発生"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Car Watch",
-   "category": "車",
-   "title": "ASUS、CES2027に向けROGの有機ELゲーミングモニター新ラインアップ発表",
-   "url": "https://car.watch.impress.co.jp/docs/news/2167575.html",
-   "published": "2026-12-24T11:34:47+09:00",
-   "title_ja": "ASUS、ROG有機ELモニター発表",
-   "summary": [
-    "CES 2027に向け5モデルを発表",
-    "フラグシップは2027年Q1発売予定",
-    "国内の発売時期と価格は未定"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "東洋経済オンライン",
-   "category": "経済",
-   "title": "《マイナポータルに不正アクセス》デジタル庁\"役所へ行かずに済む社会\"のはずが｢手続きは窓口へ｣…年末の大いなる皮肉 | ライフ | 東洋経済オンライン",
-   "url": "https://toyokeizai.net/articles/-/968416?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published": "2026-12-24T11:30:00+09:00",
-   "title_ja": "マイナポータル不正アクセス問題",
-   "summary": [
-    "サービス停止で窓口対応を推奨",
-    "デジタル化の理想と現実の乖離",
-    "年末年始の窓口閉鎖による混乱"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "東洋経済オンライン",
-   "category": "経済",
-   "title": "OKY（お前､来てやってみろ）…\"何となく怖い国\"とみなされがちな中国でビジネス最前線に立つ駐在員たちの本音 | 政治・経済・投資 | 東洋経済オンライン",
-   "url": "https://toyokeizai.net/articles/-/968386?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published": "2026-12-24T11:30:00+09:00",
-   "title_ja": "中国ビジネス最前線の駐在員本音",
-   "summary": [
-    "急速な変化と混乱の現場",
-    "日中関係や人材確保の課題",
-    "駐在員が語るリアルな実情"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "東洋経済オンライン",
-   "category": "経済",
-   "title": "〈自動車失速の陰で…〉中国で店舗倍増のアシックス､世界への足場とするパナソニック､もう単なる工場でも市場でもない | 政治・経済・投資 | 東洋経済オンライン",
-   "url": "https://toyokeizai.net/articles/-/968266?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published": "2026-12-24T11:30:00+09:00",
-   "title_ja": "日本企業の中国戦略再定義",
-   "summary": [
-    "市場環境の変化で戦略を転換",
-    "アシックスやパナソニックの事例",
-    "単なる工場・市場を超えた展開"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "東洋経済オンライン",
-   "category": "経済",
-   "title": "アメリカより日本のGDP速報の予測精度が劣るのはエコノミストの能力の問題なのか？予測外れのサプライズは政策も左右 | 政治・経済・投資 | 東洋経済オンライン",
-   "url": "https://toyokeizai.net/articles/-/968070?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published": "2026-12-24T11:30:00+09:00",
-   "title_ja": "日米GDP予測の精度比較",
-   "summary": [
-    "経済予測の誤差と原因を検証",
-    "統計の透明性と政策への影響",
-    "エコノミストの予測能力を分析"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "PC Watch",
-   "category": "ガジェット",
-   "title": "DDR5値引きでも売れず、スポット価格が12月に16%下落。NANDは底打ちか",
-   "url": "https://pc.watch.impress.co.jp/docs/news/2167542.html",
-   "published": "2026-12-24T11:24:24+09:00",
-   "title_ja": "DDR5メモリ価格が12月に急落",
-   "summary": [
-    "DDR5のスポット価格が16%下落。",
-    "買い手の反応が鈍く価格下落が鮮明。",
-    "NANDは底打ちの可能性を示唆。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Zenn トレンド",
-   "category": "開発",
-   "title": "2026年末、AI コーディング環境の現在地",
-   "url": "https://zenn.dev/route06/articles/ada3490bde22a4",
-   "published": "2026-12-24T11:23:26+09:00",
-   "title_ja": "2026年末のAIコーディング環境の現在地",
-   "summary": [
-    "AIコーディングツールを試行錯誤した1年の記録。",
-    "サーバーセッション維持機能を持つRexの活用。",
-    "UI/UXが洗練されたツールによる開発効率化。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "AWS ブログ",
-   "category": "クラウド",
-   "title": "Amazon Redshift のメタデータ検出機能を発表: AWS Context で AI エージェントによるデータの検索とクエリを支援",
-   "url": "https://aws.amazon.com/jp/blogs/news/announcing-amazon-redshift-metadata-discovery-help-ai-agents-find-and-query-your-data-with-aws-context/",
-   "published": "2026-12-24T11:22:25+09:00",
-   "title_ja": "Amazon Redshiftのメタデータ自動検出機能",
-   "summary": [
-    "Glue Data Catalogへのメタデータ自動発行",
-    "AIエージェントによる適切なテーブル検索",
-    "既存権限範囲内でのクエリ実行を支援"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "INTERNET Watch",
-   "category": "ネットワーク",
-   "title": "MIL-STD-810H規格に対応した筐体の14型ノートが人気。顔認証機能を搭載、Ryzen 5＆メモリ16GBで186,780円【MousePro 売れ筋ビジネスPCランキング ノート編 2026/12/24版】",
-   "url": "https://internet.watch.impress.co.jp/docs/ranking/mousepro/2167010.html",
-   "published": "2026-12-24T11:00:00+09:00",
-   "title_ja": "MouseProの売れ筋ビジネスノート",
-   "summary": [
-    "MIL規格対応の堅牢な14型ノート",
-    "顔認証搭載でRyzen 5と16GBメモリ",
-    "法人向けブランドの売れ筋モデル"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "PC Watch",
-   "category": "ガジェット",
-   "title": "マウス、240Hz表示対応の27型フルHD湾曲ゲーミングモニター",
-   "url": "https://pc.watch.impress.co.jp/docs/news/2167537.html",
-   "published": "2026-12-24T11:00:00+09:00",
-   "title_ja": "iiyamaの240Hz湾曲ゲーミングモニター",
-   "summary": [
-    "27型フルHDの湾曲ゲーミング液晶。",
-    "最大240Hzのリフレッシュレート対応。",
-    "価格は2万7,940円で発売。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "PC Watch",
-   "category": "ガジェット",
-   "title": "パソコン工房からStrata向けPC。デュアルRTX 5070 Tiで、ローカルAIはどう変わる？ [Sponsored]",
-   "url": "https://pc.watch.impress.co.jp/docs/topic/special/2166215.html",
-   "published": "2026-12-24T11:00:00+09:00",
-   "title_ja": "パソコン工房のAI向けワークステーション",
-   "summary": [
-    "大規模LLM対応のAI向けPCを発売。",
-    "デュアルGPU構成など全8モデル。",
-    "直販価格59万9,800円から。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "東洋経済オンライン",
-   "category": "経済",
-   "title": "古い｢価値観｣を捨てられない病…｢都合の悪い真実｣と向きあうよりは｢都合のいいウソ｣を信じたい人間の陥る罠 | キャリア・教育 | 東洋経済オンライン",
-   "url": "https://toyokeizai.net/articles/-/967165?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published": "2026-12-24T11:00:00+09:00",
-   "title_ja": "古い価値観に固執する心理的罠",
-   "summary": [
-    "構造化と判断中止の重要性",
-    "都合のいいウソを信じる心理",
-    "色メガネを外す必要性"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ダイヤモンド・オンライン",
-   "category": "経済",
-   "title": "「営業が育つには5年必要」なんてもう古い！日立建機が営業の育成を「たった1年」に縮めた秘策 - 酒井真弓のDX最前線",
-   "url": "https://diamond.jp/articles/-/406535",
-   "published": "2026-12-24T11:00:00+09:00",
-   "title_ja": "日立建機が営業育成を1年に短縮",
-   "summary": [
-    "データとアプリで稼働状況を可視化。",
-    "新卒でも1年で提案可能な体制へ。",
-    "DXによる営業プロセスの変革。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ITmedia AI+",
-   "category": "AI",
-   "title": "Museで確定申告準備も 「写真のレシートを全部登録して」でfreee会計に登録・仕訳",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004365/",
-   "published": "2026-12-24T10:53:17+09:00",
-   "title_ja": "Museで確定申告の準備を効率化",
-   "summary": [
-    "自然言語による指示で会計処理が可能",
-    "レシート画像からfreeeへ自動登録",
-    "確定申告の準備作業を自動化"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "ITmedia AI+",
-   "category": "AI",
-   "title": "サム・アルトマンCEO、AIの「賢さ」に上限を設ける連邦機関の新設を提案",
-   "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004364/",
-   "published": "2026-12-24T10:51:08+09:00",
-   "title_ja": "アルトマンCEO、AI規制機関を提案",
-   "summary": [
-    "最先端AIを監督する連邦機関の新設を提唱",
-    "AIの能力上限設定と検査権限を主張",
-    "国際標準策定の主導を目指す"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "窓の杜",
-   "category": "Windows",
-   "title": "ソニーのゲーミングイヤホン＆ヘッドセット「INZONE」が安い！Amazonでセール中【本日みつけたお買い得情報】",
-   "url": "https://forest.watch.impress.co.jp/docs/serial/goodbuy/2167557.html",
-   "published": "2026-12-24T10:50:55+09:00",
-   "title_ja": "ソニーINZONEシリーズがセール中",
-   "summary": [
-    "Amazonにてゲーミング周辺機器が割引",
-    "対象はINZONEのイヤホンとヘッドセット",
-    "期間限定のセール価格で販売中"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "窓の杜",
-   "category": "Windows",
-   "title": "寒い季節のスマホ操作に便利！エレコムのタッチペンがAmazonでセール中【本日みつけたお買い得情報】",
-   "url": "https://forest.watch.impress.co.jp/docs/serial/goodbuy/2167538.html",
-   "published": "2026-12-24T10:45:04+09:00",
-   "title_ja": "エレコムのタッチペンがセール中",
-   "summary": [
-    "Amazonでエレコム周辺機器がセール対象",
-    "タッチペンが割引価格で販売中",
-    "冬場のスマホ操作に便利なアイテム"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "PC Watch",
-   "category": "ガジェット",
-   "title": "【本日みつけたお買い得品】ビッグサイズのカルビー「ピザポテト」×12袋が473円引き。ポリンキーもお買い得！",
-   "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2167535.html",
-   "published": "2026-12-24T10:41:14+09:00",
-   "title_ja": "Amazonでスナック菓子がお買い得",
-   "summary": [
-    "ピザポテトBIGの12袋セットが割引。",
-    "クーポン適用で3,329円で購入可能。",
-    "Amazonでのセール情報。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "INTERNET Watch",
-   "category": "ネットワーク",
-   "title": "サードウェーブ「ドスパラ」、不正アクセスにより約728万件の個人情報流出の可能性",
-   "url": "https://internet.watch.impress.co.jp/docs/news/2167534.html",
-   "published": "2026-12-24T10:30:56+09:00",
-   "title_ja": "ドスパラで個人情報流出の可能性",
-   "summary": [
-    "システムへの不正アクセスを確認",
-    "約728万件の個人情報流出の恐れ",
-    "公式サイトにて詳細を公表"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "INTERNET Watch",
-   "category": "ネットワーク",
-   "title": "AmazonでInsta360のホリデーギフト特集、ジンバルカメラ・360°カメラなどお得！ 「Insta360 Ace Pro 2」が5万4000円など",
-   "url": "https://internet.watch.impress.co.jp/docs/shopping/2167511.html",
-   "published": "2026-12-24T10:30:00+09:00",
-   "title_ja": "AmazonでInsta360製品がセール中",
-   "summary": [
-    "AmazonのInsta360ストアでホリデーギフト特集を開催中。",
-    "ジンバルカメラや360度カメラなどがセール対象。",
-    "Insta360 Ace Pro 2などが特別価格で販売されている。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "PC Watch",
-   "category": "ガジェット",
-   "title": "【本日みつけたお買い得品】ASUSのRTX 5060 Ti搭載ビデオカードが約1万5千円引き",
-   "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2167522.html",
-   "published": "2026-12-24T10:21:37+09:00",
-   "title_ja": "ASUSのRTX 5060 Tiが値下げ",
-   "summary": [
-    "ビデオカードが約1万5千円引き。",
-    "GDDR7搭載モデルが10万円台に。",
-    "Amazonでのセール情報。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Zenn トレンド",
-   "category": "開発",
-   "title": "コーディングエージェントとライブラリの進化",
-   "url": "https://zenn.dev/sisiodos/articles/25b075a80f269f",
-   "published": "2026-12-24T10:21:11+09:00",
-   "title_ja": "コーディングエージェントによる開発の変化",
-   "summary": [
-    "AIによるコード生成で限界費用が低下。",
-    "既存ライブラリの利用より直接実装が効率的なケースが増加。",
-    "ソフトウェア開発における再利用の前提が変化している。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "窓の杜",
-   "category": "Windows",
-   "title": "老舗・無償の定番PDF加工ソフト「pdf_as」がメジャー更新、Rust/Tauri 2で全面刷新／OCR、MCPサーバー機能も拡充、デザインもモダンに",
-   "url": "https://forest.watch.impress.co.jp/docs/news/2167512.html",
-   "published": "2026-12-24T10:15:00+09:00",
-   "title_ja": "PDF加工ソフト「pdf_as」が刷新",
-   "summary": [
-    "RustとTauri 2でアプリを全面刷新",
-    "OCR機能やMCPサーバー機能を拡充",
-    "モダンなUIへの変更とメジャー更新"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "Qiita 人気記事",
-   "category": "開発",
-   "title": "【AI vs サンタ】1歳の娘へのクリスマスプレゼント対決！サンタ（親）がAIに負けるわけないよね（フラグ）",
-   "url": "https://qiita.com/Kuroyanagi96/items/010a5d7afcba97bd522e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-   "published": "2026-12-24T10:10:38+09:00",
-   "title_ja": "AIと親によるクリスマスプレゼント対決",
-   "summary": [
-    "子供の成長記録を学習させたAIと親がプレゼント選びで対決。",
-    "過去の泣き声翻訳の経験からコンテキストの重要性を再認識。",
-    "AI活用におけるデータ入力の質と文脈の重要性。"
-   ],
-   "summarized": true
-  },
-  {
    "source": "JPCERT/CC",
    "category": "セキュリティ",
    "title": "Weekly Report: Google Chromeに複数の脆弱性",
@@ -20243,6 +18773,20 @@
   {
    "source": "JPCERT/CC",
    "category": "セキュリティ",
+   "title": "Weekly Report: Viteに出力に対する不適切なエンコード処理もしくはエスケープ処理の脆弱性",
+   "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#18",
+   "published": "2026-12-23T09:10:00+09:00",
+   "title_ja": "Viteにおける出力処理の脆弱性について",
+   "summary": [
+    "Viteの出力処理に不適切なエンコード脆弱性",
+    "エスケープ処理の不備によるリスクを指摘",
+    "開発環境のセキュリティ対策の重要性"
+   ],
+   "summarized": true
+  },
+  {
+   "source": "JPCERT/CC",
+   "category": "セキュリティ",
    "title": "注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起 (公開)",
    "url": "https://www.jpcert.or.jp/at/2026/at260042.html",
    "published": "2026-12-22T15:58:00+09:00",
@@ -20279,48 +18823,6 @@
     "V8エンジンにメモリ破損の脆弱性。",
     "CVE-2026-143945への注意喚起。",
     "システムへの影響を考慮し対策を検討。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "IPA 重要なセキュリティ情報",
-   "category": "脆弱性",
-   "title": "Cisco Secure Firewall ASAおよびCisco Secure FTDの脆弱性対策について(CVE-2026-131524)",
-   "url": "https://www.ipa.go.jp/security/security-alert/2026/alert20261218_2.html",
-   "published": "2026-12-18T00:00:00+09:00",
-   "title_ja": "Cisco Secure Firewallの脆弱性対策",
-   "summary": [
-    "Cisco Secure Firewall ASAおよびFTDの脆弱性。",
-    "CVE-2026-131524への対応が必要。",
-    "詳細な修正情報の確認を推奨。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "IPA 重要なセキュリティ情報",
-   "category": "脆弱性",
-   "title": "PHPの脆弱性対策について（2026年12月）",
-   "url": "https://www.ipa.go.jp/security/security-alert/2026/alert20261218.html",
-   "published": "2026-12-18T00:00:00+09:00",
-   "title_ja": "PHPの脆弱性対策（2026年12月）",
-   "summary": [
-    "2026年12月公開のPHP脆弱性情報。",
-    "セキュリティ向上のための更新が必要。",
-    "最新版へのアップデートを推奨。"
-   ],
-   "summarized": true
-  },
-  {
-   "source": "JPCERT/CC",
-   "category": "セキュリティ",
-   "title": "注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起 (公開)",
-   "url": "https://www.jpcert.or.jp/at/2026/at260040.html",
-   "published": "2026-12-17T15:50:00+09:00",
-   "title_ja": "Cisco製品の脆弱性（CVE-2026-131524）",
-   "summary": [
-    "ASAおよびFTDの脆弱性。",
-    "ヒープベースのバッファオーバーフロー。",
-    "最新の注意喚起を確認すること。"
    ],
    "summarized": true
   }
