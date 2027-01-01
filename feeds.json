@@ -8,8 +8,8 @@
   {"name": "窓の杜",                "category": "Windows", "url": "https://forest.watch.impress.co.jp/data/rss/1.0/wf/feed.rdf"},
   {"name": "Windows Blog",       "category": "Windows", "url": "https://blogs.windows.com/feed/", "days": 3},
   {"name": "INTERNET Watch",     "category": "ネットワーク", "url": "https://internet.watch.impress.co.jp/data/rss/1.0/iw/feed.rdf"},
-  {"name": "Zenn トレンド",          "category": "開発", "url": "https://zenn.dev/feed", "days": 3},
-  {"name": "Qiita 人気記事",         "category": "開発", "url": "https://qiita.com/popular-items/feed", "days": 3},
+  {"name": "Zenn トレンド",          "category": "開発", "url": "https://zenn.dev/feed", "days": 3, "keep": 3},
+  {"name": "Qiita 人気記事",         "category": "開発", "url": "https://qiita.com/popular-items/feed", "days": 3, "keep": 3},
   {"name": "GitHub Changelog",   "category": "開発", "url": "https://github.blog/changelog/feed/"},
   {"name": "AWS ブログ",            "category": "クラウド", "url": "https://aws.amazon.com/jp/blogs/news/feed/", "days": 3},
   {"name": "AWS What's New",     "category": "クラウド", "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/"},
@@ -23,12 +23,12 @@
   {"name": "IPA 重要なセキュリティ情報",    "category": "脆弱性", "url": "https://www.ipa.go.jp/security/alert-rss.rdf", "days": 14},
   {"name": "JVN iPedia",         "category": "脆弱性", "url": "https://jvndb.jvn.jp/ja/rss/jvndb_new.rdf", "max": 10},
   {"name": "PC Watch",           "category": "ガジェット", "url": "https://pc.watch.impress.co.jp/data/rss/1.0/pcw/feed.rdf"},
-  {"name": "ケータイ Watch",         "category": "ガジェット", "url": "https://k-tai.watch.impress.co.jp/data/rss/1.0/ktw/feed.rdf"},
+  {"name": "ケータイ Watch",         "category": "ガジェット", "url": "https://k-tai.watch.impress.co.jp/data/rss/1.0/ktw/feed.rdf", "keep": 3},
   {"name": "Car Watch",          "category": "車", "url": "https://car.watch.impress.co.jp/data/rss/1.0/car/feed.rdf"},
-  {"name": "東洋経済オンライン",          "category": "経済", "url": "https://toyokeizai.net/list/feed/rss", "max": 15},
-  {"name": "ダイヤモンド・オンライン",       "category": "経済", "url": "https://diamond.jp/list/feed/rss/dol", "max": 15},
+  {"name": "東洋経済オンライン",          "category": "経済", "url": "https://toyokeizai.net/list/feed/rss", "max": 15, "keep": 3},
+  {"name": "ダイヤモンド・オンライン",       "category": "経済", "url": "https://diamond.jp/list/feed/rss/dol", "max": 15, "keep": 3},
   {"name": "ITmedia ビジネスオンライン",  "category": "経済", "url": "https://rss.itmedia.co.jp/rss/2.0/business.xml"},
   {"name": "Investing.com 経済指標", "category": "経済", "url": "https://jp.investing.com/rss/news_95.rss"},
-  {"name": "ザイ・オンライン",           "category": "株式", "url": "https://diamond.jp/zai/list/feed/rsszol"},
-  {"name": "Investing.com 株式市場", "category": "株式", "url": "https://jp.investing.com/rss/news_25.rss"}
+  {"name": "ザイ・オンライン",           "category": "株式", "url": "https://diamond.jp/zai/list/feed/rsszol", "keep": 3},
+  {"name": "Investing.com 株式市場", "category": "株式", "url": "https://jp.investing.com/rss/news_25.rss", "keep": 3}
 ]

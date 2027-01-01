@@ -14,10 +14,10 @@ Androidアプリはここで作られる JSON を読んで表示します。
 
 ## 仕組み
 
-1. GitHub Actions が毎日 5:23 と 17:23(日本時間)に `scripts/summarize.py` を実行
+1. GitHub Actions が毎日 2:23・8:23・14:23・20:23(日本時間。混雑で遅れることあり)に `scripts/summarize.py` を実行
 2. `feeds.json` のサイトから直近48時間の記事を集める(1サイト最大20件)（`days` を書いたサイトはその日数。更新の少ないJPCERTは14日）
 3. まだ要約していない記事だけを Gemini API でまとめて要約(無料枠の回数を節約)
-4. 結果を `data/news.json` に保存してコミット(7日分を保持)
+4. 結果を `data/news.json` に保存してコミット(7日分を保持。件数の多いサイトは `keep` で3日分)
 
 アプリから読む URL:
 
@@ -32,7 +32,7 @@ https://raw.githubusercontent.com/aizwhi/news-summary/main/data/news.json
 | Settings → Secrets → Actions | `GEMINI_API_KEY` | Google AI Studio で作ったキー(必須) |
 | Settings → Variables → Actions | `GEMINI_MODEL` | 使うモデルを変えたいときだけ(任意) |
 
-取得するサイトを変えるときは `feeds.json` を編集します。`days` で取得・保持する日数、`max` で1回に取る件数の上限を変えられます。
+取得するサイトを変えるときは `feeds.json` を編集します。`days` で取得・保持する日数、`max` で1回に取る件数の上限、`keep` で保存する日数を変えられます。
 
 ## 手動で実行する
 

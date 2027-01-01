@@ -50,22 +50,12 @@ class NewsWidget : AppWidgetProvider() {
     override fun onReceive(ctx: Context, intent: Intent) {
         when (intent.action) {
             ACTION_REFRESH -> refreshNow(ctx)
-            ACTION_NEXT_CAT -> {
-                val id = intent.getIntExtra(AppWidgetManager.EXTRA_APPWIDGET_ID, AppWidgetManager.INVALID_APPWIDGET_ID)
-                if (id != AppWidgetManager.INVALID_APPWIDGET_ID) {
-                    val cats = News.categories(News.loadVisible(ctx))
-                    val now = cats.indexOf(News.widgetCat(ctx, id)).coerceAtLeast(0)
-                    News.setWidgetCat(ctx, id, cats[(now + 1) % cats.size])
-                    render(ctx)
-                }
-            }
             else -> super.onReceive(ctx, intent)
         }
     }
 
     companion object {
         const val ACTION_REFRESH = "com.aizwhi.newssummary.REFRESH"
-        const val ACTION_NEXT_CAT = "com.aizwhi.newssummary.NEXT_CAT"
         private const val PERIODIC = "news-periodic"
         private const val ONCE = "news-once"
 
@@ -117,7 +107,7 @@ class NewsWidget : AppWidgetProvider() {
             var cat = News.widgetCat(ctx, id)
             if (cat !in cats) cat = News.ALL
             val n = feed?.items.orEmpty().count { cat == News.ALL || it.category == cat }
-            v.setTextViewText(R.id.wCat, "$cat ${n}件 ▸")
+            v.setTextViewText(R.id.wCat, "$cat ${n}件 ▾")
             v.setTextColor(R.id.wCat, if (cat == News.ALL) 0xFFFFFFFF.toInt() else News.catColor(cat))
 
             // 記事一覧（スクロール可）。ウィジェットごとに別の一覧として扱わせるため data に id を入れる
@@ -140,10 +130,11 @@ class NewsWidget : AppWidgetProvider() {
             )
             v.setPendingIntentTemplate(R.id.wList, template)
 
-            val next = PendingIntent.getBroadcast(
+            val next = PendingIntent.getActivity(
                 ctx, 1000 + id,
-                Intent(ctx, NewsWidget::class.java).setAction(ACTION_NEXT_CAT)
-                    .putExtra(AppWidgetManager.EXTRA_APPWIDGET_ID, id),
+                Intent(ctx, CategoryPickActivity::class.java)
+                    .putExtra(AppWidgetManager.EXTRA_APPWIDGET_ID, id)
+                    .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK),
                 PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT
             )
             val refresh = PendingIntent.getBroadcast(

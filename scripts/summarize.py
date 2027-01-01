@@ -54,7 +54,11 @@ def lookback(feed: dict) -> timedelta:
 
 
 def keep_for(feed: dict | None) -> timedelta:
-    return max(timedelta(days=KEEP_DAYS), lookback(feed or {}))
+    """保存する期間。件数の多いサイトは feeds.json の "keep" で短くできる(データを軽くするため)"""
+    feed = feed or {}
+    if feed.get("keep"):
+        return max(timedelta(days=feed["keep"]), lookback(feed))
+    return max(timedelta(days=KEEP_DAYS), lookback(feed))
 
 
 def fetch_feed(feed: dict, now: datetime) -> list[dict]:

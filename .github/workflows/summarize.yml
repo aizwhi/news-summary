@@ -2,8 +2,11 @@ name: ニュース要約
 
 on:
   schedule:
-    - cron: "23 20 * * *"   # 毎日 5:23 JST(UTC 20:23)
-    - cron: "23 8 * * *"    # 毎日 17:23 JST(UTC 8:23)
+    # GitHubの混雑で数時間遅れることがあるので、1日4回・早めの時刻にしておく
+    - cron: "23 17 * * *"   # 2:23 JST
+    - cron: "23 23 * * *"   # 8:23 JST
+    - cron: "23 5 * * *"    # 14:23 JST
+    - cron: "23 11 * * *"   # 20:23 JST
   workflow_dispatch:          # Actions 画面から手動実行もできる
   push:                       # 取得元やスクリプトを変えたらすぐ作り直す
     branches: [main]
