@@ -27,8 +27,9 @@ JST = timezone(timedelta(hours=9))
 PER_FEED = 20           # 1サイト・1回あたり最大何件取るか
 LOOKBACK_HOURS = 48     # 何時間前までの記事を対象にするか
 KEEP_DAYS = 7           # news.json に何日分残すか(アプリ側で表示期間を選ぶ)
-BATCH_SIZE = 20         # 1回のAPI呼び出しで要約する件数(無料枠の回数節約)
-MODELS = ["gemini-3.1-flash-lite", "gemini-2.5-flash-lite", "gemini-2.5-flash"]
+BATCH_SIZE = 15         # 1回のAPI呼び出しで要約する件数(無料枠の回数節約。多すぎると応答が遅れて時間切れになる)
+MODELS = ["gemini-3.1-flash-lite"]  # 最初に試すモデル。使えないときは list_models() で今あるモデルから選ぶ
+LIST_URL = "https://generativelanguage.googleapis.com/v1beta/models?pageSize=200"
 API_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 UA = "news-summary/1.0 (+https://github.com/aizwhi/news-summary)"
 
@@ -110,6 +111,27 @@ PROMPT = """あなたはIT・クラウド分野のニュース編集者です。
 {articles}"""
 
 
+def list_models(key: str) -> list[str]:
+    """今使える Flash 系モデルを、Flash-Lite・正式版・新しい順に並べて返す(古いモデルの終了に備える)"""
+    try:
+        r = requests.get(LIST_URL, headers={"x-goog-api-key": key}, timeout=30)
+        r.raise_for_status()
+        names = [m["name"].split("/", 1)[-1] for m in r.json().get("models", [])
+                 if "generateContent" in m.get("supportedGenerationMethods", [])]
+    except (requests.RequestException, ValueError, KeyError) as ex:
+        print(f"[warn] モデル一覧の取得に失敗 {ex}", file=sys.stderr)
+        return []
+
+    def version(n: str) -> float:
+        m = re.search(r"gemini-(\d+(?:\.\d+)?)", n)
+        return float(m.group(1)) if m else 0.0
+
+    flash = [n for n in names if "flash" in n
+             and not re.search(r"image|tts|audio|live|thinking|exp|embedding|native", n)]
+    flash.sort(key=lambda n: ("lite" not in n, "preview" in n, -version(n), n))
+    return flash[:4]
+
+
 def call_gemini(articles: list[dict], key: str, models: list[str]) -> dict[int, dict]:
     body = {
         "contents": [{"parts": [{"text": PROMPT.format(
@@ -123,7 +145,7 @@ def call_gemini(articles: list[dict], key: str, models: list[str]) -> dict[int, 
     for model in models:
         for attempt in range(3):
             try:
-                r = requests.post(API_URL.format(model=model), json=body, timeout=120,
+                r = requests.post(API_URL.format(model=model), json=body, timeout=180,
                                   headers={"x-goog-api-key": key})
             except requests.RequestException as ex:
                 print(f"[warn] {model}: 通信エラー {ex}", file=sys.stderr)
@@ -154,6 +176,10 @@ def main() -> int:
     models = MODELS[:]
     if os.environ.get("GEMINI_MODEL"):
         models.insert(0, os.environ["GEMINI_MODEL"].strip())
+    for m in list_models(key):  # 予備のモデルは、その時点で本当にあるものから選ぶ
+        if m not in models:
+            models.append(m)
+    print("使うモデルの順番:", " → ".join(models))
 
     now = datetime.now(timezone.utc)
     feeds = json.loads(FEEDS_FILE.read_text(encoding="utf-8"))
@@ -173,7 +199,12 @@ def main() -> int:
                 seen.add(it["url"])
                 fresh.append(it)
     todo = [it for it in fresh if not old.get(it["url"], {}).get("summarized")]
-    print(f"新規に要約する記事: {len(todo)}件")
+    # 前回までに要約できず、もうRSSから消えた記事も、保存期間のうちは要約をやり直す(本文の代わりに控えの冒頭を使う)
+    fresh_urls = {it["url"] for it in fresh}
+    retry = [dict(x, _text=" ".join(x.get("summary", []))) for x in old.values()
+             if not x.get("summarized") and x["url"] not in fresh_urls]
+    print(f"新規に要約する記事: {len(todo)}件、やり直し: {len(retry)}件")
+    todo += retry
 
     for i in range(0, len(todo), BATCH_SIZE):
         batch = todo[i:i + BATCH_SIZE]
@@ -199,6 +230,10 @@ def main() -> int:
             it["title_ja"] = it["title"]
             it["summary"] = [it["_text"][:80]] if it["_text"] else []
             it["summarized"] = False
+        it.pop("_text", None)
+        merged[it["url"]] = it
+
+    for it in retry:  # やり直した記事は、成功したものだけ差し替わる
         it.pop("_text", None)
         merged[it["url"]] = it
 
