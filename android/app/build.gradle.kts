@@ -8,7 +8,7 @@ android {
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.aizwhi.newssummary"
+        applicationId = "net.aiaki.newssummary"   // 2027-01 に com.aizwhi.newssummary から変更（namespace とソースの場所はそのまま）
         minSdk = 26
         targetSdk = 34
         versionCode = (System.getenv("GITHUB_RUN_NUMBER") ?: "1").toInt()
@@ -23,14 +23,32 @@ android {
             keyAlias = "androiddebugkey"
             keyPassword = "android"
         }
+        // 配布用（共通の本番の鍵）。鍵はリポジトリに置かず、GitHubのシークレットから渡す
+        val ks = System.getenv("SIGNING_KEYSTORE_PATH")
+        if (!ks.isNullOrEmpty()) {
+            create("release") {
+                storeFile = file(ks)
+                storePassword = System.getenv("SIGNING_PASSWORD")
+                keyAlias = "yotei"
+                keyPassword = System.getenv("SIGNING_PASSWORD")
+            }
+        }
     }
 
     buildTypes {
         getByName("debug") {
             signingConfig = signingConfigs.getByName("debug")
         }
+        getByName("release") {
+            signingConfig = signingConfigs.findByName("release")
+            isMinifyEnabled = false
+        }
     }
 
+    lint {
+        checkReleaseBuilds = false
+        abortOnError = false
+    }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17

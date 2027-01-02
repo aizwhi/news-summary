@@ -29,25 +29,47 @@ jobs:
         with:
           gradle-version: "8.11.1"
 
-      - name: Build debug APK
-        # 失敗したらコンパイルエラーを注釈に出して、ログを開かなくても原因が分かるようにする
+      # 共通の本番の鍵で署名する。鍵（Secrets）が未登録なら止める
+      # （開発用の鍵で配ると、あとで本番の鍵に変えたときに入れ直しになるため）
+      - name: Build release APK
+        env:
+          SIGNING_KEYSTORE_BASE64: ${{ secrets.SIGNING_KEYSTORE_BASE64 }}
+          SIGNING_PASSWORD: ${{ secrets.SIGNING_PASSWORD }}
         run: |
-          set -o pipefail
-          gradle :app:assembleDebug 2>&1 | tee build.log || {
-            grep -E '^e: |error:|FAILURE|What went wrong' -A2 build.log | head -40 | while IFS= read -r l; do echo "::error::$l"; done
-            exit 1
-          }
+          if [ -z "$SIGNING_KEYSTORE_BASE64" ] || [ -z "$SIGNING_PASSWORD" ]; then
+            echo "::error::署名キー（Secrets）が未登録です。SIGNING_KEYSTORE_BASE64 と SIGNING_PASSWORD を登録してから、もう一度実行してください"; exit 1
+          fi
+          python3 ../tools/read_key.py "$RUNNER_TEMP/release.jks"
+          export SIGNING_PASSWORD="$(printf '%s' "$SIGNING_PASSWORD" | tr -d ' \t\r\n')"
+          if ! keytool -list -keystore "$RUNNER_TEMP/release.jks" -storepass "$SIGNING_PASSWORD" -alias yotei > /dev/null 2>&1; then
+            rm -f "$RUNNER_TEMP/release.jks"
+            echo "::error::署名キーを開けません（SIGNING_PASSWORD が合っていないか、キーの中身の一部が欠けています）"; exit 1
+          fi
+          export SIGNING_KEYSTORE_PATH="$RUNNER_TEMP/release.jks"
+          gradle :app:assembleRelease --no-daemon --stacktrace || { rm -f "$RUNNER_TEMP/release.jks"; exit 1; }
+          rm -f "$RUNNER_TEMP/release.jks"
 
       - name: Rename APK
         run: |
           mkdir -p ../out
-          cp app/build/outputs/apk/debug/app-debug.apk "../out/news-summary-v0.1.${{ github.run_number }}.apk"
+          cp app/build/outputs/apk/release/app-release.apk "../out/news-summary-v0.1.${{ github.run_number }}.apk"
+
+      # 共通の本番の鍵で署名されたかを、証明書の指紋で確かめる
+      - name: Check signer
+        run: |
+          SDK="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-/usr/local/lib/android/sdk}}"
+          APKSIGNER=$(ls -d "$SDK"/build-tools/*/apksigner | sort -V | tail -1)
+          for f in ../out/*.apk; do
+            "$APKSIGNER" verify --print-certs "$f" | tee signer.txt
+            grep -qi "SHA-256 digest: f2f46edb239309fa095e6e50ecbd1ba6a63c3220f1708797fbf0d6b1c109a1ad" signer.txt || { echo "::error::$f が共通の本番の鍵で署名されていません"; exit 1; }
+          done
 
       - name: Publish release
+        if: github.ref == 'refs/heads/main'
         uses: softprops/action-gh-release@v2
         with:
           tag_name: v0.1.${{ github.run_number }}
           name: ニュース要約 v0.1.${{ github.run_number }}
-          body: スマホでこのページを開き、下の .apk をタップしてインストールしてください。
+          body: スマホでこのページを開き、下の .apk をタップしてインストールしてください。（2027年1月にアプリIDが変わったため、ビルド番号がこれ以降の版は古い版とは別のアプリとして入ります。設定を移してから古い版を消してください）
           files: out/*.apk
           make_latest: true
